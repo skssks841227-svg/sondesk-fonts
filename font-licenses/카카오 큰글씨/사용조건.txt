@@ -1,0 +1,8 @@
+글꼴: 카카오 큰글씨
+라이선스: SIL OFL 1.1
+공식 주소: https://raw.githubusercontent.com/kakao/kakao-font/main/README.md
+원문: This software is licensed under the OFL-1.1 License. Copyright 2024 Kakao Corp.
+넣는 법: woff2 OK
+출처 표기: 카카오 큰글씨 © 2024 Kakao Corp — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

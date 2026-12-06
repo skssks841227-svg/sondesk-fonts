@@ -1,0 +1,8 @@
+글꼴: 모나8x12
+라이선스: SIL OFL 1.1
+공식 주소: https://monadabxy.com/fonts/mona/
+원문: [모나10 와 같은 원문] "개인 및 기업 사용자를 포함한 누구나 자유롭게 사용, 수정 및 재배포할 수 있습니다." (OFL 1.1 · 단독 유료 판매 금지)
+넣는 법: woff2 OK
+출처 표기: 모나8x12 © 모나다(monadabxy) — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

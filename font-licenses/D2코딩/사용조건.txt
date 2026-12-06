@@ -1,0 +1,8 @@
+글꼴: D2코딩
+라이선스: SIL OFL 1.1
+공식 주소: https://github.com/naver/d2codingfont/blob/master/LICENSE.md
+원문: Copyright (c) 2015, NAVER Corporation, with Reserved Font Name D2Coding. ... This Font Software is licensed under the SIL Open Font License, Version 1.1. / README: "That covers bundling the font with other software, commercial software"
+넣는 법: original ttf only (예약 글꼴 이름 + OFL "by changing formats" = 수정본)
+출처 표기: D2코딩 © 2015, NAVER Corporation — SIL Open Font License 1.1 (OFL 전문 동봉 · 예약 글꼴 이름 있음)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

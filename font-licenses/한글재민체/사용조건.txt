@@ -1,0 +1,8 @@
+글꼴: 한글재민체
+라이선스: SIL OFL 1.1
+공식 주소: https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
+원문: 공유마당 무료폰트 OFL 칸에 올라 있음 / 공유마당 안내(copyrightinfo.html): "OFL(Open Font License) 라이선스 · 해당 폰트를 그대로 판매하지 않는 한 자유롭게 이용 가능 · 상업적 이용 및 변경 등 2차적 저작물 장성 가능" · 그림 alt "한글재민체 ,저작권자 : 박재갑,김민"
+넣는 법: woff2 OK
+출처 표기: 한글재민체 © 김민·박재갑·박윤정·CHEN HUANGJIA — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

@@ -1,0 +1,8 @@
+글꼴: Grandiflora One
+라이선스: SIL OFL 1.1
+공식 주소: https://raw.githubusercontent.com/google/fonts/main/ofl/grandifloraone/OFL.txt
+원문: Copyright 2022 The Grandiflora Project Authors ... This Font Software is licensed under the SIL Open Font License
+넣는 법: woff2 OK
+출처 표기: Grandiflora One © 2022 The Grandiflora Project Authors — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

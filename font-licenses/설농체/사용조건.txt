@@ -1,0 +1,6 @@
+글꼴: 설농체
+라이선스: SIL OFL 1.1
+공식 주소: https://github.com/dolsup/seolnong/blob/main/OFL.txt
+원문: This Font Software is licensed under the SIL Open Font License, Version 1.1. / README: 개인·상업 이용, 임베딩, 수정과 재배포가 가능합니다. … 폰트 단독 판매는 금지됩니다.
+넣는 법: woff2 OK
+출처 표기: 설농체 © 만든 곳 (동봉 OFL.txt 의 저작권 줄 그대로) — SIL Open Font License 1.1 (OFL 전문 동봉)

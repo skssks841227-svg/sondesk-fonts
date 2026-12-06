@@ -1,0 +1,8 @@
+글꼴: 델타글라스
+라이선스: SIL OFL 1.1
+공식 주소: https://eocnd1116.github.io/qhtjrFont/index.html
+원문: 라이선스 표 "임베드 O 가능 · 폰트 파일을 문서/게임/소프트웨어 등에 포함시키거나 웹 폰트로 이용할 수 있습니다." · "단독 판매 X 금지 · 폰트 파일을 단독으로 유료 판매하는 경우에 해당하며, 임베드 범주의 경우는 그러하지 않습니다." · 수정본은 OFL-1.1 채택
+넣는 법: woff2 OK
+출처 표기: 델타글라스 © qhtjr1116 — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

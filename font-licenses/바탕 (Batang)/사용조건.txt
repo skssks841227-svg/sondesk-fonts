@@ -1,0 +1,6 @@
+글꼴: 바탕 (Batang)
+라이선스: SIL OFL 1.1
+공식 주소: https://github.com/google/fonts/blob/main/ofl/batang/OFL.txt (+ 만든 저장소 https://github.com/googlefonts/batang · 파일 fonts/ttf/unhinted/batang-Regular.ttf)
+원문: Copyright 2024 The Batang and Gungsuh Project Authors (https://github.com/googlefonts/batang) This Font Software is licensed under the SIL Open Font License, Version 1.1. · METADATA.pb: designer "HanYang I&C Co." · license "OFL"
+넣는 법: 
+출처 표기: 바탕 (Batang) — SIL OFL 1.1

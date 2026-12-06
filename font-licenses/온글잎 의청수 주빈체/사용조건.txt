@@ -1,0 +1,6 @@
+글꼴: 온글잎 의청수 주빈체
+라이선스: SIL OFL 1.1
+공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329090&menuNo=200195
+원문: 이용조건 그림 대체 글 "OFL(OPEN FONT LICENSE)" · 저작권자 (주)보이저엑스·의왕시청소년수련관
+넣는 법: woff2 OK
+출처 표기: 온글잎 의청수 주빈체 © (주)보이저엑스 — SIL Open Font License 1.1 (OFL 전문 동봉)

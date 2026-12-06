@@ -1,0 +1,6 @@
+글꼴: 창원단감아삭체
+라이선스: 공공누리 1유형
+공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288462&menuNo=200195 · https://www.changwon.go.kr/cwportal/depart/11071/11079/13531.web
+원문: 공유마당 이용조건(저작권자 창원시): "공공누리 공공저작물 자유이용허락 1유형 출처표시"
+넣는 법: woff2 OK
+출처 표기: 본 저작물은 '창원시'에서 공공누리 제1유형으로 개방한 '창원단감아삭체'을(를) 이용하였으며, 해당 저작물은 'https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288462&menuNo=200195'에서 무료로 내려받을 수 있습니다.

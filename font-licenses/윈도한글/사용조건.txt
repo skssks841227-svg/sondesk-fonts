@@ -1,0 +1,8 @@
+글꼴: 윈도한글
+라이선스: MIT (파일 이름표는 OFL 1.1)
+공식 주소: https://raw.githubusercontent.com/quiple/winkor/main/LICENSE
+원문: MIT License Copyright (c) 2022 Minseo Lee Permission is hereby granted, free of charge, ...
+넣는 법: woff2 OK
+출처 표기: 윈도한글 © 2022 Minseo Lee — MIT License 전문 동봉 (글꼴 이름표의 OFL 1.1 전문도 같이)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

@@ -1,0 +1,6 @@
+글꼴: 안동월영교체
+라이선스: 공공누리 1유형
+공식 주소: https://www.andong.go.kr/portal/contents.do?mId=0301030500 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288376&menuNo=200195
+원문: 안동서체는 누구나 무료로 다운로드 받아 사용할 수 있습니다. ... / "본 공공저작물은 공공누리 \"출처표시\" 조건에 따라 이용할 수 있습니다." / 공유마당: 1유형 출처표시
+넣는 법: woff2 OK
+출처 표기: 본 저작물은 '안동시'에서 공공누리 제1유형으로 개방한 '안동월영교체'을(를) 이용하였으며, 해당 저작물은 'https://www.andong.go.kr/portal/contents.do?mId=0301030500'에서 무료로 내려받을 수 있습니다.

@@ -1,0 +1,8 @@
+글꼴: KCC무럭무럭체
+라이선스: SIL OFL 1.1
+공식 주소: https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
+원문: [KCC김환기체 와 같은 원문] 이용조건 그림 대체 글 "OFL(OPEN FONT LICENSE)" (openfontlicense.org 로 이어짐 · 저작권자 = 공유마당 운영 기관 한국저작권위원회)
+넣는 법: woff2 OK
+출처 표기: KCC무럭무럭체 © 한국저작권위원회 — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

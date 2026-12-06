@@ -1,0 +1,6 @@
+글꼴: 원티드 산스 (Wanted Sans)
+라이선스: SIL OFL 1.1
+공식 주소: https://github.com/wanteddev/wanted-sans/blob/main/OFL.txt
+원문: Copyright 2024 The Wanted Sans Project Authors (https://github.com/wanteddev/wanted-sans) This Font Software is licensed under the SIL Open Font License, Version 1.1.
+넣는 법: woff2 가능 (예약 글꼴 이름 없음)
+출처 표기: 원티드 산스 (Wanted Sans) — SIL OFL 1.1

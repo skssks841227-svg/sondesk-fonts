@@ -1,0 +1,8 @@
+글꼴: LXGW 문해 KR
+라이선스: SIL OFL 1.1
+공식 주소: https://github.com/lxgw/LxgwWenkaiKR/blob/HEAD/OFL.txt
+원문: This Font Software is licensed under the SIL Open Font License, Version 1.1. / README: you can use, embed, modify and redistribute this font freely and free of charge, even commercial uses.
+넣는 법: woff2 OK
+출처 표기: LXGW 문해 KR © 만든 곳 (동봉 OFL.txt 의 저작권 줄 그대로) — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

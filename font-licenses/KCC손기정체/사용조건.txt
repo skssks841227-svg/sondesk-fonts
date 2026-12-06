@@ -1,0 +1,8 @@
+글꼴: KCC손기정체
+라이선스: SIL OFL 1.1
+공식 주소: https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
+원문: 공유마당 안심글꼴 OFL 칸(button/ofl 그림) 'KCC○○체 ,저작권자 : 한국저작권위원회' / 위원회 OFL 안내: '폰트 파일 자체의 유료 판매를 금지하며 연구, 수정, 재배포가 가능합니다. … 수정된 폰트를 포함하여 다른 소프트웨어와 함께 묶음(패키지), 삽입, 재배포가 가능합니다.' (※ 이용조건 이외의 이용은 저작권자와 별도 협의)
+넣는 법: woff2 OK
+출처 표기: KCC손기정체 © 한국저작권위원회 — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

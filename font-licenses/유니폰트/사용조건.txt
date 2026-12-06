@@ -1,0 +1,8 @@
+글꼴: 유니폰트
+라이선스: SIL OFL 1.1 (만든 글꼴) · 소스는 GPL
+공식 주소: https://unifoundry.com/LICENSE.txt
+원문: The license for the compiled fonts is covered by the SIL Open Font License version 1.1
+넣는 법: woff2 OK
+출처 표기: 유니폰트 © Unifoundry — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

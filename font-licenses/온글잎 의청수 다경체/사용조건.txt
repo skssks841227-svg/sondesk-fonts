@@ -1,0 +1,6 @@
+글꼴: 온글잎 의청수 다경체
+라이선스: SIL OFL 1.1
+공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329086&menuNo=200195
+원문: 공유마당 작품 페이지 라이선스 표시 = 'OFL(OPEN FONT LICENSE)' (openfontlicense.org 연결) · 받은 zip 안 OFL.txt = SIL OPEN FONT LICENSE Version 1.1
+넣는 법: woff2 OK
+출처 표기: 온글잎 의청수 다경체 © (주)보이저엑스 — SIL Open Font License 1.1 (OFL 전문 동봉)

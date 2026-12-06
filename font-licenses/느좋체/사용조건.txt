@@ -1,0 +1,6 @@
+글꼴: 느좋체
+라이선스: SIL OFL 1.1 (프리텐다드 파생)
+공식 주소: https://blog.naver.com/aiollcut/224378366021 (AI올컷 공식 블로그 · 첨부 느좋체.zip)
+원문: 이 폰트는 프리텐다드(Pretendard)를 베이스로 제작되었습니다. 프리텐다드는 SIL Open Font License 1.1(OFL)을 따르며, OFL 라이선스 하에서 폰트의 수정 및 재배포는 동일 라이선스를 유지하는 조건으로 허용됩니다. 본 나눔 파일도 SIL OFL 1.1을 적용하며, 개인 및 상업적 사용 모두 무료입니다. · 파일 이름표 13번: "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+넣는 법: 
+출처 표기: 느좋체 — SIL OFL 1.1 (프리텐다드 파생)

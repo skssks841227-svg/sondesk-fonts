@@ -1,0 +1,8 @@
+글꼴: 하다 바탕
+라이선스: SIL OFL 1.1
+공식 주소: https://github.com/hada0127/hada-type/blob/main/LICENSE.txt · https://hada-type.com
+원문: Copyright 2026 Hada Type Foundry. This Font Software is licensed under the SIL Open Font License, Version 1.1. / hada-type.com: "완성된 파일은 OFL 1.1로 배포하며"
+넣는 법: woff2 OK
+출처 표기: 하다 바탕 © 2026 Hada Type Foundry — SIL Open Font License 1.1 (OFL 전문 동봉)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

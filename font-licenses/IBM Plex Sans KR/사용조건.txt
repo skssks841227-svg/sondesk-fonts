@@ -1,0 +1,8 @@
+글꼴: IBM Plex Sans KR
+라이선스: SIL OFL 1.1
+공식 주소: https://github.com/google/fonts/blob/main/ofl/ibmplexsanskr/OFL.txt
+원문: This Font Software is licensed under the SIL Open Font License, Version 1.1. (Copyright © 2017 IBM Corp. with Reserved Font Name Plex)
+넣는 법: original ttf only (예약 글꼴 이름 + OFL "by changing formats" = 수정본)
+출처 표기: IBM Plex Sans KR © 2017 IBM Corp — SIL Open Font License 1.1 (OFL 전문 동봉 · 예약 글꼴 이름 있음)
+
+※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것
