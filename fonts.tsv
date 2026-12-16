@@ -1,201 +1,998 @@
-file	md5	size	family	official
-A2Z-4Regular.ttf	2e90fed44b512d4bc0c5d018e713410b	703088	A2Z 4 Regular	https://github.com/Freesentation/A2Z (공식 저장소 ttf/에이투지체-4Regular.ttf 이름표 13번)
-ANDONG 264 TTF.ttf	37df530548ca2fa5bfeed8c89db4a868	2090300	안동 이육사체 TTF	https://www.andong.go.kr/portal/contents.do?mId=0301030500
-AstaSans[wght].ttf	e1d1e6d41688f83870d6457f0f07c508	5771772	Asta Sans Light	https://github.com/google/fonts/blob/main/ofl/astasans/OFL.txt
-BagelFatOne-Regular.ttf	a0554358686579586200c1c20e8871b6	1585984	Bagel Fat One Regular	https://github.com/google/fonts (ofl/bagelfatone/OFL.txt)
-BangrangChronicle_Regular.ttf	6970a3328fda360bb5d41f974d5dc7a7	3064428	방랑 기록체 Regular	https://github.com/monodass-create/bangrang-fonts/blob/main/OFL.txt
-BangrangUI_Regular.ttf	07fad7cac021ffab92dd11470be65c08	1795660	방랑 UI체 Regular	https://github.com/monodass-create/bangrang-fonts/blob/main/OFL.txt
-BlackAndWhitePicture-Regular.ttf	3cc59bf7c9da2cd23076d766054553bf	9606352	Black And White Picture Regular	https://github.com/google/fonts (ofl/blackandwhitepicture/OFL.txt)
-BlackHanSans-Regular.ttf	cc578387e3b6016b2c40847fc314cc2b	998424	검은고딕 Regular	https://github.com/google/fonts (ofl/blackhansans/OFL.txt)
-BMHANNA_11yrs_ttf.ttf	c064e4593c51ae3a306f0ddced0dc7c7	1293272	배달의민족 한나는 열한살	https://www.woowahan.com/fonts
-Cafe24Classictype-v1.1.ttf	a8fe07f4901dee4587b4d32ed3973181	2512660	카페24 클래식타입 Regular	https://fonts.cafe24.com (License-Classictype.pdf)
-Cafe24Dangdanghae-v2.0.ttf	7aa8abdde48eda3d417b23ded59085fa	2139296	카페24 당당해	https://fonts.cafe24.com (License-Dangdanghae.pdf)
-Cafe24Danjunghae-v2.0.ttf	4f7d8c16cbf366b7e6f1c6408d16ae6a	2538588	카페24 단정해	https://fonts.cafe24.com (License-Danjunghae.pdf)
-Cafe24DongdongRegular.ttf	9d0e48ebec6a8d5fc78c1dc83a81c31b	8175088	Cafe24 동동 레귤러	https://fonts.cafe24.com (공식 받기 zip 안 License-*.pdf · 사이트 '모든 사용자에게 무료로 제공되며 상업적인 사용이 가능합니다')
-Cafe24Moyamoya-Regular-v1.0.ttf	f4e615a05b6845629d2ff757c530c771	798256	카페24 모야모야 Regular	https://fonts.cafe24.com (License-Moyamoya.pdf)
-Cafe24Oneprettynight-v2.0.ttf	729a2b4d2685ee2a285ffd48329ec2c0	6417080	카페24 고운밤	https://fonts.cafe24.com (공식 zip 안 License-Oneprettynight.pdf)
-Cafe24PROSlimFit.ttf	f1b15896b41cd33b0ee54267f9192cdf	798372	카페24 프로슬림 핏	https://fonts.cafe24.com (공식 받기 zip 안 License-*.pdf · 사이트 '모든 사용자에게 무료로 제공되며 상업적인 사용이 가능합니다')
-Cafe24Shiningstar-v2.0.ttf	2f3e971aa3de5ae106396b8666d77b0d	9172384	카페24 빛나는별 Regular	https://fonts.cafe24.com (공식 받기 zip 안 License-*.pdf · 사이트 '모든 사용자에게 무료로 제공되며 상업적인 사용이 가능합니다')
-Cafe24Simplehae-v2.0.ttf	512c34e77cabc5dbe85521dabbeb73f8	2019940	카페24 심플해	https://fonts.cafe24.com (공식 받기 zip 안 License-*.pdf · 사이트 '모든 사용자에게 무료로 제공되며 상업적인 사용이 가능합니다')
-Cafe24SsukssukRegular.ttf	89580dc54e499bd697f5011386f8959f	9053076	카페24 쑥쑥 레귤러	https://fonts.cafe24.com (공식 받기 zip 안 License-*.pdf · 사이트 '모든 사용자에게 무료로 제공되며 상업적인 사용이 가능합니다')
-Cafe24Ssurround-v2.0.ttf	d57278f3f5c47c22d6f28d385213dfcc	3844448	카페24 써라운드	https://fonts.cafe24.com (License-Ssurround.pdf)
-Cafe24Supermagic-Regular-v1.0.ttf	666103069880d163f82103c835d866d8	5592920	카페24 슈퍼매직 Regular	https://fonts.cafe24.com (공식 받기 zip 안 License-*.pdf · 사이트 '모든 사용자에게 무료로 제공되며 상업적인 사용이 가능합니다')
-Cafe24Syongsyong-v2.0.ttf	8b5b1dcebec99c579d2d737fd4ab8899	5215780	카페24 숑숑	https://fonts.cafe24.com (License-Syongsyong.pdf)
-ChusaLove.ttf	53e69e0595e3cc8247a32696a078a439	16147808	추사사랑	https://www.yesan.go.kr/kor/sub05_02_05.do · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288474&menuNo=200195
-CuteFont-Regular.ttf	1f95a471d40d82498313b1ce3ce1691e	1027936	Cute Font Regular	https://github.com/google/fonts (ofl/cutefont/OFL.txt)
-dalmoori.ttf	21dd360c22b1a51d4f6163afa0a7b0a7	1468304	dalmoori	https://raw.githubusercontent.com/RanolP/dalmoori-font/main/LICENSE
-DeltaGlassKR.ttf	e3437255c52b30d45e62f1033e87677d	3493092	DeltaGlassKR regular	https://eocnd1116.github.io/qhtjrFont/index.html
-Diphylleia-Regular.ttf	7998a687fc25623657c588ec2d11f6af	1947768	Diphylleia Regular	https://github.com/google/fonts (ofl/diphylleia/OFL.txt)
-DoHyeon-Regular.ttf	7a1fcce495fba0b2009d3a484222abd1	879764	Do Hyeon Regular	https://github.com/google/fonts (ofl/dohyeon/OFL.txt)
-Dongle-Regular.ttf	4b901221be08becc8439fca3c38204e7	4458600	Dongle Regular	https://github.com/google/fonts (ofl/dongle/OFL.txt)
-DreamHeumulKR.ttf	cf39ba45d0e4397b2f9d3aa6b2371852	3248128	DreamHeumulKR Regular	https://eocnd1116.github.io/qhtjrFont/index.html
-EastSeaDokdo-Regular.ttf	22c6b99fa7c1c3d7c341fcba9c469991	3178684	Daehan Minguk Dokdo Regular	https://github.com/google/fonts (ofl/eastseadokdo/OFL.txt)
-ElectricalSafetyRegularTTF.ttf	9b3f66f70fe42b6e6c472bbce4715ffe	1598656	전기안전체 Regular TTF	https://kesco.or.kr/bbs/pr/selectBbs.do?bbs_code=PRB00012&bbs_seq=167561
-EunpyeongSagaDogseoText-Regular.ttf	a502cd794e5eada7fa03445c99a25fad	987712	은평사가독서체 본문용	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382162
-EunpyeongSagaDogseoTitle-Regular.ttf	35fd1498b179e00d0b2841d8f84a3c9d	1064384	은평사가독서체 제목용	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382162
-exqt.ttf	6cd5f0e42e8854ac75264a820c0f4545	470960	exqt	https://blog.naver.com/exqt_/222480693731
-Galmuri11.ttf	5dad02a56ff04ece1957ed2487408e9c	5376428	Galmuri11 Regular	https://raw.githubusercontent.com/quiple/galmuri/main/ofl.md
-Galmuri14.ttf	f82a05bc7fd585058a5a26df9efa4535	5636376	Galmuri14 Regular	https://raw.githubusercontent.com/quiple/galmuri/main/ofl.md
-Galmuri7.ttf	a0677a18b267416294547a3c85b3e71d	3702440	Galmuri7 Regular	https://raw.githubusercontent.com/quiple/galmuri/main/ofl.md
-Galmuri9.ttf	1b7be74a27bfd2a7ed103787ded90f05	4649144	Galmuri9 Regular	https://raw.githubusercontent.com/quiple/galmuri/main/ofl.md
-GamjaFlower-Regular.ttf	927ba378cb40bc271b520724e5e028ed	12615444	Gamja Flower Regular	https://github.com/google/fonts (ofl/gamjaflower/OFL.txt)
-GamtanRoadBatangRegularTTF.ttf	46dddeb7d0b5935b91a157c29b1c6f28	2231036	감탄로드바탕체 Regular TTF	https://www.taebaek.go.kr/www/contents.do?key=1872 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13371583&menuNo=200195
-GasoekOne-Regular.ttf	6d8eba476e30e5f51075739e8073b831	1061372	Gasoek One Regular	https://github.com/google/fonts (ofl/gasoekone/OFL.txt)
-GimpoBatang.ttf	d8452a6b97faf5ace1377b68dd484615	3103608	김포평화바탕	https://www.gimpo.go.kr/portal/contents.do?key=2688
-GimpoTitle.ttf	5861b8fe199a28e3448436ed059f3879	1865320	김포평화제목	https://www.gimpo.go.kr/portal/contents.do?key=2688
-GmarketSansTTFMedium.ttf	96b4a5b8dfa689a32dd322793d660298	2417020	G마켓 산스 TTF Medium	https://corp.gmarket.com/fonts/
-GothicA1-Regular.ttf	60ad184be4cf42b35c470da37b0e9174	2295400	고딕 A1 Regular	https://github.com/google/fonts (ofl/gothica1/OFL.txt)
-GowunBatang-Regular.ttf	e4054a183922aa42c7b7d890017425f6	8433296	Gowun Batang Regular	https://github.com/google/fonts (ofl/gowunbatang/OFL.txt)
-GowunDodum-Regular.ttf	27ffbda086026064d5d967a95c2cbd70	7229088	Gowun Dodum Regular	https://github.com/google/fonts (ofl/gowundodum/OFL.txt)
-GrandifloraOne-Regular.ttf	d222f7b88eaf65d279e9f011ba2b2ae6	2342680	Grandiflora One Regular	https://github.com/google/fonts (ofl/grandifloraone/OFL.txt)
-Gugi-Regular.ttf	243306a46cbd7a5b3334ee498fbdb4af	990856	구기 Regular	https://github.com/google/fonts (ofl/gugi/OFL.txt)
-GyeonggiBatangR.ttf	417c45334598bb95a82e5393ea6a9d65	11218816	경기천년바탕 Regular	https://www.gg.go.kr/contents/contents.do?ciIdx=679&menuId=2457
-GyunGothic-Regular.otf	cb2ada438dcde7127ca91ae3e7dd9a75	2582208	균고딕 보통	https://github.com/ssayuz/gyun-fonts/blob/main/LICENSE.md (소개 https://ssayuz.github.io/gyun-fonts/)
-GyunMyeongjo-Regular.otf	5578e774f68c83b33e06b7402f260df7	7880872	균명조 보통	https://github.com/ssayuz/gyun-fonts/blob/main/LICENSE.md
-HadaBatang-Regular.ttf	ed54a2980f897a5a2e12a0ca9e00d84c	6149900	하다 바탕	https://github.com/hada0127/hada-type/blob/main/LICENSE.txt · https://hada-type.com
-HadaCondensed-Regular.ttf	6d3bcf64b0ae5c5deef2d9c4e2b71f4f	3096368	하다 콘덴스드	https://github.com/hada0127/hada-type/blob/HEAD/LICENSE.txt
-Hahmlet[wght].ttf	786e5830067de4bc545a106a35399873	3559144	함렡	https://github.com/google/fonts (ofl/hahmlet/OFL.txt)
-Hangeuljaemin6.0-Regular.ttf	105a3db38eac6b0000d92068db4ccb17	13133840	한글재민체6.0	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-HiMelody-Regular.ttf	7266e66c0ed6c45aa5f05b8fb5c4900b	12623412	Hi Melody Regular	https://github.com/google/fonts (ofl/himelody/OFL.txt)
-Hoengseong Hanu.ttf	1096b493584a59439594958d051055b1	2211144	횡성한우체	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13302264&menuNo=200195 · https://www.hsg.go.kr/www/contents.do?key=727
-Jaemin.ttf	95ba7cbdafd423a2ec2596116719881d	2427516	한글재민 TTF	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-Jaemin3-Regular.ttf	6abcf15b631fee5d66c0ceebc72fe142	10798560	한글재민3.0	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 (added_1117b.tsv)
-Jua-Regular.ttf	501a644c20f33b8b21cc407fa6a51b75	2119352	Jua Regular	https://github.com/google/fonts (ofl/jua/OFL.txt)
-KakaoBigSans-Regular.ttf	29162b48a27ea6cce693824b7ff90c46	1520544	카카오 큰글씨 Regular	https://raw.githubusercontent.com/kakao/kakao-font/main/README.md
-KakaoSmallSans-Regular.ttf	f01351eb9612aff45f57fc5602bf9e99	1446124	카카오 작은글씨 Regular	https://github.com/kakao/kakao-font/blob/HEAD/Kakao-Small-Sans/OFL.txt
-Katuri.ttf	8619f97dd4b35e689ac2a5ce850e858b	1763212	안동엄마까투리	https://www.andong.go.kr/portal/contents.do?mId=0301030500 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288375&menuNo=200195
-KCC-Ahnchangho.ttf	99d861d0ccdb54000d9167c4d66455d9	15772752	KCC-안창호	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-KCC-Eunyoung.ttf	8559181313cdd12848477e6e95e76114	2461332	KCC-은영체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-KCC-Ganpan.ttf	22cf8895a5e62e769d64a3aef492623e	10640036	KCC-간판체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-KCC-Hanbit.ttf	81b26c915cce39c2a1f98b7c5fc5b732	5117592	KCC-한빛	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-KCC-Jeongbeom.ttf	f5c452cb89f45cddd2291c1a79352a76	12247968	KCC정범체	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13300206&menuNo=200023
-KCC-Kimhoon.ttf	cfa60db36f640891ef188e3765292ac6	2643196	KCC-김훈체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-KCC-Kimhwanki.ttf	a3f050e8eb72560b37fe907c22fd6105	7899320	KCC김환기체	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13300207&menuNo=200023
-KCC-Sonkeechung.ttf	362442942f160eeca66e6a4a9eb9cd0b	12390100	KCC-손기정체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-KCCAhnjunggeun.ttf	5f247af23f8fa46f9086dd218e8ac7b7	2488012	KCC안중근체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-KCCBangJeonghwanTTF.ttf	adb079e31f0e5d70e2f590908dbf230a	11930292	KCC방정환체 TTF	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-KCCChassam.ttf	eaf13d2a9cfc9a89d3eb94c2e6eecfe1	13187248	KCC차쌤체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-KCCDodamdodam.ttf	3a4cbb6737b3835e79f8e87b3b138ab6	3213708	KCC도담도담체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-KCCHyerimTTF.ttf	b54e10f0cbdf856ef40bc2ec66e912c5	17086796	KCC혜림체 TTF	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-KCCImkwontaek.ttf	67214c3378a99b51c6a48147eb3ba63d	21412648	KCC임권택체	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-KCCMurukmuruk.ttf	7aef94a222ddbf01b194ceb643ebaf46	8992568	KCC무럭무럭	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323
-KimjungchulGothic-Regular.ttf	76f4259119a89c0fbff401bd2ac78b78	5357444	Kim jung chul Gothic Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304541&menuNo=200195
-KimjungchulMyungjo-Regular.ttf	a6f4320b760fc8a5b5ae25bfa5809326	12127120	Kim jung chul Myungjo Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304542&menuNo=200195
-KimjungchulScript-Regular.ttf	11b7a088780cf820526d3319af11fc3d	7140792	Kim jung chul Script Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13328949&menuNo=200195
-KIMM_Light.ttf	aeb1cb218a6e37f96b75ec45fa17ad9f	973976	한국기계연구원_Light	https://www.kimm.re.kr/webfont
-KirangHaerang-Regular.ttf	660ad5f7e26efcc5b591651a5b581547	5995608	Kirang Haerang Regular	https://github.com/google/fonts (ofl/kiranghaerang/OFL.txt)
-KNPSBandali-Regular.ttf	5dc0f3c71c3cad39a5165bafe783f8f0	2455680	국립공원 반달이	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288477
-KNPSKkomi-Regular.ttf	2e88255ab77b37136e427d23123ede33	3178080	국립공원 꼬미	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288476
-Limgul11.otf	d6c7217bb39c0d19a0d6d8d8e2f7da52	434104	림굴11 Regular	https://monadabxy.com/fonts/limgul/
-LINESeedKR-Rg.ttf	b54160268ce2bd762604d89f650daaff	3422600	LINE Seed Sans KR Regular	https://seed.line.me/index_kr.html
-LXGWMarkerGothicKR-Regular.ttf	f19d4bc03152f940709a17eeff948585	1732696	LXGW 마커고딕 KR	https://raw.githubusercontent.com/lxgw/LxgwMarkerGothicKR/main/OFL.txt
-LXGWWenKaiKR-Regular.ttf	a5e370fc5550e159e8dc3a72f71f1650	13930700	LXGW 문해 KR	https://github.com/lxgw/LxgwWenkaiKR/blob/HEAD/OFL.txt
-MBC 1961 M.ttf	a5e28a624c2b4cfb82637de0b59b8028	557560	MBC 1961 Medium	https://www.imbc.com/mbc1961font/
-MoiraiOne-Regular.ttf	9da0e1a13f874470bdb9ae14bf9adccb	2102128	Moirai One Regular	https://github.com/google/fonts (ofl/moiraione/OFL.txt)
-Mona10.ttf	229ad665c511d43cb660cf7e9c727774	2861468	모나10 Regular	https://monadabxy.com/fonts/mona/
-Mona10x12.ttf	1af6e06038170cd191dd791a463a9e9c	1879292	모나10x12 Regular	https://monadabxy.com/fonts/mona/
-Mona12.ttf	73e3c854dd5ded3f69c646783cdbe4c7	9398168	모나12 Regular	https://monadabxy.com/fonts/mona/
-Mona8x12.ttf	fc905aae0401e08c6d5e7f5d91959357	2470828	모나8x12 Regular	https://monadabxy.com/fonts/mona/
-MSX1_Korean_pre_alpha_0.0.1.ttf	999095c7cd03df90acd6a1c9d49f8d8e	2061528	MSX1 Korean	https://raw.githubusercontent.com/nwah/korean-msx-font/main/LICENSE
-MunhwajaeDolbomRegular.ttf	c13cfac3eae1c246b9179c6edc0d0687	807264	문화재돌봄체 Regular	https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=19633&no=26293&bbzId=newpublic&mn=NS_01_01 (첨부 문화재돌봄체_매뉴얼북.pdf)
-NaemkungTypewriter_Regular.ttf	f354e17be38566055454cbb2fd6ab2c7	614544	냄쿵타자기 Regular	https://github.com/naemkung-company/naemkung-typewriter/blob/main/OFL.txt
-NotoSerifKR[wght].ttf	405952ac5840c7bf6cff7ba642478f1b	23795420	Noto Serif KR ExtraLight	https://github.com/google/fonts (ofl/notoserifkr/OFL.txt)
-Orbit-Regular.ttf	1ef2c21f83cade902f2a84e9668a1645	784480	Orbit Regular	https://github.com/google/fonts (ofl/orbit/OFL.txt)
-Ownglyph_2022_UWY_Da_Gyeong-Rg.ttf	400c4d49e2ba8b7b1fbf2ca0cd6adead	1188612	온글잎 의청수 다경체 Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329086&menuNo=200195
-Ownglyph_2022_UWY_Jae_Seon-Rg.ttf	3b26013f40a6505307688146c2857189	1489076	온글잎 의청수 재선체 Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329089&menuNo=200195
-Ownglyph_2022_UWY_Joo_Bin-Rg.ttf	ec7e7187d30c605cebd34061346aa4d5	1428272	온글잎 의청수 주빈체 Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329090&menuNo=200195
-Ownglyph_2022_UWY_Si_Woo-Rg.ttf	1934d5bf54ea01e7c307f7bbb0320130	1463072	온글잎 의청수 시우체 Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329087&menuNo=200195
-Ownglyph_2022_UWY_Yoon_Yeong-Rg.ttf	c8608c28cf1ac987dd8c114a9b2e3f7a	1267212	온글잎 의청수 윤영체 Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13329088&menuNo=200195
-Pak_Yong_jun.ttf	728f4fe7bb8d190cca8be50b8b3249fa	8195876	박용준 투사회보	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304318&menuNo=200195
-Paperlogy-4Regular.ttf	d77070be3b155c641c94dd7d5b08ddec	1312616	Paperlogy 4 Regular	https://raw.githubusercontent.com/Freesentation/paperlogy/main/OFL%20license.txt
-PoorStory-Regular.ttf	89a55e918c1baddd418f15811decdf30	3966768	Poor Story Regular	https://github.com/google/fonts (ofl/poorstory/OFL.txt)
-SDSamliphopangche_Basic.ttf	055a56b27ccc0a59d52086e12f63c9aa	778748	Sandoll 삼립호빵체 TTF Basic	https://www.sandollcloud.com/free-font/15539/Sandoll-Samliphopangche (제작·공동 저작권자 산돌의 공식 배포처)
-SeochoBatang-Regular.ttf	59862ef892eb00cec3c05073721e49ee	12789804	서초바탕 Regular	https://casedock.cloud/font
-SeochoDotum-Regular.ttf	8b65442872c5ebd54a3fe2d068d6921f	5808384	서초돋움 Regular	https://casedock.cloud/font
-Seolnong-1.003_Seolnong-Regular.ttf	92cb25c56acdace255beb6d9ed90dda9	1126924	설농체 Regular	https://github.com/dolsup/seolnong/blob/main/OFL.txt
-SF레몬빙수-TTF.ttf	e585b203fcceac67f34db1882dc264c7	721252	SF레몬빙수	https://blog.naver.com/snowfrost001/222137121435 (+ 공지 222287054506)
-SF망고빙수 TTF.ttf	5efae155cc0659c6f7737982827cfafd	2184840	SF망고빙수	https://blog.naver.com/snowfrost001/221936136016 (+ 공지 222287054506)
-SF싸락눈-TTF.ttf	1e14f307d55085b53354151b84bab890	485748	SF싸락눈	https://blog.naver.com/snowfrost001/221895505587 (+ 공지 222287054506)
-SF함박눈TTF.ttf	a2f77b98da0452bf6bcebf5bb6d3ef78	5920216	SF함박눈	https://blog.naver.com/snowfrost001/221708816790 (+ 공지 '폰트 사용 범위 안내' https://blog.naver.com/snowfrost001/222287054506)
-SingleDay-Regular.ttf	90024dafb97543789d7acb411f2df411	816524	Single Day Regular	https://github.com/google/fonts (ofl/singleday/OFL.txt)
-SongMyung-Regular.ttf	e0f93d9e392365e35738c379bb7209a6	2035300	Song Myung Regular	https://github.com/google/fonts (ofl/songmyung/OFL.txt)
-Stylish-Regular.ttf	47416c62f2248f2e0e293bab93d35590	10854004	Stylish Regular	https://github.com/google/fonts (ofl/stylish/OFL.txt)
-Suhgung11.otf	8bee43486085a2505dad109952172c59	458692	서궁11 Regular	https://monadabxy.com/fonts/suhgung/
-Sumunjang_BodyM.ttf	77528a78c1816c474c0f4e5653c1b352	2196968	경복궁수문장_본문M	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382192 (제목M) · 13382187~13382191
-Sumunjang_TitleM.ttf	f3db921b4062719e4cf1ef532e7047e5	2645584	경복궁수문장_제목M	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382192 (제목M) · 13382187~13382191
-SuncheonR.ttf	e44c2fc3bce46130ddfe33e953593fde	2569604	순천 R	https://www.suncheon.go.kr/kr/info/0003/0001/0003 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288374&menuNo=200195
-Sunflower-Bold.ttf	8dbb2e469bd680b742efb483f099ca7d	746300	Sunflower Bold	https://github.com/google/fonts (ofl/sunflower/OFL.txt)
-TAEBAEKfont.ttf	1a73fcdae98c8a691d3d199ebad2109f	1099540	태백체	https://www.taebaek.go.kr/www/contents.do?key=1857
-Tangba11.otf	cc0255f5381a4b5bd57d1bfb0e23fa69	457164	탕바11 Regular	https://monadabxy.com/fonts/tangba/
-TheCircleM.ttf	5123205223b0dcc640503cca8f22ea68	632672	동그라미재단M	http://www.thecircle.or.kr/kor/data-room/circle-font.html
-UhBeeann.ttf	54da7651e8a2fc3975ae0ca1b00719d3	651328	UhBee ann	https://uhb.kr/uhbeefont/ann/
-UhBeebaby.ttf	2940a8de07b3bd316269bdc1e0312036	592840	UhBee baby	https://uhb.kr/uhbeefont/baby/
-UhBeeBanynany.ttf	8244ea792614beb083e61009343ab03b	489640	UhBee Banynany	https://uhb.kr/uhbeefont/banynany/
-UhBeeBEOJJI.ttf	e473cc46a85d193f761f76d79f0d94b5	710388	UhBee BEOJJI	https://uhb.kr/uhbeefont/beojji/
-UhBeeBongSik.ttf	c534a3f513d4627967e49d993309b61d	553060	UhBee BongSik	https://uhb.kr/uhbeefont/bongsik/
-UhBeeddolyoung.ttf	16ec91f3fcdd1cc67a36fc66fdb3ac3c	568560	UhBee ddolyoung	https://uhb.kr/uhbeefont/ddolyoung/
-UhBeeDDOYO.ttf	93049633dc43e0b50a707f15c00f3121	601712	UhBee DDOYO	https://uhb.kr/uhbeefont/ddoyo/
-UhBeeDongKyung.ttf	28ad3654c2ce60d854a0a2f5a1773449	670204	UhBee DongKyung	https://uhb.kr/uhbeefont/dongkyung/
-UhBeeDoolDool.ttf	ee27d163673a29f5881d3032d8cf8fbf	539632	UhBee DoolDool	https://uhb.kr/uhbeefont/dooldool/
-UhBeeEUNKYUNG.ttf	c648ec2d564d68a4ad0ad43198155273	690368	UhBee EUN KYUNG	https://uhb.kr/uhbeefont/eunkyung/
-UhBeeGENWOO.ttf	20cbdb4e928b5fc85081f0319ed0e5e1	678092	UhBee GEN WOO	https://uhb.kr/uhbeefont/genwoo/
-UhBeeHanbee.ttf	0d847f4a90ec8125060482f05f78187d	603412	UhBee Hanbee	https://uhb.kr/uhbeefont/hanbee/
-UhBeeHyeki.ttf	5150859a9838ec48630141070393bc30	665616	UhBee Hyeki	https://uhb.kr/uhbeefont/hyeki/
-UhBeeKang-Ja.ttf	09ff99bda26ff991d8fc9ed1441bdfd6	801096	UhBee Kang-Ja	https://uhb.kr/uhbeefont/kang-ja/
-UhBeeMardyu.ttf	aea6c2c4e96ed3c83f8d3a7a28414e42	525544	UhBee Mardyu	https://uhb.kr/uhbeefont/mardyu/
-UhBeematsuko.ttf	13ffc2cbbd1c7874713ac57e70b485bd	580480	UhBee matsuko	https://uhb.kr/uhbeefont/matsuko/
-UhBeeMiMi.ttf	cf8ed11877df34ae7b7c84d581a2b41a	673556	UhBee MiMi	https://uhb.kr/uhbeefont/mimi/
-UhBeeMiwan.ttf	58f3106195223a912f2785e9ccbce40a	665508	UhBee Miwan	https://uhb.kr/uhbeefont/miwan/
-UhBeeMotomi.ttf	4ac78093837307fff5551b25a4c11ed1	637976	UhBee Motomi	https://uhb.kr/uhbeefont/motomi/
-UhBeemunseulye.ttf	9deceb8b30324cd995a3602765264609	657960	UhBee mun seul ye	https://uhb.kr/uhbeefont/munseulye/
-UhBeeMyHusband.ttf	630d512803d51b64d9d2c7dc8d1e3dba	727368	UhBee My Husband	https://uhb.kr/uhbeefont/myhusband/
-UhBeemysen.ttf	80391fa99b532fc5cb0d3ccf0472302a	600920	UhBee mysen	https://uhb.kr/uhbeefont/mysen/
-UhBeeNahyun.ttf	22afc44e6a2cbc499fefb6b3f967d4fb	623616	Uhbee NaHyun	https://uhb.kr/uhbeefont/nahyun/
-UhBeenamsoyoung.ttf	25e81687e054193cb0d3ca3ac3c763fa	879380	UhBee namsoyoung	https://uhb.kr/uhbeefont/namsoyoung/
-UhBeeRami.ttf	c525968c54fff54af9f97c3eecb4cd28	735456	UhBee Rami	https://uhb.kr/uhbeefont/rami/
-UhBeeRice.ttf	1033f8418ce2abce9430d4c5a72ae120	803396	UhBee Rice	https://uhb.kr/uhbeefont/rice/
-UhBeeRingRing.ttf	a049850fae292e11b4a5b9e03b61db99	464572	UhBee RingRing	https://uhb.kr/uhbeefont/ringring/
-UhBeeRyuga.ttf	6fe2632988c27b9e7b3332cc923d874e	785256	UhBee Ryuga	https://uhb.kr/uhbeefont/ryuga/
-UhBeeSe_hyun.ttf	b70e7c042deeed25b01dc2c293227b3a	666996	UhBee Se_hyun	https://uhb.kr/uhbeefont/se-hyun/
-UhBeeSeulvely.ttf	6ec87fb513d575a7786248e5ba0a657e	651128	UhBee Seulvely	https://uhb.kr/uhbeefont/seulvely/
-UhBeeSimplegirl.ttf	44c9d54771122fa05e187de1522fb1a2	569116	UhBee Simple girl	https://uhb.kr/uhbeefont/simplegirl/
-UhBeesong.ttf	f3c419ba97cefb9a811c7d0d2223d6a5	488880	UhBee song	https://uhb.kr/uhbeefont/song/
-UhBeeStrawberry.ttf	af279e7d2cdea300873919beba1f1a6c	539260	UhBee Strawberry	https://uhb.kr/uhbeefont/strawberry/
-UhBeeSunhong.ttf	e05f9b8e227821d5863abbf7cdb3f1c1	873648	UhBee Sunhong	https://uhb.kr/uhbeefont/sunhong/
-UhBeeTokki.ttf	518421ecb89c138c656f8187c88f0473	757908	UhBee Tokki	https://uhb.kr/uhbeefont/tokki/
-UhBeeUJong.ttf	3e3292943d6144a44c83c479a6e78d99	451244	UhBee UJong	https://uhb.kr/uhbeefont/ujong/
-UhBeewockedwoman.ttf	89a6fc649d06d131b1be48fa699b1ab2	581524	UhBee wocked woman	https://uhb.kr/uhbeefont/wockedwoman/
-UhBeeWyum.ttf	4606345f773d062778e19034b813800a	587380	UhBee W yum	https://uhb.kr/uhbeefont/wyum/
-UhBeeYanNeu.ttf	5a224b16ae95d475160f07c996e60986	759548	UhBee YanNeu	https://uhb.kr/uhbeefont/yanneu/
-UhBeeyehee.ttf	f14b3213f25a2c836bae4bfddc22c0b1	659680	UhBee yehee	https://uhb.kr/uhbeefont/yehee/
-UhBeeYeonie.ttf	f324e1153030e3bc30b10c7bb141ad7f	661820	UhBee Yeonie	https://uhb.kr/uhbeefont/yeonie/
-UhBeeYiseul.ttf	d6dfab0c9d35433ebeb72adb32fadff9	685648	UhBee Yiseul	https://uhb.kr/uhbeefont/yiseul/
-UhBeeZIGLE.ttf	b05742891312b0fc4baa917d51d7bc0b	690164	UhBee ZIGLE	https://uhb.kr/uhbeefont/zigle/
-Umdot11.otf	09ff61e1f72f7d3f4eba84dae80735bc	425152	움돋11 Regular	https://monadabxy.com/fonts/umdot/
-unifont-18.0.01.otf	33a81a6d92aa0d9991d4629252c64200	5320148	Unifont	https://unifoundry.com/LICENSE.txt
-UNPEOPLEGothicUNI.ttf	58f05b9665474ea5133c424e07dd8f69	2495412	유앤피플 고딕 UNI	https://gongu.copyright.or.kr/gongu/singl/wrtContent/freeFont.do?menuNo=200323 · OFL 안내 https://gongu.copyright.or.kr/gongu/bbs/B0000024/list.do?menuNo=200286
-WAGURI TTF.ttf	a4b809dad66ba1689aeed1f573741616	1429784	와구리체 TTF	https://www.guri.go.kr/www/contents.do?key=6397 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382157&menuNo=200195
-WantedSans-Regular.ttf	47dd353b75dd33bb0ca4a85c9e7f90e8	2401736	Wanted Sans Regular	https://github.com/wanteddev/wanted-sans/blob/main/OFL.txt
-WinKor.ttf	03c9da8001a210f4d60dce1d67027399	832524	WinKor Regular	https://raw.githubusercontent.com/quiple/winkor/main/LICENSE
-Wolyeonggyo.ttf	30fb5b8e0402d3ae2971297f4f359ab1	918788	안동월영교	https://www.andong.go.kr/portal/contents.do?mId=0301030500 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288376&menuNo=200195
-x10y12pxDenkiChipHangul.ttf	af689bd81d0286f23a426798ee44839c	7414220	x10y12pxDenkiChipHangul	https://raw.githubusercontent.com/quiple/x10y12pxDenkiChipHangul/main/OFL.txt
-x12y12pxMaruMinyaHangul.ttf	c77c82ea6b67dabe93e4f1e8b615daf3	5563612	x12y12pxMaruMinyaHangul	https://quiple.dev/font/maruminya-hangul
-yangpyeong_M.ttf	076c4a0a341a4be245b7287a861579a3	1988812	(2) 양평군체 M	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288377&menuNo=200195
-Yeongdo-Rg.ttf	a3b61028c9d79fdb6e57ded32a042875	1628812	영도체	https://www.yeongdo.go.kr/tour/01488/04658.web
-YydimibangBold.ttf	98eed24ed61cc66d9ef02494b25b5551	2986656	영양군 음식디미방 Bold	https://www.yyg.go.kr/www/introduce/yyg_symbol/font
-감탄로드감탄체.ttf	1995e6cb8297a4e8f9369690e8a570b6	12327992	감탄로드감탄체 TTF	https://www.taebaek.go.kr/www/contents.do?key=1872 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13371578&menuNo=200195
-감탄로드돋움체 Regular.ttf	de8bd36da17a6de39153b1d260666e7a	1131808	감탄로드돋움체 Regular TTF	https://www.taebaek.go.kr/www/contents.do?key=1872 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13371580&menuNo=200195
-감탄로드탄탄체.ttf	df964e02a4ba5ad85b1b4904a5208c2f	1166296	감탄로드탄탄체 TTF	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13371585 · https://www.taebaek.go.kr/www/contents.do?key=1872
-경기천년제목 M_경기천년제목_Medium.ttf	8b4a14dd12bb9fce00e2506967de4a86	2974600	경기천년제목 Medium	https://www.gg.go.kr/contents/contents.do?ciIdx=679&menuId=2457
-국립중앙도서관한글.ttf	bbbdda9c6495a9b6ac92d061a06c41c5	1007040	국립중앙도서관한글	https://www.nl.go.kr/NL/contents/N50104020000.do
-느좋체R.ttf	69b6768114a4b242919093a32b886716	2833556	느좋체 R	https://blog.naver.com/aiollcut/224378366021 (AI올컷 공식 블로그 · 첨부 느좋체.zip)
-야놀자 야체 Regular.ttf	d00bc51450296c664573de839711e9d5	1018872	야놀자 야체 Regular	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288257&menuNo=200195
-전남교육또박체 TTF ExtraBold.ttf	9626f806a64903f949191cff5ffffe32	874644	전남교육또박체 TTF Extrabold	https://www.jne.go.kr/main/cm/cntnts/cntntsView.do?mi=1778&cntntsId=620
-전남교육바른체 TTF Light.ttf	1ab64a685083910c5197a39db1c9bc42	2432520	전남교육바른체 TTF Light	https://www.jne.go.kr/main/cm/cntnts/cntntsView.do?mi=1778&cntntsId=620
-전남교육유나체 TTF Regular.ttf	282b119534e8942cab271d10f1ac7651	1396844	전남교육유나체 TTF Regular	https://www.jne.go.kr/main/cm/cntnts/cntntsView.do?mi=1778&cntntsId=620
-중나좋체 Medium.ttf	592f4d29c16715013f5324fc0c9cc9d2	2567892	중나좋체 Medium	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288269&menuNo=200195
-창원단감아삭체.ttf	c8bf47aa3a83e18e08f30ad68a6f11e9	1089672	창원단감아삭 Bold	https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288462&menuNo=200195 · https://www.changwon.go.kr/cwportal/depart/11071/11079/13531.web
-충북대직지체.ttf	d4f4b1ec246a3d1380528fa685d27e3c	1962724	충북대직지체	https://www.cbnu.ac.kr/www/contents.do?key=605 · https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13302267&menuNo=200195
-한굴림체-Regular.ttf	fe2dee39562489e90c81856afe55d157	20448648	한굴림체 Regular	https://blog.naver.com/PostView.naver?blogId=aiollcut&logNo=224434349338
-한글틀고딕.ttf	f276c011c77a4fa9d765ae2ba56f296a	945032	한글틀고딕Regular	https://www.koreafont.com/intro/%ED%95%9C%EA%B8%80%ED%8B%80%EA%B3%A0%EB%94%95/
-한수원_한울림_R.ttf	f0024f169a5c85acb63052367c53dbb5	2921192	한수원 한울림	https://www.khnp.co.kr/main/contents.do?key=2279
+A2Z-4Regular.ttf	A2Z 4 Regular	703088	2e90fed44b512d4bc0c5d018e713410b	OFL-1.1
+ANDONG 264 TTF.ttf	안동 이육사체 TTF	2090300	37df530548ca2fa5bfeed8c89db4a868	OFL-1.1
+AstaSans[wght].ttf	Asta Sans Light	5771772	e1d1e6d41688f83870d6457f0f07c508	OFL-1.1
+BagelFatOne-Regular.ttf	Bagel Fat One Regular	1585984	a0554358686579586200c1c20e8871b6	OFL-1.1
+BangrangChronicle_Regular.ttf	방랑 기록체 Regular	3064428	6970a3328fda360bb5d41f974d5dc7a7	OFL-1.1
+BangrangUI_Regular.ttf	방랑 UI체 Regular	1795660	07fad7cac021ffab92dd11470be65c08	OFL-1.1
+BlackAndWhitePicture-Regular.ttf	Black And White Picture Regular	9606352	3cc59bf7c9da2cd23076d766054553bf	OFL-1.1
+BlackHanSans-Regular.ttf	검은고딕 Regular	998424	cc578387e3b6016b2c40847fc314cc2b	OFL-1.1
+BMHANNA_11yrs_ttf.ttf	배달의민족 한나는 열한살	1293272	c064e4593c51ae3a306f0ddced0dc7c7	OFL-1.1
+Cafe24Classictype-v1.1.ttf	카페24 클래식타입 Regular	2512660	a8fe07f4901dee4587b4d32ed3973181	OFL-1.1
+Cafe24Dangdanghae-v2.0.ttf	카페24 당당해	2139296	7aa8abdde48eda3d417b23ded59085fa	OFL-1.1
+Cafe24Danjunghae-v2.0.ttf	카페24 단정해	2538588	4f7d8c16cbf366b7e6f1c6408d16ae6a	OFL-1.1
+Cafe24DongdongRegular.ttf	Cafe24 동동 레귤러	8175088	9d0e48ebec6a8d5fc78c1dc83a81c31b	OFL-1.1
+Cafe24Moyamoya-Regular-v1.0.ttf	카페24 모야모야 Regular	798256	f4e615a05b6845629d2ff757c530c771	OFL-1.1
+Cafe24Oneprettynight-v2.0.ttf	카페24 고운밤	6417080	729a2b4d2685ee2a285ffd48329ec2c0	OFL-1.1
+Cafe24PROSlimFit.ttf	카페24 프로슬림 핏	798372	f1b15896b41cd33b0ee54267f9192cdf	OFL-1.1
+Cafe24Shiningstar-v2.0.ttf	카페24 빛나는별 Regular	9172384	2f3e971aa3de5ae106396b8666d77b0d	OFL-1.1
+Cafe24Simplehae-v2.0.ttf	카페24 심플해	2019940	512c34e77cabc5dbe85521dabbeb73f8	OFL-1.1
+Cafe24SsukssukRegular.ttf	카페24 쑥쑥 레귤러	9053076	89580dc54e499bd697f5011386f8959f	OFL-1.1
+Cafe24Ssurround-v2.0.ttf	카페24 써라운드	3844448	d57278f3f5c47c22d6f28d385213dfcc	OFL-1.1
+Cafe24Supermagic-Regular-v1.0.ttf	카페24 슈퍼매직 Regular	5592920	666103069880d163f82103c835d866d8	OFL-1.1
+Cafe24Syongsyong-v2.0.ttf	카페24 숑숑	5215780	8b5b1dcebec99c579d2d737fd4ab8899	OFL-1.1
+ChusaLove.ttf	추사사랑	16147808	53e69e0595e3cc8247a32696a078a439	OFL-1.1
+CuteFont-Regular.ttf	Cute Font Regular	1027936	1f95a471d40d82498313b1ce3ce1691e	OFL-1.1
+dalmoori.ttf	dalmoori	1468304	21dd360c22b1a51d4f6163afa0a7b0a7	OFL-1.1
+DeltaGlassKR.ttf	DeltaGlassKR regular	3493092	e3437255c52b30d45e62f1033e87677d	OFL-1.1
+Diphylleia-Regular.ttf	Diphylleia Regular	1947768	7998a687fc25623657c588ec2d11f6af	OFL-1.1
+DoHyeon-Regular.ttf	Do Hyeon Regular	879764	7a1fcce495fba0b2009d3a484222abd1	OFL-1.1
+Dongle-Regular.ttf	Dongle Regular	4458600	4b901221be08becc8439fca3c38204e7	OFL-1.1
+DreamHeumulKR.ttf	DreamHeumulKR Regular	3248128	cf39ba45d0e4397b2f9d3aa6b2371852	OFL-1.1
+EastSeaDokdo-Regular.ttf	Daehan Minguk Dokdo Regular	3178684	22c6b99fa7c1c3d7c341fcba9c469991	OFL-1.1
+ElectricalSafetyRegularTTF.ttf	전기안전체 Regular TTF	1598656	9b3f66f70fe42b6e6c472bbce4715ffe	OFL-1.1
+EunpyeongSagaDogseoText-Regular.ttf	은평사가독서체 본문용	987712	a502cd794e5eada7fa03445c99a25fad	OFL-1.1
+EunpyeongSagaDogseoTitle-Regular.ttf	은평사가독서체 제목용	1064384	35fd1498b179e00d0b2841d8f84a3c9d	OFL-1.1
+exqt.ttf	exqt	470960	6cd5f0e42e8854ac75264a820c0f4545	OFL-1.1
+Galmuri11.ttf	Galmuri11 Regular	5376428	5dad02a56ff04ece1957ed2487408e9c	OFL-1.1
+Galmuri14.ttf	Galmuri14 Regular	5636376	f82a05bc7fd585058a5a26df9efa4535	OFL-1.1
+Galmuri7.ttf	Galmuri7 Regular	3702440	a0677a18b267416294547a3c85b3e71d	OFL-1.1
+Galmuri9.ttf	Galmuri9 Regular	4649144	1b7be74a27bfd2a7ed103787ded90f05	OFL-1.1
+GamjaFlower-Regular.ttf	Gamja Flower Regular	12615444	927ba378cb40bc271b520724e5e028ed	OFL-1.1
+GamtanRoadBatangRegularTTF.ttf	감탄로드바탕체 Regular TTF	2231036	46dddeb7d0b5935b91a157c29b1c6f28	OFL-1.1
+GasoekOne-Regular.ttf	Gasoek One Regular	1061372	6d8eba476e30e5f51075739e8073b831	OFL-1.1
+GimpoBatang.ttf	김포평화바탕	3103608	d8452a6b97faf5ace1377b68dd484615	OFL-1.1
+GimpoTitle.ttf	김포평화제목	1865320	5861b8fe199a28e3448436ed059f3879	OFL-1.1
+GmarketSansTTFMedium.ttf	G마켓 산스 TTF Medium	2417020	96b4a5b8dfa689a32dd322793d660298	OFL-1.1
+GothicA1-Regular.ttf	고딕 A1 Regular	2295400	60ad184be4cf42b35c470da37b0e9174	OFL-1.1
+GowunBatang-Regular.ttf	Gowun Batang Regular	8433296	e4054a183922aa42c7b7d890017425f6	OFL-1.1
+GowunDodum-Regular.ttf	Gowun Dodum Regular	7229088	27ffbda086026064d5d967a95c2cbd70	OFL-1.1
+Gugi-Regular.ttf	구기 Regular	990856	243306a46cbd7a5b3334ee498fbdb4af	OFL-1.1
+GyeonggiBatangR.ttf	경기천년바탕 Regular	11218816	417c45334598bb95a82e5393ea6a9d65	OFL-1.1
+GyunGothic-Regular.otf	균고딕 보통	2582208	cb2ada438dcde7127ca91ae3e7dd9a75	OFL-1.1
+GyunMyeongjo-Regular.otf	균명조 보통	7880872	5578e774f68c83b33e06b7402f260df7	OFL-1.1
+HadaBatang-Regular.ttf	하다 바탕	6149900	ed54a2980f897a5a2e12a0ca9e00d84c	OFL-1.1
+HadaCondensed-Regular.ttf	하다 콘덴스드	3096368	6d3bcf64b0ae5c5deef2d9c4e2b71f4f	OFL-1.1
+Hahmlet[wght].ttf	함렡	3559144	786e5830067de4bc545a106a35399873	OFL-1.1
+Hangeuljaemin6.0-Regular.ttf	한글재민체6.0	13133840	105a3db38eac6b0000d92068db4ccb17	OFL-1.1
+HiMelody-Regular.ttf	Hi Melody Regular	12623412	7266e66c0ed6c45aa5f05b8fb5c4900b	OFL-1.1
+Hoengseong Hanu.ttf	횡성한우체	2211144	1096b493584a59439594958d051055b1	OFL-1.1
+Jaemin.ttf	한글재민 TTF	2427516	95ba7cbdafd423a2ec2596116719881d	OFL-1.1
+Jaemin3-Regular.ttf	한글재민3.0	10798560	6abcf15b631fee5d66c0ceebc72fe142	OFL-1.1
+Jua-Regular.ttf	Jua Regular	2119352	501a644c20f33b8b21cc407fa6a51b75	OFL-1.1
+KakaoBigSans-Regular.ttf	카카오 큰글씨 Regular	1520544	29162b48a27ea6cce693824b7ff90c46	OFL-1.1
+KakaoSmallSans-Regular.ttf	카카오 작은글씨 Regular	1446124	f01351eb9612aff45f57fc5602bf9e99	OFL-1.1
+Katuri.ttf	안동엄마까투리	1763212	8619f97dd4b35e689ac2a5ce850e858b	OFL-1.1
+KCC-Ahnchangho.ttf	KCC-안창호	15772752	99d861d0ccdb54000d9167c4d66455d9	OFL-1.1
+KCC-Eunyoung.ttf	KCC-은영체	2461332	8559181313cdd12848477e6e95e76114	OFL-1.1
+KCC-Ganpan.ttf	KCC-간판체	10640036	22cf8895a5e62e769d64a3aef492623e	OFL-1.1
+KCC-Hanbit.ttf	KCC-한빛	5117592	81b26c915cce39c2a1f98b7c5fc5b732	OFL-1.1
+KCC-Jeongbeom.ttf	KCC정범체	12247968	f5c452cb89f45cddd2291c1a79352a76	OFL-1.1
+KCC-Kimhoon.ttf	KCC-김훈체	2643196	cfa60db36f640891ef188e3765292ac6	OFL-1.1
+KCC-Kimhwanki.ttf	KCC김환기체	7899320	a3f050e8eb72560b37fe907c22fd6105	OFL-1.1
+KCC-Sonkeechung.ttf	KCC-손기정체	12390100	362442942f160eeca66e6a4a9eb9cd0b	OFL-1.1
+KCCAhnjunggeun.ttf	KCC안중근체	2488012	5f247af23f8fa46f9086dd218e8ac7b7	OFL-1.1
+KCCBangJeonghwanTTF.ttf	KCC방정환체 TTF	11930292	adb079e31f0e5d70e2f590908dbf230a	OFL-1.1
+KCCChassam.ttf	KCC차쌤체	13187248	eaf13d2a9cfc9a89d3eb94c2e6eecfe1	OFL-1.1
+KCCDodamdodam.ttf	KCC도담도담체	3213708	3a4cbb6737b3835e79f8e87b3b138ab6	OFL-1.1
+KCCHyerimTTF.ttf	KCC혜림체 TTF	17086796	b54e10f0cbdf856ef40bc2ec66e912c5	OFL-1.1
+KCCImkwontaek.ttf	KCC임권택체	21412648	67214c3378a99b51c6a48147eb3ba63d	OFL-1.1
+KCCMurukmuruk.ttf	KCC무럭무럭	8992568	7aef94a222ddbf01b194ceb643ebaf46	OFL-1.1
+KimjungchulGothic-Regular.ttf	Kim jung chul Gothic Regular	5357444	76f4259119a89c0fbff401bd2ac78b78	OFL-1.1
+KimjungchulMyungjo-Regular.ttf	Kim jung chul Myungjo Regular	12127120	a6f4320b760fc8a5b5ae25bfa5809326	OFL-1.1
+KimjungchulScript-Regular.ttf	Kim jung chul Script Regular	7140792	11b7a088780cf820526d3319af11fc3d	OFL-1.1
+KIMM_Light.ttf	한국기계연구원_Light	973976	aeb1cb218a6e37f96b75ec45fa17ad9f	OFL-1.1
+KirangHaerang-Regular.ttf	Kirang Haerang Regular	5995608	660ad5f7e26efcc5b591651a5b581547	OFL-1.1
+KNPSBandali-Regular.ttf	국립공원 반달이	2455680	5dc0f3c71c3cad39a5165bafe783f8f0	OFL-1.1
+KNPSKkomi-Regular.ttf	국립공원 꼬미	3178080	2e88255ab77b37136e427d23123ede33	OFL-1.1
+Limgul11.otf	림굴11 Regular	434104	d6c7217bb39c0d19a0d6d8d8e2f7da52	OFL-1.1
+LINESeedKR-Rg.ttf	LINE Seed Sans KR Regular	3422600	b54160268ce2bd762604d89f650daaff	OFL-1.1
+LXGWMarkerGothicKR-Regular.ttf	LXGW 마커고딕 KR	1732696	f19d4bc03152f940709a17eeff948585	OFL-1.1
+LXGWWenKaiKR-Regular.ttf	LXGW 문해 KR	13930700	a5e370fc5550e159e8dc3a72f71f1650	OFL-1.1
+MBC 1961 M.ttf	MBC 1961 Medium	557560	a5e28a624c2b4cfb82637de0b59b8028	OFL-1.1
+Mona10.ttf	모나10 Regular	2861468	229ad665c511d43cb660cf7e9c727774	OFL-1.1
+Mona10x12.ttf	모나10x12 Regular	1879292	1af6e06038170cd191dd791a463a9e9c	OFL-1.1
+Mona12.ttf	모나12 Regular	9398168	73e3c854dd5ded3f69c646783cdbe4c7	OFL-1.1
+Mona8x12.ttf	모나8x12 Regular	2470828	fc905aae0401e08c6d5e7f5d91959357	OFL-1.1
+MSX1_Korean_pre_alpha_0.0.1.ttf	MSX1 Korean	2061528	999095c7cd03df90acd6a1c9d49f8d8e	OFL-1.1
+MunhwajaeDolbomRegular.ttf	문화재돌봄체 Regular	807264	c13cfac3eae1c246b9179c6edc0d0687	OFL-1.1
+NaemkungTypewriter_Regular.ttf	냄쿵타자기 Regular	614544	f354e17be38566055454cbb2fd6ab2c7	OFL-1.1
+NotoSerifKR[wght].ttf	Noto Serif KR ExtraLight	23795420	405952ac5840c7bf6cff7ba642478f1b	OFL-1.1
+Orbit-Regular.ttf	Orbit Regular	784480	1ef2c21f83cade902f2a84e9668a1645	OFL-1.1
+Ownglyph_2022_UWY_Da_Gyeong-Rg.ttf	온글잎 의청수 다경체 Regular	1188612	400c4d49e2ba8b7b1fbf2ca0cd6adead	OFL-1.1
+Ownglyph_2022_UWY_Jae_Seon-Rg.ttf	온글잎 의청수 재선체 Regular	1489076	3b26013f40a6505307688146c2857189	OFL-1.1
+Ownglyph_2022_UWY_Joo_Bin-Rg.ttf	온글잎 의청수 주빈체 Regular	1428272	ec7e7187d30c605cebd34061346aa4d5	OFL-1.1
+Ownglyph_2022_UWY_Si_Woo-Rg.ttf	온글잎 의청수 시우체 Regular	1463072	1934d5bf54ea01e7c307f7bbb0320130	OFL-1.1
+Ownglyph_2022_UWY_Yoon_Yeong-Rg.ttf	온글잎 의청수 윤영체 Regular	1267212	c8608c28cf1ac987dd8c114a9b2e3f7a	OFL-1.1
+Pak_Yong_jun.ttf	박용준 투사회보	8195876	728f4fe7bb8d190cca8be50b8b3249fa	OFL-1.1
+Paperlogy-4Regular.ttf	Paperlogy 4 Regular	1312616	d77070be3b155c641c94dd7d5b08ddec	OFL-1.1
+PoorStory-Regular.ttf	Poor Story Regular	3966768	89a55e918c1baddd418f15811decdf30	OFL-1.1
+SDSamliphopangche_Basic.ttf	Sandoll 삼립호빵체 TTF Basic	778748	055a56b27ccc0a59d52086e12f63c9aa	OFL-1.1
+SeochoBatang-Regular.ttf	서초바탕 Regular	12789804	59862ef892eb00cec3c05073721e49ee	OFL-1.1
+SeochoDotum-Regular.ttf	서초돋움 Regular	5808384	8b65442872c5ebd54a3fe2d068d6921f	OFL-1.1
+Seolnong-1.003_Seolnong-Regular.ttf	설농체 Regular	1126924	92cb25c56acdace255beb6d9ed90dda9	OFL-1.1
+SF레몬빙수-TTF.ttf	SF레몬빙수	721252	e585b203fcceac67f34db1882dc264c7	OFL-1.1
+SF망고빙수 TTF.ttf	SF망고빙수	2184840	5efae155cc0659c6f7737982827cfafd	OFL-1.1
+SF싸락눈-TTF.ttf	SF싸락눈	485748	1e14f307d55085b53354151b84bab890	OFL-1.1
+SF함박눈TTF.ttf	SF함박눈	5920216	a2f77b98da0452bf6bcebf5bb6d3ef78	OFL-1.1
+SingleDay-Regular.ttf	Single Day Regular	816524	90024dafb97543789d7acb411f2df411	OFL-1.1
+SongMyung-Regular.ttf	Song Myung Regular	2035300	e0f93d9e392365e35738c379bb7209a6	OFL-1.1
+Stylish-Regular.ttf	Stylish Regular	10854004	47416c62f2248f2e0e293bab93d35590	OFL-1.1
+Suhgung11.otf	서궁11 Regular	458692	8bee43486085a2505dad109952172c59	OFL-1.1
+Sumunjang_BodyM.ttf	경복궁수문장_본문M	2196968	77528a78c1816c474c0f4e5653c1b352	OFL-1.1
+Sumunjang_TitleM.ttf	경복궁수문장_제목M	2645584	f3db921b4062719e4cf1ef532e7047e5	OFL-1.1
+SuncheonR.ttf	순천 R	2569604	e44c2fc3bce46130ddfe33e953593fde	OFL-1.1
+Sunflower-Bold.ttf	Sunflower Bold	746300	8dbb2e469bd680b742efb483f099ca7d	OFL-1.1
+TAEBAEKfont.ttf	태백체	1099540	1a73fcdae98c8a691d3d199ebad2109f	OFL-1.1
+Tangba11.otf	탕바11 Regular	457164	cc0255f5381a4b5bd57d1bfb0e23fa69	OFL-1.1
+TheCircleM.ttf	동그라미재단M	632672	5123205223b0dcc640503cca8f22ea68	OFL-1.1
+UhBeeann.ttf	UhBee ann	651328	54da7651e8a2fc3975ae0ca1b00719d3	OFL-1.1
+UhBeebaby.ttf	UhBee baby	592840	2940a8de07b3bd316269bdc1e0312036	OFL-1.1
+UhBeeBanynany.ttf	UhBee Banynany	489640	8244ea792614beb083e61009343ab03b	OFL-1.1
+UhBeeBEOJJI.ttf	UhBee BEOJJI	710388	e473cc46a85d193f761f76d79f0d94b5	OFL-1.1
+UhBeeBongSik.ttf	UhBee BongSik	553060	c534a3f513d4627967e49d993309b61d	OFL-1.1
+UhBeeddolyoung.ttf	UhBee ddolyoung	568560	16ec91f3fcdd1cc67a36fc66fdb3ac3c	OFL-1.1
+UhBeeDDOYO.ttf	UhBee DDOYO	601712	93049633dc43e0b50a707f15c00f3121	OFL-1.1
+UhBeeDongKyung.ttf	UhBee DongKyung	670204	28ad3654c2ce60d854a0a2f5a1773449	OFL-1.1
+UhBeeDoolDool.ttf	UhBee DoolDool	539632	ee27d163673a29f5881d3032d8cf8fbf	OFL-1.1
+UhBeeEUNKYUNG.ttf	UhBee EUN KYUNG	690368	c648ec2d564d68a4ad0ad43198155273	OFL-1.1
+UhBeeGENWOO.ttf	UhBee GEN WOO	678092	20cbdb4e928b5fc85081f0319ed0e5e1	OFL-1.1
+UhBeeHanbee.ttf	UhBee Hanbee	603412	0d847f4a90ec8125060482f05f78187d	OFL-1.1
+UhBeeHyeki.ttf	UhBee Hyeki	665616	5150859a9838ec48630141070393bc30	OFL-1.1
+UhBeeKang-Ja.ttf	UhBee Kang-Ja	801096	09ff99bda26ff991d8fc9ed1441bdfd6	OFL-1.1
+UhBeeMardyu.ttf	UhBee Mardyu	525544	aea6c2c4e96ed3c83f8d3a7a28414e42	OFL-1.1
+UhBeematsuko.ttf	UhBee matsuko	580480	13ffc2cbbd1c7874713ac57e70b485bd	OFL-1.1
+UhBeeMiMi.ttf	UhBee MiMi	673556	cf8ed11877df34ae7b7c84d581a2b41a	OFL-1.1
+UhBeeMiwan.ttf	UhBee Miwan	665508	58f3106195223a912f2785e9ccbce40a	OFL-1.1
+UhBeeMotomi.ttf	UhBee Motomi	637976	4ac78093837307fff5551b25a4c11ed1	OFL-1.1
+UhBeemunseulye.ttf	UhBee mun seul ye	657960	9deceb8b30324cd995a3602765264609	OFL-1.1
+UhBeeMyHusband.ttf	UhBee My Husband	727368	630d512803d51b64d9d2c7dc8d1e3dba	OFL-1.1
+UhBeemysen.ttf	UhBee mysen	600920	80391fa99b532fc5cb0d3ccf0472302a	OFL-1.1
+UhBeeNahyun.ttf	Uhbee NaHyun	623616	22afc44e6a2cbc499fefb6b3f967d4fb	OFL-1.1
+UhBeenamsoyoung.ttf	UhBee namsoyoung	879380	25e81687e054193cb0d3ca3ac3c763fa	OFL-1.1
+UhBeeRami.ttf	UhBee Rami	735456	c525968c54fff54af9f97c3eecb4cd28	OFL-1.1
+UhBeeRice.ttf	UhBee Rice	803396	1033f8418ce2abce9430d4c5a72ae120	OFL-1.1
+UhBeeRingRing.ttf	UhBee RingRing	464572	a049850fae292e11b4a5b9e03b61db99	OFL-1.1
+UhBeeRyuga.ttf	UhBee Ryuga	785256	6fe2632988c27b9e7b3332cc923d874e	OFL-1.1
+UhBeeSe_hyun.ttf	UhBee Se_hyun	666996	b70e7c042deeed25b01dc2c293227b3a	OFL-1.1
+UhBeeSeulvely.ttf	UhBee Seulvely	651128	6ec87fb513d575a7786248e5ba0a657e	OFL-1.1
+UhBeeSimplegirl.ttf	UhBee Simple girl	569116	44c9d54771122fa05e187de1522fb1a2	OFL-1.1
+UhBeesong.ttf	UhBee song	488880	f3c419ba97cefb9a811c7d0d2223d6a5	OFL-1.1
+UhBeeStrawberry.ttf	UhBee Strawberry	539260	af279e7d2cdea300873919beba1f1a6c	OFL-1.1
+UhBeeSunhong.ttf	UhBee Sunhong	873648	e05f9b8e227821d5863abbf7cdb3f1c1	OFL-1.1
+UhBeeTokki.ttf	UhBee Tokki	757908	518421ecb89c138c656f8187c88f0473	OFL-1.1
+UhBeeUJong.ttf	UhBee UJong	451244	3e3292943d6144a44c83c479a6e78d99	OFL-1.1
+UhBeewockedwoman.ttf	UhBee wocked woman	581524	89a6fc649d06d131b1be48fa699b1ab2	OFL-1.1
+UhBeeWyum.ttf	UhBee W yum	587380	4606345f773d062778e19034b813800a	OFL-1.1
+UhBeeYanNeu.ttf	UhBee YanNeu	759548	5a224b16ae95d475160f07c996e60986	OFL-1.1
+UhBeeyehee.ttf	UhBee yehee	659680	f14b3213f25a2c836bae4bfddc22c0b1	OFL-1.1
+UhBeeYeonie.ttf	UhBee Yeonie	661820	f324e1153030e3bc30b10c7bb141ad7f	OFL-1.1
+UhBeeYiseul.ttf	UhBee Yiseul	685648	d6dfab0c9d35433ebeb72adb32fadff9	OFL-1.1
+UhBeeZIGLE.ttf	UhBee ZIGLE	690164	b05742891312b0fc4baa917d51d7bc0b	OFL-1.1
+unifont-18.0.01.otf	Unifont	5320148	33a81a6d92aa0d9991d4629252c64200	OFL-1.1
+UNPEOPLEGothicUNI.ttf	유앤피플 고딕 UNI	2495412	58f05b9665474ea5133c424e07dd8f69	OFL-1.1
+WAGURI TTF.ttf	와구리체 TTF	1429784	a4b809dad66ba1689aeed1f573741616	OFL-1.1
+WantedSans-Regular.ttf	Wanted Sans Regular	2401736	47dd353b75dd33bb0ca4a85c9e7f90e8	OFL-1.1
+WinKor.ttf	WinKor Regular	832524	03c9da8001a210f4d60dce1d67027399	OFL-1.1
+Wolyeonggyo.ttf	안동월영교	918788	30fb5b8e0402d3ae2971297f4f359ab1	OFL-1.1
+x10y12pxDenkiChipHangul.ttf	x10y12pxDenkiChipHangul	7414220	af689bd81d0286f23a426798ee44839c	OFL-1.1
+x12y12pxMaruMinyaHangul.ttf	x12y12pxMaruMinyaHangul	5563612	c77c82ea6b67dabe93e4f1e8b615daf3	OFL-1.1
+yangpyeong_M.ttf	(2) 양평군체 M	1988812	076c4a0a341a4be245b7287a861579a3	OFL-1.1
+Yeongdo-Rg.ttf	영도체	1628812	a3b61028c9d79fdb6e57ded32a042875	OFL-1.1
+YydimibangBold.ttf	영양군 음식디미방 Bold	2986656	98eed24ed61cc66d9ef02494b25b5551	OFL-1.1
+감탄로드감탄체.ttf	감탄로드감탄체 TTF	12327992	1995e6cb8297a4e8f9369690e8a570b6	OFL-1.1
+감탄로드돋움체 Regular.ttf	감탄로드돋움체 Regular TTF	1131808	de8bd36da17a6de39153b1d260666e7a	OFL-1.1
+감탄로드탄탄체.ttf	감탄로드탄탄체 TTF	1166296	df964e02a4ba5ad85b1b4904a5208c2f	OFL-1.1
+경기천년제목 M_경기천년제목_Medium.ttf	경기천년제목 Medium	2974600	8b4a14dd12bb9fce00e2506967de4a86	OFL-1.1
+국립중앙도서관한글.ttf	국립중앙도서관한글	1007040	bbbdda9c6495a9b6ac92d061a06c41c5	OFL-1.1
+느좋체R.ttf	느좋체 R	2833556	69b6768114a4b242919093a32b886716	OFL-1.1
+야놀자 야체 Regular.ttf	야놀자 야체 Regular	1018872	d00bc51450296c664573de839711e9d5	OFL-1.1
+전남교육또박체 TTF ExtraBold.ttf	전남교육또박체 TTF Extrabold	874644	9626f806a64903f949191cff5ffffe32	OFL-1.1
+전남교육바른체 TTF Light.ttf	전남교육바른체 TTF Light	2432520	1ab64a685083910c5197a39db1c9bc42	OFL-1.1
+전남교육유나체 TTF Regular.ttf	전남교육유나체 TTF Regular	1396844	282b119534e8942cab271d10f1ac7651	OFL-1.1
+중나좋체 Medium.ttf	중나좋체 Medium	2567892	592f4d29c16715013f5324fc0c9cc9d2	OFL-1.1
+창원단감아삭체.ttf	창원단감아삭 Bold	1089672	c8bf47aa3a83e18e08f30ad68a6f11e9	OFL-1.1
+충북대직지체.ttf	충북대직지체	1962724	d4f4b1ec246a3d1380528fa685d27e3c	OFL-1.1
+한굴림체-Regular.ttf	한굴림체 Regular	20448648	fe2dee39562489e90c81856afe55d157	OFL-1.1
+한글틀고딕.ttf	한글틀고딕Regular	945032	f276c011c77a4fa9d765ae2ba56f296a	OFL-1.1
+한수원_한울림_R.ttf	한수원 한울림	2921192	f0024f169a5c85acb63052367c53dbb5	OFL-1.1
+NanumGothic-Regular.ttf	나눔고딕	2054744	001bd1cac56ab4f9f6367c65da090b07	OFL-1.1
+NanumMyeongjo-Regular.ttf	나눔명조	3058408	424036421d26b909cf8e9fb0f8b1fe7c	OFL-1.1
+NanumGothicCoding-Regular.ttf	나눔고딕코딩	2315852	9a3d02b3581360372e703df392fd9f22	OFL-1.1
+NanumPenScript-Regular.ttf	나눔손글씨 펜 Regular	3201664	274ee02c7858319ba8be0cae3426e0e1	OFL-1.1
+Gaegu-Regular.ttf	Gaegu Regular	3165816	9757d1cb37df531b1db36967857ac0f8	OFL-1.1
+NanumBrushScript-Regular.ttf	나눔손글씨 붓	3564804	fbc6d53775bbde4b6cbfc074215a63a5	OFL-1.1
+Dokdo-Regular.ttf	독도 Regular	2150860	feffd08d237a3db63039546366dbfa96	OFL-1.1
+YeonSung-Regular.ttf	Yeon Sung Regular	2511004	cc612d8f9863918ee6e5ff85d628412b	OFL-1.1
+SUITE-Regular.ttf	SUITE Regular	579992	dfabf5d151d9d79e3f0d5f2e7581a79f	OFL-1.1
+Freesentation-5Medium.ttf	Freesentation 5 Medium	3048552	ac4fcd2362cc76924713cd6ba5f50160	OFL-1.1
+SpoqaHanSansNeo-Regular.ttf	Spoqa Han Sans Neo Regular	511596	8c97bfe4fcf47c1060fae39c0a081056	OFL-1.1
+NanumSquareNeo.ttf	나눔스퀘어 네오 Regular	2189500	f84e6e09495f535e8d7dbd649a6fff3a	OFL-1.1
+NanumSquareRoundB.ttf	나눔스퀘어라운드 Bold	1030948	ecc61bfabe0637e8367a734e718a4f8e	OFL-1.1
+BookkGothic-Bold.ttf	부크크 고딕 Bold	2341248	8313bd335229b1c71bc96b36a0c10c79	OFL-1.1
+KoPubDotum-Medium.ttf	KoPub돋움체 Medium	2975032	aeb38a141274c9a6295cd2394d1262a6	OFL-1.1
+SeoulNamsan-Medium.ttf	서울남산체 M	4094276	7bc4efc7839c9664c1a83480b9a8d2f4	OFL-1.1
+NEXONLv1Gothic-Regular.ttf	넥슨Lv1고딕	1875860	55dc432119576b32bea3c555cbcbc53e	OFL-1.1
+MaruBuri-Regular.ttf	마루 부리 중간	3268988	5a792d9e00f442f4b9222649b704fcf4	OFL-1.1
+KoPubBatang-Medium.ttf	KoPub바탕체 Medium	6414208	59f6a2e36ae967f202bda4a922861fc0	OFL-1.1
+BookkMyungjo-Bold.ttf	부크크 명조 Bold	8011304	41134286544e474712b02685259dc151	OFL-1.1
+ChosunCentennial.ttf	조선100년체	5120116	305c34752205c6c211dd41cf02b72599	OFL-1.1
+SeoulHangang-Medium.ttf	서울한강체 M	7627124	851a3fc76e326ab9aa63f800cacf0d58	OFL-1.1
+SuseongBatang.ttf	수성바탕체	3525084	a8a0d58879959aa598204450d5b39b12	KOGL-1
+JejuMyeongjo.ttf	제주명조	9587784	69a12af9f4655d3d4bd272c53c10d0cc	OFL-1.1
+Hakgyoansim_ChaekgalpiR.ttf	학교안심 책갈피 R	2170244	7e61dcac1423081e6efcbcf9378ea942	OFL-1.1
+Hakgyoansim_SangjangR.ttf	학교안심 상장 R	2015876	ac9c307b04c144a3c9bc7374ed02dcbd	OFL-1.1
+MabinogiClassic.ttf	마비옛체 Regular	680840	9051ed631bd595a9c08e81bff15affa7	OFL-1.1
+BMEULJIRO.ttf	배달의민족 을지로체 TTF	2133416	2e60d3cf05303717fc61a72a6da5f6cf	OFL-1.1
+BMHANNAPro.ttf	배달의민족 한나체 Pro	1063060	ad793ad851f7d160fa83b1ec1b9f1e64	OFL-1.1
+BMKkubulim.ttf	배달의민족 꾸불림 TTF	2893776	b0943a508cdc6a7eca202ada8b38eacd	OFL-1.1
+LOTTERIACHAB.ttf	롯데리아 촵땡겨체	1665664	d34dfd4675bf54085656d6efc062719a	OFL-1.1
+LOTTERIADDAG.ttf	롯데리아 딱붙어체	944228	07948d079a76370ad8ad736904631508	OFL-1.1
+JalnanGothic.ttf	여기어때 잘난체 고딕 TTF	2234992	4bcdc6c599b11a4360ee6c964ba994c9	OFL-1.1
+PyeongChangPeace-Bold.ttf	평창 평화체 Bold	1360696	8a890707b0297c82738c56fae523d05a	OFL-1.1
+Hakgyoansim_PosterB.ttf	학교안심 포스터 B	770844	28d6b885fcf2cd7b3e35ba818bedf3ce	OFL-1.1
+Hakgyoansim_EohangkkumigiB.ttf	학교안심 어항꾸미기 B	1264624	1c596dfc7038368845898de907462b82	OFL-1.1
+GangwonEduPower.ttf	강원교육튼튼	936760	5be660f60e80fb69de99571684ff2ab7	OFL-1.1
+HSSantokki.ttf	HS산토끼체	543908	59cb43fcbe984ec397739b9ceb038f92	OFL-1.1
+SuseongDotum.ttf	수성돋움체	1812552	963a0ba3707eabdcf8073ba14af2dc91	KOGL-1
+SuseongHyejeong.ttf	수성혜정체	5367232	e9a7a3fd55cc0437072ee3d68bb8c8a6	KOGL-1
+JejuHallasan.ttf	제주한라산	6660012	d69d303176ea0bf44eb1b31515118141	OFL-1.1
+YeongdeokSea.ttf	영덕바다체	2564084	6189008fb05eea8197152b31f8b36a9f	OFL-1.1
+YeongdeokSnowCrab.ttf	영덕대게체	1689092	1834f2c9f964dac5f56cbf04afc3cbbe	OFL-1.1
+Hakgyoansim_TteokbokkiB.ttf	학교안심 떡볶이 B	1520868	0731fa1132e808b77fa5e4f069808bd7	OFL-1.1
+Hakgyoansim_BoardmarkerR.ttf	학교안심 보드마카 R	1310356	2071336a3019dfd413174e0101899f27	OFL-1.1
+Hakgyoansim_NalgaeR.ttf	학교안심 날개 R	1474828	301d317ddde4f0d38b0f4a172261e79f	OFL-1.1
+HSYuji.ttf	HS유지체	1843648	5b48c0dd81c42d13e2ec6bd7411eeb88	OFL-1.1
+TmoneyRoundWindRegular.ttf	티머니 둥근바람 Regular	4437048	96912108626be413e9cca0cf95092819	OFL-1.1
+EliceDXNeolli-Medium.ttf	엘리스 DX널리체  Medium	2031256	a78feab59c07859caace623c866e5d27	OFL-1.1
+EliceDigitalBaeum-Regular.ttf	엘리스 디지털배움체	4627916	281cb68d44cde40dea399119199cfc67	OFL-1.1
+SANGJUDajungdagam.ttf	상주다정다감체	2587228	41fc71dd3fe095bbea9c5fdb73b6b6be	OFL-1.1
+YeongdeokBlueroad.ttf	영덕블루로드체	2390648	7f220bc7d703c24562541692134af22c	OFL-1.1
+GangwonEduModu-Bold.ttf	강원교육모두 Bold	7750928	dcb944b9c1609c192a08dbc776ed3ed1	OFL-1.1
+HakgyoansimDunggeunmiso-R.ttf	학교안심 둥근미소 TTF R	1630728	b9d772d7e16c9c52ecf501a32c60bc6a	OFL-1.1
+HakgyoansimAllimjang-R.ttf	학교안심 알림장 TTF R	2330320	48d967b14d7a0a90cb6b42ae5edbf328	OFL-1.1
+HakgyoansimBadasseugi-B.ttf	학교안심 받아쓰기 TTF B	6194352	ea6618ecfb32c54b4ccacd4ad6caf20c	OFL-1.1
+Hakgyoansim_SketchbookR.ttf	학교안심 스케치북 R	1205096	c52637a90a5d85b5f98dcfdf338d5127	OFL-1.1
+Hakgyoansim_GongryongalR.ttf	학교안심 공룡알 R	1508988	7daa4a175b29955dada77e94b128e211	OFL-1.1
+Hakgyoansim_SaekyeonpilR.ttf	학교안심 색연필 R	10225352	9e6ea9241f7c0b483d2590d56a5ca784	OFL-1.1
+Hakgyoansim_JayusiganR.ttf	학교안심 자유시간 R	1307212	2571929ca68181d7ff34a03d0d438d8d	OFL-1.1
+Hakgyoansim_OcarinaR.ttf	학교안심 오카리나 R	892044	610cbcbe7607849020d5f6a6487d991c	OFL-1.1
+DNFBitBitv2.ttf	던파 비트비트체 v2	3197140	6036d4f5429b341f7ba208ed8f203a57	OFL-1.1
+DOSGothic.ttf	DOS Gothic	8652636	3b6298708adcb8c3812a2e75b5d0556d	OFL-1.1
+D2Coding-Regular.ttf	D2Coding	4185844	988b2589dbb0531ff82a7f539b77cd70	OFL-1.1
+MonoplexKR-Regular.ttf	Monoplex KR Regular	2685872	b50f49637a5d3a9537604d4b211404b8	OFL-1.1
+Hakgyoansim_SiganpyoR.ttf	학교안심 시간표 R	1672128	6cdb3716d5d472a86995d5a98ef39b6a	OFL-1.1
+Hakgyoansim_ManitoR.ttf	학교안심 마니또 R	1707216	5197304f21c13b309afc70a3d864f0b5	OFL-1.1
+Hakgyoansim_JayeonR.ttf	학교안심 자연 R	793768	c6953d690e134c9fe27beb69a3c8d75a	OFL-1.1
+TheJamsilRegular.ttf	더잠실 3 Regular	953280	daf641bcf7b8e62f8c466d53f5f6cb50	OFL-1.1
+Jalnan.ttf	여기어때 잘난체	1410252	6be3d80cc02d977f57c6dacced006461	OFL-1.1
+Maplestory-Bold.ttf	메이플스토리 Bold	1394116	b0a6a2693556296fa674f5e4de61810b	OFL-1.1
+CookieRun-Regular.ttf	CookieRun Regular	2259616	b6c8137dd2e215ed1aba2ebfc45c93c4	OFL-1.1
+InkLipquid.ttf	더페이스샵 잉크립퀴드체	2144512	c6665713a10f302b3f0fb05d66acdb20	OFL-1.1
+GoryeongStrawberry.ttf	고령딸기체	2130512	e7d5de306881285e753a1d0a6da1fd93	OFL-1.1
+Handon3gyeopsal300g.ttf	한돈 삼겹살 300g	1233932	045422240ef9cea48381d731b2e0e4d8	OFL-1.1
+HSJiptokkiRound.ttf	HS집토끼체 Round	1433716	b4b4f295ca3ad23d78de788528e7ea5c	OFL-1.1
+AggroM.ttf	SB 어그로 Medium	564056	59acc83322148939397765fe3648d3f1	OFL-1.1
+GangwonEduHyeonok.ttf	강원교육현옥샘 Medium	1600052	a1f6f104890ea0866ad09b4187a84ab7	OFL-1.1
+TAEBAEKmilkyway.ttf	태백은하수체	1346040	ca183068e663a3754985958dcb378841	OFL-1.1
+NanumBarunpen.ttf	나눔바른펜	11033840	80d0c5f3a852beac9b0d2036d3d88845	OFL-1.1
+Dovemayo-Gothic.ttf	둘기마요_고딕	738464	ae2fcd5356e023ffa2edab25d2cdbe5e	OFL-1.1
+Dovemayo-Wild.ttf	둘기마요_거친	759184	676ddda2b8c77bda50bfc48b46e968fc	OFL-1.1
+Cafe24OhsquareAir.ttf	카페24 아네모네에어	1864568	7c77b4d0d9f37d1ab68b959a658b1ce4	OFL-1.1
+KOHINanumBold.ttf	KOHI나눔 Bold	675140	05cd0cac059c6bd7a6086bb28ba4298a	OFL-1.1
+GabiaHeuldot.ttf	가비아 흘돋	1335428	c53e98c3fafbb146f43f96e76c80ec92	OFL-1.1
+GabiaOndam.ttf	가비아 온담	2000128	758f6481bee9274826a4e2dd7309b76a	OFL-1.1
+GabiaMaeumgyeol.ttf	Gabia Maeumgyeol	1764860	f8d1df6c129078ada3d29cf7e0ba5afc	OFL-1.1
+GabiaSolmee.ttf	가비아 솔미체	1155032	933035ce56fbeef69d42906f5f3d7e92	OFL-1.1
+GabiaBombaram.ttf	BomBaramOTF	1823324	d280482bf47742f4345356cb27ebba21	OFL-1.1
+GabiaNapjakBlock.ttf	NapjakBlock	2085692	2532b3fe83253411fe9c5550b977c59c	OFL-1.1
+TtangsBudaeJjigae-Medium.ttf	땅스부대찌개 Medium	1099168	bd1ae097688e49d44c753cc8e55769a5	OFL-1.1
+NeoDunggeunmoPro.ttf	Neo둥근모 Pro	666984	116c77711228c021d2e472cda0fd763f	OFL-1.1
+TmonMonsori.ttf	Tmon몬소리 Black	3300016	ef78896d3f07a8d3362100d7645c40d0	OFL-1.1
+PilseungGothic.ttf	Pilseung Gothic Regular	1354008	84b5813bb3216079dcda8db23d48e322	OFL-1.1
+Recipekorea.ttf	레시피코리아 Medium	946300	9d88903fc82980850dc2909d78cb1fad	OFL-1.1
+TwaySky.ttf	티웨이_하늘	1163908	c74f38af208cfff02b85259f06ad5aee	OFL-1.1
+TwayAir.ttf	티웨이_항공	1212436	28adcfe441262b5218c8706783c50f65	OFL-1.1
+TwayFly.ttf	티웨이_날다	837684	dc1f11a29a273c2b67ba70191c776902	OFL-1.1
+HSBombaram3.0-Regular.ttf	HS봄바람체 3.0 Regular	1403664	9e02f83e4aa0ea113d1d7b4cc1aa8834	OFL-1.1
+HSGooltokki.ttf	HS굴토끼체	490008	8d58edf49f79b72694f0ed63c79fd31a	OFL-1.1
+HSDookubi.ttf	HS두꺼비체	1457000	4a1812602f0ccb90fb98964c20b3682a	OFL-1.1
+HSGyoulnoonkot.ttf	HS겨울눈꽃체	1977736	b78f6ddf51f686119052a71f3b32aaad	OFL-1.1
+HSSaemaul.ttf	HS새마을체	1100952	7c375ecd23a7b88b6a3040fb6a9ac6a7	OFL-1.1
+HSSummer.ttf	HS여름물빛체 Bold	1268072	0fc5bcc4c71cc4a45b2e9be58a73261a	OFL-1.1
+HSGaeulsenggak-Regular.ttf	HS가을생각체	1678288	01e22078e04368a0848082f426eb5e41	OFL-1.1
+WatermelonSalad.ttf	EF_수박화체	1019252	3637bd8c9b841d41d21be8f40bcf8f06	OFL-1.1
+JejuDoldam.ttf	EF_제주돌담	2569404	99840c86addc520ec9f09626bb534079	OFL-1.1
+DOSMyungjo.ttf	DOS Myungjo	9466536	0a9eca91f6dd34f0ac931c29bf512137	OFL-1.1
+DOSPilgi.ttf	DOSPilgi	7883324	c932cc668e3347e6323d5b6169642786	OFL-1.1
+DOSIyagi.ttf	DOSIyagiBoldface	3333456	d7b93e00c4710d3b0903bd2c519b0070	OFL-1.1
+DOSSaemmul.ttf	DOS Saemmul	8515428	408f40be198a25ca66f888a909d54ef1	OFL-1.1
+yangjin.ttf	양진체	1698244	7b297e5f4ac074607c2c70cbe9e556f6	OFL-1.1
+PartialSansKR.ttf	Partial Sans KR	484200	20dfb46eb5c25c6e1f168674fb3c78b4	OFL-1.1
+GimhaeGaya-Regular.ttf	김해가야체	5665548	1409adcd45d27d2a6fcb60662aed3c94	OFL-1.1
+JeonjuSoon-Regular.ttf	전주 완판본 순R	5538208	2ccb82f2cf0137269500c0b505716862	OFL-1.1
+GANGWONSTATE.ttf	강원특별자치도체 SemiBold	718444	c5a9d6f1581cba9d241344481bc13b14	KOGL-1
+HakgyoansimBareonbatang-Regular.ttf	학교안심 바른바탕 R	1883828	c987e7e446d2f3260bc20d95db8a3a2a	OFL-1.1
+HakgyoansimBareondotum-Regular.ttf	학교안심 바른돋움 R	933332	86b2bfaa3908157a538e067fa1f49d0a	OFL-1.1
+HakgyoansimSantteutbatang-Medium.ttf	학교안심 산뜻바탕 M	2031272	bdd7db1cfb89815ee8269b6b700acd8a	OFL-1.1
+HakgyoansimSantteutdotum-Medium.ttf	학교안심 산뜻돋움 M	872308	05fd75eb770ca2329e8274f05f734a4d	OFL-1.1
+HakgyoansimGodeunjemok-Medium.ttf	학교안심 곧은제목 M	924928	cab327209e6f3bf00aa01c7f196deed9	OFL-1.1
+HakgyoansimButpen-Medium.ttf	학교안심 붓펜 M	2095352	263bf21f777599c7b9d0ce1bb8fce02c	OFL-1.1
+HakgyoansimDoldam-Medium.ttf	학교안심 돌담 M	2918892	0d89a946dd7eb6b708bc7a6ade6bf4a2	OFL-1.1
+HakgyoansimMalgeunnal-Medium.ttf	학교안심 맑은날 M	822832	fe573cfe54113aa71317fd87a89b7124	OFL-1.1
+HakgyoansimGgooreogi.ttf	학교안심 꾸러기 R	1653112	72c95999cab8e607c3ea661036677fc6	OFL-1.1
+HakgyoansimWooju.ttf	학교안심 우주 R	1218704	ecd7b6a75572b24950f76bc3687baf24	OFL-1.1
+HakgyoansimBunpil.ttf	학교안심 분필 R	1797508	9237d3252e7287d296df7d0439731bff	OFL-1.1
+JeonjuCraftGo.ttf	전주공예고딕체 Regular	598968	c34a368b738aded24e63d7b052afb341	OFL-1.1
+JeonjuCraftMj-Bold.ttf	전주공예명조체 Bold	1630340	42bd9a0a1a4bd4f56938b28abaf67e23	OFL-1.1
+HakgyoansimGureum.ttf	학교안심 구름 R	929036	3d16a2cee020738df9cb64be521afd0a	OFL-1.1
+HakgyoansimTuho.ttf	학교안심 투호 R	1119400	c5f8c9806ec4f194aeea60ea6a558aff	OFL-1.1
+HakgyoansimSonagi.ttf	학교안심 소나기 R	802440	8a47e7727b21d628e42e5405094365e5	OFL-1.1
+HakgyoansimMabeopsa.ttf	학교안심 마법사 R	1125956	5e6669b76a9ad746228808e71f11e5b0	OFL-1.1
+HakgyoansimJeomsimsigan-Bold.ttf	학교안심 점심시간 B	1074280	761a537e200b076414ac485a5620563a	OFL-1.1
+HakgyoansimMonggeulmonggeul.ttf	학교안심 몽글몽글 R	1157536	862742f99fa0572e879112a6bdaeb0a9	OFL-1.1
+HakgyoansimMoheomgaR.ttf	학교안심 모험가 R	909504	0e8eac31b237f20d5103d744c47cd231	OFL-1.1
+HakgyoansimTtwimteul.ttf	학교안심 뜀틀 R	1184536	99614ddeba6fde7c343ce6c0a8b9c0e9	OFL-1.1
+HakgyoansimEunhasu.ttf	학교안심 은하수 R	1409656	340ecdfd521793c44b8664f2d4d2b55b	OFL-1.1
+HakgyoansimSamulham.ttf	학교안심 사물함 R	1060200	f8f62b3c96679d39f456465389805d66	OFL-1.1
+HakgyoansimKkwabaegi.ttf	학교안심 꽈배기 R	1462504	ea80577fbe1c7ed41b2b9bedffea2f13	OFL-1.1
+HakgyoansimDotbogi.ttf	학교안심 돋보기 R	808404	fdae3f69079e565d8e19513dce4e0d24	OFL-1.1
+HakgyoansimUndongjang.ttf	학교안심 운동장 L	830408	507d6488a7344800383652be8504e2ae	OFL-1.1
+HakgyoansimRikodeo.ttf	학교안심 리코더 R	833060	8ea2f80c9423856005bedee20cfaf3d7	OFL-1.1
+HakgyoansimUsan.ttf	학교안심 우산 R	2808276	c11274123ffdc110683e3b4f2ba14fba	OFL-1.1
+HakgyoansimGeurimilgi.ttf	학교안심 그림일기 TTF R	6303612	45b306ae55ffe6afdae86539413e6244	OFL-1.1
+HakgyoansimNadeuri-L.ttf	학교안심 나들이 TTF L	1329452	2107b95bcca1fd9d00ab3fc9a21ed769	OFL-1.1
+HakgyoansimChulseokbu-L.ttf	학교안심 출석부 TTF L	869892	91ccddb8f88121e90f430388bf19da5f	OFL-1.1
+HakgyoansimByeoljari-L.ttf	학교안심 별자리 TTF L	1002744	2958564a85ca86708c580bf4ebe72cc0	OFL-1.1
+HakgyoansimPuzzleBlack.ttf	학교안심 퍼즐 TTF Black	4351868	f79d4569565643bfb8c7a8835482fa8a	OFL-1.1
+HakgyoansimByeolbichhaneul-L.ttf	학교안심 별빛하늘 TTF L	2437780	e4ee68f4ba132bb229cc8c03e7dbad2a	OFL-1.1
+Cafe24PROUP.ttf	Cafe24 PRO UP	577900	db2a49e575da2cec0fc73fedc611a4e0	OFL-1.1
+Cafe24PROSlim-Max.ttf	Cafe24 PRO Slim Max	794316	a762fc733bdb27d8f2323268089b1427	OFL-1.1
+Hakgyoansim_SusukkangL.ttf	학교안심 수수깡 L	1214692	084b529a8b45b42cbb8538c8aca134df	OFL-1.1
+NanumBarunGothic-YetHangul.ttf	나눔바른고딕 옛한글	6075584	081d6f621b5df2259a2642ee8568b565	OFL-1.1
+Diary.ttf	EF_다이어리	1930488	6ea0879fbc263d50c641b30d6b5fc8bd	OFL-1.1
+HyunyDororong.ttf	EF_혀니도로롱	1657892	cb6dbe1c247cb3a4b4e21717c4a42860	OFL-1.1
+Rebecca.ttf	EF_레베카	948308	9e7b68bd174d53ff713cc0fdd70ea58d	OFL-1.1
+MACHO.ttf	EF_마초체	673104	aacb6568e9364902370f5ff0d7170632	OFL-1.1
+Firenze.ttf	EF_피렌체	792040	e7ca9135af6ef7c6c4d2af9b4c2e314c	OFL-1.1
+YOONY.ttf	EF_유니폰트	2195392	f387cc3b016538b19bbeed9d6ef85444	OFL-1.1
+WAKEUP.ttf	EF_정신차렷체	1407884	a98b95bd6927fba5928a69901661c4ad	OFL-1.1
+Ladio.ttf	EF_라디오고딕	809152	c356334ba55f5f6d0912bca294956138	OFL-1.1
+HyunyGothic.ttf	EF_혀니고딕	716548	423254ccb8921305fd4f09b569a6780f	OFL-1.1
+NULY.ttf	EF_널리고딕	704136	bccba21776d1cf093dbc162c3ce8b355	OFL-1.1
+wedrive.ttf	위드라이브체	1083592	06e72325c06532afcffc9dcdaa4abdde	OFL-1.1
+chuckchuck.ttf	EF_척척고딕	778364	bcc50431faafca806766496b6028b51c	OFL-1.1
+PyeongChang-Regular.ttf	평창체 Regular	4573996	8222e68a4276dc33ecbb674c025105d3	OFL-1.1
+KCCPakKyongni.ttf	KCCPakKyongni	16954076	e67bd8229b33e7804f3debe45a99fbcd	OFL-1.1
+GabiaCheongyeon.ttf	Gabia Cheongyeon	1989632	edfda8bdf2316a63bf55d77d9f26ca4d	OFL-1.1
+GangwonEduSaeeum.ttf	강원교육새음 Medium	1863008	384f37f5f0ed5eecbd21048a5e701d99	OFL-1.1
+CucumberSalad.ttf	EF_cucumbersalad	1052156	511582ea9d726e095ed034367687d3d2	OFL-1.1
+Bazzi.ttf	배찌체	1353752	52bdef0fa76fe5ec82552e03f795edec	OFL-1.1
+DungGeunMo.ttf	DungGeunMo	7354268	638b8471d8607c64142f58f1eac6f604	OFL-1.1
+Miraero.ttf	Miraero Normal	9401768	cf4d016581136e81de393e02e29f4a6c	OFL-1.1
+Sam3.ttf	Samgukji Korean Font	2186324	2ae269f781fbc7a4ae411f05d8918634	OFL-1.1
+Ycomputer.ttf	Y콤퓨타체	3373524	4194d6a312248084c32ebb942b5047b4	OFL-1.1
+HBIOS-SYS.ttf	HBIOS-SYS	3592240	2b2ccbeb2b8406a6a4653406fca255a6	OFL-1.1
+HANAMDAUM-Body.ttf	하남다움체 본문 Regular	1018712	825a3a8d2a27e54cc87106da5fe2dddb	KOGL-1
+esamanru-Medium.ttf	이사만루체 Medium	2114512	849263dc94329ca5d6c1aeaba9316581	OFL-1.1
+Ghanachocolate.ttf	가나초콜릿	1278860	7b3ff1052f21d664f73b5c1edf5cb4bf	OFL-1.1
+IBMPlexSansKR-Regular.ttf	IBM Plex Sans KR Regular	2797100	0d160d831c7febfe37924f958ec80fc5	OFL-1.1
+116AngdukHonesty.ttf	116angduk_honesty1.5	857264	3b0202aa32a94003772b1d1a60d4b817	OFL-1.1
+116Watermelon.ttf	116watermelon	961148	e7d98b8c11fea18edc00d68d2bcb46b4	OFL-1.1
+SUNMOONUNIVERSITY.ttf	선문대체	1754544	60d9c6d1658f78635348e3d4f5581c54	OFL-1.1
+InsungitCutelivelyJisu.ttf	인성아이티 귀염발랄체 jisu	569324	78408a19903c92f81004b6ef248cae78	OFL-1.1
+GoodNeighbors-Regular.ttf	굿네이버스 좋은이웃체 Regular	1034524	c81d46abcf85d9364963c03f026131a4	OFL-1.1
+FlowerSalt.ttf	꽃소금체 Medium	2686048	3b3761a43202ce4126cff194e153c464	OFL-1.1
+DalseoDarling.ttf	달서달링체	2386796	3b29856e1326acda8c6aedacc38fbf04	OFL-1.1
+DalseoHealing-Medium.ttf	달서힐링체Medium	1711728	1e6ba1de914ad38aa0a166bfeaae388f	OFL-1.1
+UlsanJunggu.ttf	울산중구전용서체	2682084	b0192cbcd8a5ba773cf1d1e94a8f2266	OFL-1.1
+EliceDigitalCoding-Regular.ttf	엘리스 디지털코딩체 ver.H	1058340	bbadba50b67ee3960e4e8473ffc963d0	OFL-1.1
+Donoun.ttf	두넌(Donoun)체 Medium	496164	1684f4f4635ca9714db780ce3c51f75c	OFL-1.1
+DeogonPrincess.ttf	덕온공주체	7946740	4221d2af81e7a83231a28666d80d9bbe	OFL-1.1
+DeogonPrincessClassic.ttf	덕온공주옛체	6727312	bb61f618b902c8717025aac6a7c72922	OFL-1.1
+MonoplexKRWideNerd-Regular.ttf	Monoplex KR Wide Nerd Regular	3499620	e6662a04e7581b9daf3aca55d1ebe5db	OFL-1.1
+HakgyoansimGaeulsopung-Bold.ttf	학교안심 가을소풍 B	1807596	19501324153abe38bc417cfe4a86a80d	OFL-1.1
+HakgyoansimBombanghak.ttf	학교안심 봄방학 R	1640892	26af84f596ef9737865c2b56682d22cb	OFL-1.1
+IncheonEducationSimin.ttf	인천교육시민 Regular	7512340	0af00cdbae27bad433f112ec72053c24	OFL-1.1
+IncheonEducationHimchan.ttf	인천교육힘찬 Regular	5731536	f041142722da4c531bc826b2de562c9f	OFL-1.1
+IncheonEducationSotong.ttf	인천교육소통 Regular	5376040	a1fa82f51b2e606f45450c30d51b1cd5	OFL-1.1
+ShinDongYupHandwriting-Regular.ttf	신동엽손글씨 R	2090492	f59bb7f303b2a9b19cf6dac839c0639b	OFL-1.1
+Jeongnimsaji-Regular.ttf	정림사지 R	2119692	fb99415e058847a0b4134b9cf7796918	OFL-1.1
+YClover-Regular.ttf	Y 클로버 TTF Regular	1567024	81e5d7d353dc3876ef4650f6703cfb9e	OFL-1.1
+DAEAMLEETAEJOON.ttf	대암 이태준체	2014392	39ae6710201dc95a9d703490d5e8c7c2	OFL-1.1
+GapyeongWave.ttf	가평물결	872604	d115783964c963d9ed5b3cd1bfcdf0a0	OFL-1.1
+GapyeongHanseokbong-Regular.ttf	가평한석봉 중간붓 R	2033056	10f164492eccaf36798ba4dea0686acd	OFL-1.1
+KartriderKor-Medium.ttf	넥슨 카트 고딕 Kor Medium	5045740	281931811ee5595a618478ab293559ba	OFL-1.1
+OGRenaissanceSecret.ttf	OG 르네상스 비밀 Regular	1969088	2fe39975121a210ded6c4be1e64a9ada	OFL-1.1
+SOGANGUNIVERSITY.ttf	서강체 TTF	1533548	5a238c0e194da265789c28616a756497	OFL-1.1
+JHaebaragi-Medium.ttf	JHaebaragi-Medium-KO	836556	490d8849df351890d2b917ef7be6adf6	OFL-1.1
+HakgyoansimKkokkoma.ttf	학교안심 꼬꼬마 R	1455568	17e57e2790b9fa39224af91d6ba10669	OFL-1.1
+DaehwaNanum-Regular.ttf	1984대화나눔_본문체_Regular	1078328	e1b9111a0c90096045f6e71ebc36b906	OFL-1.1
+DaehwaNanumeuiSori-Regular.ttf	1984대화나눔_속닥속닥체	609484	10236533cae7381b627b15b46161448c	OFL-1.1
+FOUREYES.ttf	안경잡이	1580280	a48d39ea386206a282cffc2d6f472a32	OFL-1.1
+SolmoeKimDaeGeon-Medium.ttf	솔뫼 김대건 Medium	1342352	d5c619d13a59b5cd35a855c5e1675051	OFL-1.1
+770Balsa.ttf	770Balsa	812460	2a237fd332c55f2ce9faffd320c513b2	OFL-1.1
+SacheonUju-Regular.ttf	Sacheon Uju Regular	1821080	054cd00864d2583a3b83e8657d104f59	OFL-1.1
+Hakgyoansim_MindeulleholssiR.ttf	학교안심 민들레홀씨 R	1716228	a318070b92f6b2e5529f0c820b910c3e	OFL-1.1
+Hakgyoansim_MondangbunfilR.ttf	학교안심 몽당분필 R	4330408	083650f6e47d7c3a2b0dbf7b61fd33e6	OFL-1.1
+Asummerflowertree-Bold.ttf	Asummerflowertree Bold	1185092	07d64b4d1ab4b9a41d4604709ae0e98d	OFL-1.1
+BoldDungGeunMo.ttf	굵은둥근모	2769044	f5ed43dbdc92726e3715abbeef5b4142	OFL-1.1
+Callifont-Medium.ttf	캘리폰트 샤우팅	967368	a8e90770fc3bff7c0f5f0d090384312f	OFL-1.1
+CallifontSharpie-Bold.ttf	캘리폰트 날쌘돌이 Bold	1719860	e47faac42e31c98302838eb559762654	OFL-1.1
+CasquareCode1080-Bold.ttf	Casquare Code 1080 Bold	2959616	a0a08c59357f2442cae002bac169df7a	OFL-1.1
+DaeguBukseongro-ExtraBold.ttf	대구북성로 ExtraBold	734576	a8d0e4cfab4e552abfbed202c51b133d	OFL-1.1
+DaeguDongseongro-Bold.ttf	대구동성로 Bold	2713000	302782b42a01fcaef45e25ccb1cf07ea	OFL-1.1
+DaeguJungguEubseong.ttf	대구중구읍성 Regular	6228488	f087e535df0eab2b754a1c616e185dfe	OFL-1.1
+GabiaSai-Regular.ttf	가비아 사이	1315916	3c4cf971cadcdcac0bba784c9b552f1b	OFL-1.1
+GriunCherry1Spoon-Regular.ttf	그리운 체리 한스푼 Regular	1191320	816eb62258c4aa1e436798e8b3e06df7	OFL-1.1
+Griun_Cocochoitoon-Rg.ttf	그리운 코코초이툰 Rg	1159008	0c436ff862a4fce99409e748fce964bb	OFL-1.1
+Griun_Gellyroll-Rg.ttf	그리운 겔리롤 Rg	1815104	b5e3cb7d38ba5b10189c887b99e78ddb	OFL-1.1
+Griun_Gossi-Rg.ttf	그리운 고씨네 Rg	5477948	0e738631b310c4101ee07ec1ed216037	OFL-1.1
+Griun_Gyuwon-Rg.ttf	그리운 규원체 Rg	1494388	26c678654660bdb9c2b06774d0455e66	OFL-1.1
+Griun_Kimjungwon-Rg.ttf	그리운 김정원 Rg	1456436	b324d9e25409faaa1df4135cedaf4d03	OFL-1.1
+Griun_LEFTSG-Rg.ttf	그리운 왼손자비슬기루체 Rg	1397272	e7999507686de26345e63d6cac26e955	OFL-1.1
+Griun_Mongtori-Rg.ttf	그리운 몽토리체 Rg	5659296	ccb6a20bb73fe5d10707b1b41519d1e2	OFL-1.1
+Griun_MyoeunHeullim-Rg.ttf	그리운 묘은흘림체 Rg	6232420	9ebff306df10e1c3e0b769ab7f296d12	OFL-1.1
+Griun_Myoeunddobak-Rg.ttf	그리운 묘은또박체 Rg	7665476	6ee77ce7a174315413892e2b111c86e9	OFL-1.1
+Griun_PolFairness-Rg.ttf	그리운 경찰공평체 Rg	1550588	373a498db4775f33b525d840e1fd33a7	OFL-1.1
+Griun_PolHumanrights-Rg.ttf	그리운 경찰인권체 Rg	2263348	e15087f3807f9df936553f934530cb0a	OFL-1.1
+Griun_PolSensibility-Rg.ttf	그리운 경찰감성체 Rg	1937104	97a8c27d44dd1ac1059bf6795357a5e9	OFL-1.1
+Griun_Shakshakshak-Rg.ttf	그리운 샥샥샥 Rg	8506444	2191ce1c3a77ea88eaa5d057d7be4591	OFL-1.1
+Griun_Simsimche-Rg.ttf	그리운 심심체 Rg	1638620	772904ef8c04ef7e201f49465d6539a5	OFL-1.1
+Griun_YEONWOO-Rg.ttf	그리운 사막의 연우체 Rg	1784556	bff20efd7a9f2227a1652022fd2ea512	OFL-1.1
+Griun_YuriDaggu-Rg.ttf	그리운 유리다꾸체 Rg	1195772	be677c09975a39d703e9aba15366fcd1	OFL-1.1
+GwangbokLeeEunSuk-Regular.ttf	광복 이은숙	23876648	557700e737a4f18d2cbd5369e4fcde02	OFL-1.1
+HancomUljuBangudaePetroglyph.ttf	한컴 울주 반구대 암각화체	3329480	bb73028b0dec4ab9e0f6d35a2f67ce6d	OFL-1.1
+KBLJump_EB_ExtendedTTF.ttf	KBL 점프체 EB Extended TTF	720268	3402278b29c659a96db70801cb1ccd45	OFL-1.1
+KIMWILDgag-Bold.ttf	[김씨]와일드각	1204956	07dabfbd597858383552d74baf30f779	OFL-1.1
+KyoboHandwriting2024psw.ttf	교보 손글씨 2024 박서우	13027496	9375e445c23590bba6664889d81487ed	OFL-1.1
+KyoboHandwriting2025lyb.ttf	교보 손글씨 2025 이유빈	5710252	88f0f569fe672af1795600d363956160	OFL-1.1
+Lasthighteen-Bold.ttf	Lasthighteen Bold	938480	fa1d49ae3641e96bfb9901f5736579a7	OFL-1.1
+Limgul12.ttf	Limgul 12 Regular	3653036	d84b07059f1517fcfb74b38fe2a69a6e	OFL-1.1
+MUNMAK_BYEOLBANCHE.ttf	문막초 별반체	1789124	da99e2aac60da9f370a79e54db7bc257	OFL-1.1
+MUNMAK_HAEBANCHE.ttf	문막초 해반체	1955768	62c4dcd8266290157a36123a4cb80539	OFL-1.1
+Mona12-Bold.ttf	Mona12 Bold	3002392	abfed67f8abc022cd13860a5fd90a129	OFL-1.1
+Mulmaru.ttf	물마루	1589320	a0ad7eded0161ae14a7b4802dd7d3fc4	OFL-1.1
+NYJDasanB.ttf	남양주 다산 B	5821748	930dee59bb8b7648dd3fa639e2831493	OFL-1.1
+OkDanDan-Bold.ttf	OkDanDan Bold	557152	273723125c2ced5bf1fd4be2d1d486af	OFL-1.1
+Ownglyph_Binsu-Rg.ttf	온글잎 빈수체 Regular	1159180	a003f27262520b0a73cf04c00e28f98c	OFL-1.1
+Ownglyph_Coldywebtoonmaker-Rg.ttf	온글잎 콜디웹툰메이커 Regular	7079200	352d963eac77eaefc95612acea9792af	OFL-1.1
+Ownglyph_UNZ-Rg.ttf	온글잎 언즈체 Regular	5602944	626ab080aa7801b94788dafbfed432a5	OFL-1.1
+Ownglyph_daelong-Rg.ttf	온글잎 대롱체 Regular	1177168	7de042bacee9bab51eb377e0831a3cf5	OFL-1.1
+Ownglyph_daisy-Rg.ttf	온글잎 데이지 Regular	1230612	2f9622a417e716026d4817d648303b12	OFL-1.1
+Ownglyph_positive.ttf	온글잎 긍정 Regular	6405096	1d90b84fc78ad22cc11f614462cfd646	OFL-1.1
+Ownglyph_the_sea_breeze-Rg.ttf	온글잎 바닷바람 Regular	1560200	39e7080054c55b4894eff5ebec78bd31	OFL-1.1
+PFStardust.ttf	PF Stardust	795476	976d812718343c2a9ea759b7f303dc49	OFL-1.1
+PeoplefirstFightingTTF.ttf	피플퍼스트 투쟁 TTF	1955952	b81b6029332ce693f011a41bfb96234d	OFL-1.1
+PeoplefirstNeatLoudTTF.ttf	피플퍼스트 또박 TTF	1327704	f3557a09cb48d79f95a0c1753b3d1762	OFL-1.1
+PermanentSnow.ttf	만년설체	1312680	f212dfb1a53cc36209796677b1c6597c	OFL-1.1
+PuzzleSans.ttf	Puzzle Sans	4710980	49a59c8fb1a650cb4d06d5e13791c8cc	OFL-1.1
+Roundandround-Bold.ttf	Round and round Bold	2403000	56897e8f26c9ae3ac8dac14820350bcb	OFL-1.1
+SongamIhyeongsik-Regular.ttf	송암 이형식 Regular	1631076	218d34dae5f6240d7e0b450d86912540	OFL-1.1
+SoulSaekdongBlack_M.ttf	SoulSaekdongBlack_M	1150396	e51e9e1910eb1dea8678953fb0f6ba69	OFL-1.1
+Suhgung12.ttf	Suhgung 12 Regular	3866768	2ce6b1d4e8ec43441938b75f92c9e728	OFL-1.1
+TTPinkfongBabySharkB.ttf	핑크퐁 아기상어 Bold	2797724	60aa5d3bc7d65525f7c2fe5de839d454	OFL-1.1
+Tangba12.ttf	Tangba 12 Regular	3706080	63ed45d928c573fafb869fb8f4238cb9	OFL-1.1
+TheTuesdayofYounah.ttf	유나의 화요일	1091676	9fd4d8bbdde36727705a79851f392e51	OFL-1.1
+Umdot12.ttf	Umdot 12 Regular	3673836	e811f522ec9a02b940c2a2e112bffc3f	OFL-1.1
+Unnamed-Regular.ttf	Unnamed Regular	76560	3363eaa904aefbe1700c0368745d7019	OFL-1.1
+YEONGNAMNEWS_Ku_Sang.ttf	영남일보 구상시인	1779032	c4536915f73172e74ade62ed337c2908	OFL-1.1
+YeongwolTTF-Regular.ttf	영월 TTF	3246624	c07e8a5591f779510b4451d35f1f36e1	OFL-1.1
+[Kim]Handwriting.ttf	[Kim]KJDHW Regular	2972736	09cb92866cbf2436ff488adf2234ab14	OFL-1.1
+Humanbumsuk.ttf	휴먼범석체	655856	92abaaf44a37526af8fd18861291e14d	OFL-1.1
+KIMM_Bold.ttf	한국기계연구원_Bold	936548	4d091ab3ff30e3cba9e864da0306c386	OFL-1.1
+KyoboHandwriting2021sjy.ttf	교보 손글씨 2021 성지영	6809948	8190ae44143b7d84f4a0b618daea1a8b	OFL-1.1
+BinggraeTaomI.ttf	빙그레 따옴체	6338212	40c4926df92ce9236a26e72cf49ca95c	OFL-1.1
+CATHOLICMEDICALCENTER.ttf	CATHOLIC MEDICAL CENTER	824064	c7033b82b85cd05fb61cb6d2dffd46ab	OFL-1.1
+GwangyangTouching.ttf	광양감동체	1358336	04dd68390917b6a0ee66b74becad5faf	OFL-1.1
+neurimboGothicRegular.ttf	neurimboGothicRegular	585424	c8dd454d58db099b61084ea170af4f39	OFL-1.1
+dobong-Medium.ttf	도봉옛길체	4798740	9f82853b63dfe2fb2f78d101165b52a4	OFL-1.1
+KyoboHandwriting2022khn.ttf	교보 손글씨 2022 김혜남	8590252	693af4263f77a5f2fe41ea49d3b18ce2	OFL-1.1
+cachildrenkkum.ttf	천안꿈누리터 꿈체	1938380	4e69efb4cc5f55ecf1114e6f4b4b96c1	OFL-1.1
+cachildrenmodu.ttf	천안꿈누리터 모두체	2840144	86eed5383f9286efa439d677c3145d36	OFL-1.1
+CJU-Bold.ttf	청주대학교B	1491924	06b33cd91cff02cbb6488dfd0b975e8f	OFL-1.1
+Ramche.ttf	Ramche	3454208	00bc281fab29e10c9bdca7533bbb7d04	OFL-1.1
+GapyeongHanseokbong-Bold.ttf	가평한석봉 큰붓 B	1984572	0022156567e021ed02fb9c9a73387437	OFL-1.1
+DAEHWA_NANUM_B.ttf	1984대화나눔_웅성웅성체	596996	ebefbccba9dd9c83a2ada77713482dda	OFL-1.1
+Ownglyph_meetme-Rg.ttf	온글잎 밑미 Regular	1515480	e16b902b1b36b20a58382e1097c84c3f	OFL-1.1
+SSRONETHandwritten.ttf	스스로넷 손글씨	10447684	e85ed5468b2e375bc11c69f5f3911036	OFL-1.1
+Ownglyph_Dailyokja-Rg.ttf	온글잎 매일옥자체 Regular	1434076	17409a124489c3023901334a3dab4c2a	OFL-1.1
+Ownglyph_Memo_Okja-Rg.ttf	온글잎 메모앤옥자체 Regular	1556240	70ec8bd259a3145b1e37cb319148bd90	OFL-1.1
+YEONGJUSeonbiTTF.ttf	영주선비체 TTF	2190356	ac955392e0e4850bd565b2717064d4b4	OFL-1.1
+KyoboHandwriting2023wsa.ttf	교보 손글씨 2023 우선아	7730004	82e6f0c768fa96ca4357f2081355f9f9	OFL-1.1
+Ownglyph_JAEGEONSA-Rg.ttf	온글잎 재건사 Regular	1812360	1d2542a50d64110b2a1974f4e7d6136d	OFL-1.1
+Ownglyph_jooreeletter-Rg.ttf	온글잎 주리손편지 Regular	1396220	1c6ee5f8ad4a5f029ebf804e49dc8bdc	OFL-1.1
+Ownglyph_noocar-Rg.ttf	온글잎 누카 Regular	8962052	3ab5d8102a8b98045199a19348f391b0	OFL-1.1
+Ownglyph_ryurue-Rg.ttf	온글잎 류류체 Regular	8551256	b6d5ff1ade5b994b3c087fb383994ede	OFL-1.1
+Ownglyph_ryuttung-Rg.ttf	온글잎 류뚱체 Regular	5704264	b0aef7e1ec1469f676d3339657703e53	OFL-1.1
+Ownglyph_eunbyul21-Rg.ttf	온글잎 은별 Regular	1306424	dda87feca9c9690a54239a270b9781c7	OFL-1.1
+Ownglyph_okticon-Bd.ttf	온글잎 오케이티콘 Bold	1620120	d77c7da8fe1b990e76fbe03720765d31	OFL-1.1
+Ownglyph_jiwoosonang.ttf	온글잎 지우쏘낭 Regular	1334044	aa56a700f2265c6e764e3df4a5f7688e	OFL-1.1
+goorm-sans-code.ttf	구름 산스 코드 400	1525648	88b35a616174b95cc08055b54f74bff4	OFL-1.1
+Ownglyph_ttaerom-Rg.ttf	온글잎 때롬체 Regular	1214916	0c12092403c51dfe406cb49c512daa02	OFL-1.1
+RixXladywatermelonR.ttf	Rix X 수박양 Regular	3877156	0fd6bba7b7a78994d09abcf0096911c1	OFL-1.1
+HakgyoansimChilpanjiugaeTTF-B.ttf	학교안심 칠판지우개 TTF B	1640640	a899d2d9b3e1b0783c62ef88fabb84ce	OFL-1.1
+ChungbukNationalUniversity-Regular.ttf	충북대70주년체 Regular	1085660	e0c3595b7d9aecf73f69629db3a2f177	OFL-1.1
+SangSangAnt.ttf	상상토끼 개미 똥꾸멍	587832	60ea6f2dc6c3d68491dce66f0a9853c0	OFL-1.1
+SangSangFlowerRoad.ttf	상상토끼 꽃길	944732	5c80885ef7f099b5b6ef1bb823186e62	OFL-1.1
+Shilla_Culture(B).ttf	신라문화체(B)	8849936	167d49da5f645dd27ed50144429d5fed	OFL-1.1
+drfont_daraehand.ttf	drfont_daraehand	802136	e9b2a4277231c58234cf873bfcddfe02	OFL-1.1
+samlip-creamy-white-regular.ttf	삼립크리미 화이트 Regular	2354640	2e8a43916ab1cd01970df8180e7a550d	OFL-1.1
+그리운 프롬솔 Rg.ttf	그리운 프롬솔 Rg	1333772	b7fae6b98887608f3591fab1b53ea2b4	OFL-1.1
+그리운X국한박 오춘기 김작가 Regular.ttf	그리운X국한박 오춘기 김작가 Regular	1288892	7e346dd368b0ea25955b933df0e5a002	OFL-1.1
+날선체 Regular.ttf	날선체 Regular	437356	7637c50c9ffe9b7367ae808b5f8584d7	OFL-1.1
+오뮤 다예쁨체.ttf	오뮤 다예쁨체	7608976	15812ba0db6b3caf26c4b36347d86319	OFL-1.1
+온글잎 박다현체 Regular.ttf	온글잎 박다현체 Regular	2026448	35edbda53c420a6925331e91a85c319c	OFL-1.1
+온글잎 위씨리스트.ttf	온글잎 위씨리스트 Regular	7160848	256b3883d09a1e12f17a72879d74dfb8	OFL-1.1
+온글잎 윤탱체 Regular.ttf	온글잎 윤탱체 Regular	1166420	2f2da4dfc6178cd672719163f1717b55	OFL-1.1
+온글잎 의연체.ttf	온글잎 의연체	8146100	c7995911bbc197236771268ec4cab98b	OFL-1.1
+온글잎 콘콘체 Regular.ttf	온글잎 콘콘체 Regular	1601808	3250b0ad2c12efe1f877beeb76c722f4	OFL-1.1
+이서윤체.ttf	이서윤체	1320512	e43cebcb5c3e89c2513a590baf1b53c0	OFL-1.1
+정선아리랑체TTF.ttf	정선아리랑	3490636	478ac7ab67a6318898cf415519562404	OFL-1.1
+Sagaksagak.ttf	사각사각	5198504	2834434e66203dcc09cf6a3d785afaf7	OFL-1.1
+AdultKid.ttf	어른아이	3747092	40138bdc31125bba4715f05896bca3f3	OFL-1.1
+IdeaHwegwan.ttf	아이디어회관	1103752	35669872ba07b650c323d615f5b23fa0	OFL-1.1
+Arita-buri-SemiBold.ttf	아리따-부리(TTF)-SemiBold	11402076	55b863fe5ca7172ede94d4c7231769b4	OFL-1.1
+Griun_PuhaFont-Rg.ttf	그리운 푸하체 Regular	1387788	0d546932a42037da4e3c423d0946e4aa	OFL-1.1
+Griun_Naram-Rg.ttf	그리운 나람체 Rg	1185060	e1e2a5c2540c6437d7b1b3d8cad49731	OFL-1.1
+ThinMulmaru.ttf	얇은물마루	636892	9a4d61bd3d89ba48aa73987b6e16037a	OFL-1.1
+Griun_OMIRI-Rg.ttf	그리운 오미리 손글씨 Rg	1481380	0af5211b88100b5b5c8e04c188a3fce0	OFL-1.1
+Griun_AhyoungsHandwriteIn2019-Rg.ttf	그리운 2019년도 아영의 손글씨 Rg	1585384	2530380406cb1ebf202bfec5a2766c1d	OFL-1.1
+Griun_EverydayJeong-Rg.ttf	그리운 정매일체 Rg	1549484	ff83ada78b325fdb2634f547de7399ec	OFL-1.1
+GriunXHangeul_DAHL-Rg.ttf	그리운X국한박 다흘체 Rg	1703788	b3d1f45d80985652a7e84779faa06a80	OFL-1.1
+GriunXHangeul_Jeong-Rg.ttf	그리운X국한박 제옹체 Rg	1699300	7525583642aa3281a45fb5a39987da18	OFL-1.1
+GriunXHangeul_Gowoon-Rg.ttf	그리운X국한박 고운 Rg	1446464	119d85c2ca84c2f27d769282441d3612	OFL-1.1
+GriunXHangeulDDURAE-Regular.ttf	그리운X국한박 뚜레 Regular	1829368	bbf048ab0ade507955419373e21c2727	OFL-1.1
+GriunXHangeul_Equal-Rg.ttf	그리운X국한박 이꼴체 Rg	1373124	ed30bc35afc26afcba069afbdb6977ca	OFL-1.1
+Griun_DUJUNDUJUN-Rg.ttf	그리운 두준두준체 Rg	7376504	344468b14481106712abffc2f5abe28e	OFL-1.1
+Griun_OnHandwriting-Rg.ttf	그리운 오엔손글씨체 Rg	1506232	583e7551873763966916267eef50497b	OFL-1.1
+Griun_Oksooni-Rg.ttf	그리운 옥수니 손글씨 Rg	1508704	64095eaf13fb50e22157329484021451	OFL-1.1
+GriunXHangeulSarangseureoun-Regular.ttf	그리운X국한박 사랑스러운 Regular	1556356	32f1bf9a4bda1d8ec20dde9c85e75ab5	OFL-1.1
+cts5114_font02.ttf	연천허목체 R	3263068	d70daed03703115899ffec60951a149f	OFL-1.1
+cts5114_font01.ttf	연천미수체 R	2390396	49b29994064424e564ea10e80a197492	OFL-1.1
+Griun_KimTang-Rg.ttf	그리운 김탕체 Rg	1363600	7827f32401a11e6c0deeb4f0a57827cc	OFL-1.1
+Griun_NeatHandwriting-Rg.ttf	그리운 단정한 손글씨 Rg	1344872	fff0ef80cbf225e59048d61b43784a91	OFL-1.1
+Griun_DukSoon-Rg.ttf	그리운 덕순씨 Rg	1575356	1db533620f93ae6e1f0b75a07bef97f8	OFL-1.1
+Griun_Dolce-Rg.ttf	그리운 돌체 Rg	1314788	b59b14a8d05b433609cc887cf89631be	OFL-1.1
+Griun_Donguri-Rg.ttf	그리운 동구리체 Rg	1491852	83e3dcdd128f6676e3cc688b2301015e	OFL-1.1
+Griun_BaengE-Rg.ttf	그리운 뱅이 Rg	1647172	95bd4ba3d008cf470f5428e7557bbd7e	OFL-1.1
+Griun_Sein-Rg.ttf	그리운 세인 Rg	1569584	f78fadc09f3f87a1b52196e84f524064	OFL-1.1
+Griun_SejongBaragiKimChaeeun-Rg.ttf	그리운 세종대왕바라기 김채은 Rg	1276228	6b3a7eb94861755d0a9bafebc3f0a9e4	OFL-1.1
+Griun_HajeFont-Rg.ttf	그리운 하제체 Rg	1452020	b11a0dbe0d2b4f4e2f3178c85055630f	OFL-1.1
+Griun_MIGA-Handwriting-Rg.ttf	그리운 미가 손글씨 Rg	1256528	0920e70b43a503bd0600282f3f46ca40	OFL-1.1
+Griun_MyoamriKicheori-Rg.ttf	그리운 묘암리 기철이 Regular	1665652	239e38037de5f8ba19cdb80c8eddc4a0	OFL-1.1
+Griun_YaongEommaFont-Rg.ttf	그리운 야옹이엄마 손글씨 Rg	1610856	cbc4ec0fa39be5a9437c44ec67673ebc	OFL-1.1
+Griun_Nulnul-Rg.ttf	그리운 눌눌체 Regular	1446320	c00dd7c6bfcec99027d02b0337987d97	OFL-1.1
+Griun_Yeeun-Rg.ttf	그리운 예은체 Rg	1499956	dc8779dc1998aab93c657f86f7f87177	OFL-1.1
+Griun_Pont-Rg.ttf	그리운 손글씨 Regular	1572756	e61cf4a2269b6710aabbdff99d2530e6	OFL-1.1
+Griun_AllaHyuna-Rg.ttf	그리운 알라 Regular	1436012	3a481d998afc370f10e43e960c924436	OFL-1.1
+Griun_Perfume-1-Rg.ttf	그리운 향기체 Regular	1438244	5227f151e855249906f3e9d64108a303	OFL-1.1
+web_GyeolSans-Regular.ttf	결고딕 Regular	2027544	da043b91ded85bd84543d19c90f0fb12	OFL-1.1
+tuktakpotato.ttf	Tuktakpotato	683016	e9ce4e649dafc38aaea893f61e5dd40e	OFL-1.1
+blog_OwnglyphBeomjun.ttf	온글잎 범준필기체 Regular	6617288	45317070359bd695081385568faa0e51	OFL-1.1
+Griun_Songyang-Rg.ttf	그리운 송양 Regular	1238060	e32148edea7994fa09d4f4197ec77b9c	OFL-1.1
+KingSejongAward2026Seoyeon.ttf	세종대왕상 2026 서연	1522452	dd2287104899a5abfd7646658283f1e3	OFL-1.1
+HEEJOY-Medium.ttf	히조이 Medium	6302168	ada780da0de172579475b772fb6c8ec9	OFL-1.1
+YunTaemin.ttf	윤고래체	1112276	dc2f32187674fff8eff86c34a1548f61	OFL-1.1
+KimNamyun.ttf	김남윤체	1212636	1ef30fdcabd3c9f95a09c2fd850bc06e	OFL-1.1
+godoMaum.ttf	godoMaum	1790284	7067a363a1d97b4c5107cc8035b673f3	OFL-1.1
+White_kkorisuri.ttf	Nanum HeuinGgoRiSuRi	5163796	80dbdeb77fdcb8c6191ca1a9ecfff930	OFL-1.1
+GilbeotBI.ttf	Gilbeot BI	2675952	41ca64846fd567263258a5dda9562e37	OFL-1.1
+ACCchildrensky.ttf	ACC어린이하늘맑은	6874556	21c7c7e9384f14fddcbad2930e0d021c	OFL-1.1
+OwnglyphMoogungChae.ttf	온글잎 무궁체	10120604	dd2cd477ac89537c601ceb498724eb61	OFL-1.1
+SangSangMullaelerOTF.ttf	상상토끼 문래러 OTF	873348	0df0a64e3c73dab283bb129d11c5004c	OFL-1.1
+SangSangYoungestDaughter.ttf	상상토끼 꽃집막내딸	848312	0bdec861b6699442c040ea2e433db7bf	OFL-1.1
+SSFaithfulnessOTF.ttf	상상토끼 금면성실 OTF	810804	762f8ac6d1133b9312d5bac8b77a9619	OFL-1.1
+SSVeryBadHandwriting.ttf	상상토끼 순악필여사	811716	b8ad7286b80b294f94a37f90a5292ca3	OFL-1.1
+JeonHwaseon.ttf	전화선체	1409976	d9159b3fab5bb0a531e4e721dc08f56d	OFL-1.1
+SimKyungha.ttf	심경하체	1962264	87f747cef5265dbab6bbfa1f1801f550	OFL-1.1
+adobaonlyR.ttf	아도바 온리체 Regular	2538804	d6491ac448c6db1ec4ac791f81a0abad	OFL-1.1
+NelnaLizzyChae.ttf	낼나 리지체	7679708	17036e53bf261c4b4c07d7894621b1ac	OFL-1.1
+TTCrownMychewR.ttf	Crown 마이쮸 Regular	1379088	f1a7da2877f88d20af7abfe122223f42	OFL-1.1
+GIMJE.ttf	김제시체L	953052	3dd56d43e2ef446970c5ec6022fd9d40	OFL-1.1
+MYArirang-Medium.ttf	밀양아리랑체	10795020	09cad37b0246ea03bd041dbabc121308	OFL-1.1
+MYHaemalgeunSangsang.ttf	밀양해맑은상상체	1922704	c4e81522ec6e4a9e109c8239baead00f	OFL-1.1
+MYYeongnamnu.ttf	밀양영남루체	1602720	1fa857fe3c38262b00b6dbbf45d60349	OFL-1.1
+HakgyoansimBamhaneulTTF.ttf	학교안심 밤하늘 TTF	1248068	98701e7fa8880ebbd223a2a3fe09b1a4	OFL-1.1
+KOTRA_GOTHIC.ttf	코트라 고딕체	713848	00b8334c05fee26a77a5b13004117b98	OFL-1.1
+KoddiUDOnGothic-Regular.ttf	KoddiUD 온고딕 Regular	5246048	29ec3d1c54d54dd0cce5177231c57899	OFL-1.1
+MapoAgape.ttf	Mapo애민	2435792	afd05634392c75fb73b62b4e83fe0f74	OFL-1.1
+MapoBackpacking.ttf	Mapo배낭여행	1922412	3e79690a6bbf19778ce291feba6d6a26	OFL-1.1
+MapoFlowerIsland.ttf	Mapo꽃섬	2515144	fa456bf5c98ad082d964b31f6aa152f8	OFL-1.1
+MapoMaponaru.ttf	Mapo마포나루	1422144	6c5dab3e4bef4220cb937e01db61020c	OFL-1.1
+Songsan_Eungbong.ttf	송산응봉체	2111052	30e0885cd0d7403ddb946b40fdf491b9	OFL-1.1
+WandocleanseaR.ttf	완도청정바다체	6931404	0af7dcd4b921aab143807d2baa7b99cb	OFL-1.1
+tvN 즐거운이야기 Bold.ttf	tvN 즐거운이야기 Bold	2902672	aa75d2b9585615237eb0e01dbe5ffc7d	OFL-1.1
+Chosun_ilbo_myungjottf.ttf	Chosun_ilbo_myungjottf Regular	2163104	299745dd2cf82b9c094575a2a3609b50	OFL-1.1
+Hankc.ttf	한겨레결체	2141624	086b6cbfbd1fdd2b6418745f584cb513	OFL-1.1
+Kcalli가을기록고딕.ttf	Kcalli가을기록고딕	1874244	8dd6d811a6811fe2938fafec2f282ada	OFL-1.1
+TDTD타닥타닥.ttf	TDTD타닥타닥	785436	3b0c15b96ee256465c3a236814778f1a	OFL-1.1
+UhBeeJoker.ttf	UhBeeJoker	580128	81c7de97d2c43d6e57b4d5912c252d03	OFL-1.1
+ZEN SERIF TTF.ttf	ZEN SERIF TTF Regular	987968	31ea2e1da8910a50e44ff51240fa18b2	OFL-1.1
+가비아 고스란.ttf	가비아 고스란	2880048	81bb0869be38cadaf9534b62fc3006ec	OFL-1.1
+그리운 놀토서기탱구체.ttf	그리운 놀토서기탱구체 Rg	1814392	888718a9e103c23a6db7b4aa47fa75be	OFL-1.1
+그리운 소복희.ttf	그리운 소복희 Regular	1088992	8340650891b1f4ca5e12ca1c9161c7f7	OFL-1.1
+그리운 팝콘체.ttf	그리운 팝콘체 Regular	1363056	ba07ff676ae2079a755dfbaced04e66a	OFL-1.1
+그리운 향수체.ttf	그리운 향수체 Regular	1429740	21c5c85e09a68c1f7ef1647f91d8719a	OFL-1.1
+동국체.ttf	동국체	2056412	953ea5f239f4b5739231cb06adfd1ada	OFL-1.1
+말모이체.ttf	말모이체 Medium	1383856	f72c2a8a138ccd65686f87ec818b511c	OFL-1.1
+밀양아리랑고딕체.ttf	밀양아리랑고딕체	658836	a168e085b3f35f40a8a7aaf852a6f346	OFL-1.1
+비트로 프라이드 TTF.ttf	비트로 프라이드 TTF	1622264	f542f258c7ac389a06f42f37e1e83935	OFL-1.1
+성동명조.ttf	성동명조 R	1980336	5b549cb65012c98a5bed4a9fc74f8583	OFL-1.1
+오방노포체.ttf	오방노포체	1637196	80b382bdbab1542f0abcbe3d567a7318	OFL-1.1
+온글잎 승훈체.ttf	온글잎 승훈체 Regular	6623516	f4410e34df6ddfd08615e22eded3f1c5	OFL-1.1
+칠곡할매 권안자체.ttf	칠곡할매 권안자체	8274272	6816d4df14cbfc28ae7fc7b9e952b4a3	OFL-1.1
+칠곡할매 김영분체.ttf	칠곡할매 김영분체	9059452	a0d74423ed09187abf7e55cb5cd0c651	OFL-1.1
+칠곡할매 이종희체.ttf	칠곡할매 이종희체	8964324	a35d4553513feda8c1b37af058321456	OFL-1.1
+함초롬돋움.ttf	함초롬돋움	22243348	c46d9bdd9d742cd76ea9924a2a063eed	OFL-1.1
+Chilgok_Cye.ttf	칠곡할매 추유을체	9986984	4c829d6bcc908e3e8d081acb147bdc56	OFL-1.1
+Chilgok_lws.ttf	칠곡할매 이원순체	9643292	c9fe2f77f74cc267cb564ed8ef1075fc	OFL-1.1
+GoyangIlsanR-Regular.ttf	고양일산 R	1695656	aae217305a3a970802a675d77cc2d45d	OFL-1.1
+HappyGoheungM.ttf	행복고흥M	2012892	95d64282cf20335baf9dc8923d9e0d09	OFL-1.1
+JSArirangHON-Regular.ttf	정선아리랑 혼	3625388	102fbecd8f8d7a75498bd1bf3ccd8fa9	OFL-1.1
+JSArirangPPURI-Regular.ttf	정선아리랑 뿌리	3518148	aa055ce15aa48170656ff845e8647b96	OFL-1.1
+KOTRAHOPE.ttf	코트라 희망체	6960864	04a2f2608979bd2ae582a30ad4367e39	OFL-1.1
+Makgeolli.ttf	포천 막걸리체	6483212	67c7e3dae8c44d821a7fce011fdbbe61	OFL-1.1
+WandohopeR.ttf	완도희망체	2963432	b7bbbfb21f3b67f1464e89ce232c5d70	OFL-1.1
+YiSunShinRegular.ttf	이순신 Regular	3183940	2c3c2c414006dc4faecf6478dddbf911	OFL-1.1
+gongu13333454-Medium.ttf	기상청 달콤기후체	4355028	ad647aad5d2ece0d5a275ff61393a5b9	OFL-1.1
+HSHwalkongSerif-Regular.otf	HS활공명조	240292	82089a7b59fc9dc0f556a7e2852e44c9	OFL-1.1
+HAN-YONG-UN.otf	독립서체 한용운 GS	6436492	f7b97198287140d78b731451325cb5e7	OFL-1.1
+SokchoBadaCalligraphy.otf	속초바다 손글씨	1110696	487cab33733688cca6b65b512b133f27	OFL-1.1
+Goseogu-Regular.otf	Goseogu-Regular	3505416	c8d1e9c495a17f115daaf79f5a23c701	OFL-1.1
+SeguSegu-Regular.otf	SeguSegu-Regular	3549944	47ac8217a0c4325794f4213b2f86ab89	OFL-1.1
+GFCGunhamiTalks.otf	경남FC 군함이말문트였체	627660	299a5f810ccd2e130ee1025b8de50f82	OFL-1.1
+SangSangRock.otf	상상토끼 정묵바위 OTF Regular	6555368	033c06ee5902146ed6d0c0377ee8cbde	OFL-1.1
+87MMILSANG-Regular.otf	팔칠엠엠 일상 보통체	493296	9240a7929969d1ecec3cbc1d2e040f7b	OFL-1.1
+NoonnuBasicGothicRegular.otf	눈누 기초고딕 Regular	406816	a38e9799b54f5b70f748699dbb73db00	OFL-1.1
+Tlab신영복체.otf	Tlab신영복	2775620	49b8bcd3613185fa3884f983ed33c12d	OFL-1.1
+Cafe24Ssukssuk.ttf	카페24 쑥쑥	2776476	ced8dc66b3a9deebef7cae655d67149c	OFL-1.1
+AONE.ttf	EF_AONE	1248232	c1ce299352ce19644267ad345d95ec4e	OFL-1.1
+Ydestreet-Bold.ttf	Y이드스트릿체 B	1381068	4fadbb68887dbb41657fd2b9986c6563	OFL-1.1
+SEBANGGothic-Regular.ttf	세방고딕	2005732	002e5821511ccda0df82aaf002b57906	OFL-1.1
+NMFClassic-Medium.ttf	국립박물관문화재단클래식 Medium	2101028	aae1e37648a5b45eb1505cc2e8bccc51	OFL-1.1
+JejuGothic.ttf	제주고딕	2460768	67e5ae843a255d26672e4f5f3fa0e325	OFL-1.1
+SaenggeoJincheon.ttf	생거진천체	759948	b4f47666b853a4f754e62959953aea0d	OFL-1.1
+Wooridaum-Regular.ttf	우리다움 R	1805776	15821ed25bb236a2f286f467abf86732	OFL-1.1
+GOSEONGGEUMGANGNURI.ttf	고성 금강누리체	1833952	f918756e09d4ce4142b8d0f04ac49f0a	OFL-1.1
+HangeulNuri-Regular.ttf	한글누리 가는체	1755476	237e36a33874614aaf1c98f351c02388	OFL-1.1
+LotteMartDream-Medium.ttf	12롯데마트드림Medium	2565612	31b878e3686fe40dfa3cf74a9ae8284a	OFL-1.1
+DNFForgedBlade-Medium.ttf	던파 연단된 칼날 Medium	5006496	65c300fa354bd0ad9f33d9cca9204701	OFL-1.1
+YEONGJUPunggiGinseng.ttf	영주풍기인삼체 TTF	2209292	efdb503bfb4d34af6460ffefe5b35a28	OFL-1.1
+ChungjuKimSaeng.ttf	충주김생체 TTF	2741560	0974bd8804e768fb0d8a0dd5f46a43ca	OFL-1.1
+Warhaven-Regular.ttf	워헤이븐 Regular	3282088	97f5889dfd88a4f175fe81f63dd2822a	OFL-1.1
+AssacomFreeGothic.ttf	아싸컴 무료고딕 TTF	1621968	98f00a0000e062bdb314bea20f6d66d7	OFL-1.1
+SahmyookUniversity-Regular.ttf	삼육대체 Regular	941980	dd91c90001eb0767f6cb90605e464ff1	OFL-1.1
+KERISBAEUM_R.ttf	케리스 배움체 R	817592	06395ec31b5fda7e99755a00e18c34aa	OFL-1.1
+KERISKEDU_R.ttf	케리스 케듀체 R	1372332	7f9587a0e2e967ab23bfd22a04613986	OFL-1.1
+11StreetGothic-Kor.ttf	11번가고딕-Kor	1484312	5e3c3167e1b3fdcbedd646daf8794b0a	OFL-1.1
+CHEONGDOM-Medium.ttf	청도읍성체(M)	2015684	cca907ea6b4512e288e3dd0d00e959f8	OFL-1.1
+GabiaDunn-Regular.ttf	가비아 던	1166996	f1af51fff31bef9c6fe0eaafcc78cd2b	OFL-1.1
+HSJandari.ttf	HS잔다리체	717044	4ee58d0df1d38a44e1309478fa67f824	OFL-1.1
+HancomMalangMalang-Bold.ttf	한컴 말랑말랑 Bold	7075264	3fefdbc36335d6b8517e4c5a66adac8b	OFL-1.1
+HancomSans-SemiBold.ttf	Hancom Sans SemiBold	3881584	4cc052949e35cf70d33ab98fea6577b1	OFL-1.1
+NYJGothicB.ttf	남양주 고딕 B	1282396	cd64187623fff56deaa6eb0f6eb3126e	OFL-1.1
+NeoHyundaiB.ttf	네오현대 B	1650852	dc76f08625efd99e509c4f2fb8babd7d	OFL-1.1
+RakwonYoungTree.ttf	낙원어린나무체	9428964	e2f4bc4faf0ec676b7395c92a2983283	OFL-1.1
+SoulTitle.ttf	Soul 타이틀	1389436	8ed81dea317b8a6255da3e367a9c3eb4	OFL-1.1
+YNAMNEWS-Medium.ttf	영남일보체(M)	2135304	723538db222e999f99f7a1f728b21751	OFL-1.1
+printingboxBold.ttf	프박뽑았체Bold	1403912	d384678dcbad4397c529cdc1a58d2079	OFL-1.1
+Ansungtangmyun-Bold.ttf	안성탕면체 Bold	2336960	f9a157aa424f5ee397fd367113be6245	OFL-1.1
+VITRO-INSPIRE-TTF.ttf	비트로 인스파이어 TTF	1015128	97cad365158ed32ba91fc8b28ebf9a4b	OFL-1.1
+OAGothic-ExtraBold.ttf	오아 고딕 ExtraBold	1190008	e5530e715ca3ecab2c90d8d8af35101b	OFL-1.1
+GeekbleMalang2WOFF2.ttf	긱블말랑이	831012	5a8a09be956adc94af44c86b463c317b	OFL-1.1
+SKYBORITTF.ttf	하늘보리체 TTF	1246936	7ec4e445237a863f15008ca54395bdee	OFL-1.1
+seolleimcool-SemiBold.ttf	시원한 설레임 SemiBold	1056712	8db5768b3755faa432c703ec3a923da6	OFL-1.1
+MangoDdobak-B.ttf	망고보드 또박체 B	1059140	7da565a9bd6f298c5f4acc518998d723	OFL-1.1
+GumiIndustryTTF.ttf	구미첨단산업체 TTF	1434140	e583043792c3219bfec1c787525e72cb	OFL-1.1
+BMDOHYEON.ttf	배달의민족 도현	985376	8f740bb1ae7b5e57b4e184c28d72a533	OFL-1.1
+BusanBada.ttf	BusanBada	564576	085a5a197b66d102144cc4c7d06c1360	OFL-1.1
+빛의 계승자 Bold.ttf	빛의 계승자 Bold	1444556	21e4601dfde4990ad73950415d4a0237	OFL-1.1
+스텔라체 Bold Condensed.ttf	스텔라체 Bold Condensed	1815692	33fbdc9b4c98fb7449a038ea2541fea3	OFL-1.1
+HANAMDAUM.ttf	하남다움체 Regular	1001800	20d6516e18ffa1b1ada675c70ed46131	OFL-1.1
+SOYOMapleBoldTTF.ttf	소요단풍체 볼드 TTF	1571948	0a350c95a47982c79718f054a6a09f11	OFL-1.1
+KOROADB.ttf	KOROAD체 Bold	767528	2a2db6390a5e4035e93038c53470780c	OFL-1.1
+MarinesBold.ttf	무적해병체 Bold	2294240	2fe0ff4c730acf9126686281e0b443ee	OFL-1.1
+SinchonRhapsody.ttf	신촌랩소디 TTF ExtraBold	1767916	843dfef7882120556a50e9200426378c	OFL-1.1
+Noonnu_1649.ttf	나눔명조 옛한글	9461232	88caeee5423288a6a6bfbceab5aceedc	OFL-1.1
+Covendard-Regular.ttf	Covendard Regular	5236380	9a090bc640a6ad183ff10e5d0d684965	OFL-1.1
+locus_sangsang.ttf	locus_sangsang	1304432	ab871cb1e356f9d478cc296e8b82253b	OFL-1.1
+YES24.ttf	예스체	1497464	9445ca1ce3307eae30170fbe2d30529c	OFL-1.1
+YESMyoungjo-Regular.ttf	예스 명조 레귤러	19927936	d71be2a91a53e5c86725aff4fc838f29	OFL-1.1
+ChosunSg.ttf	조선가는고딕	2895192	f2df2b92298245bc3eb135bc20632f76	OFL-1.1
+ChosunKg.ttf	조선굵은고딕	4252956	465799dc4d79887c3b0f9704d6320741	OFL-1.1
+Wemakeprice-Regular.ttf	위메프 Regular	1091512	5cb92c98d1c2c581853b39b8ac8902f2	OFL-1.1
+ELAND_Choice_M.ttf	ELAND 초이스 Medium	580992	4cfade4a0ffd3aeb0b963c031cf51dd0	OFL-1.1
+ROKAFSansMedium.ttf	바른공군체 Medium	737912	9c8a99c47851a5c56846aa4c21ccad89	OFL-1.1
+ROKAFSlabSerifMedium.ttf	강한공군체 Medium	754464	d9c19af79fef0cd4b38a9d895baedba6	OFL-1.1
+HallymMjo-Regular.ttf	한림명조체 Regular	2998092	0d0b8aa9adf1ffc06589ffb0b488596f	OFL-1.1
+OKGUNG.ttf	읏궁체	1289436	661aefc2441763ed42c91b631702b631	OFL-1.1
+1984대화나눔_소곤소곤.ttf	1984대화나눔_소곤소곤체	614248	3db5721a546a36436cfd37c0dde2e05b	OFL-1.1
+HakgyoansimEdgeTTF.ttf	학교안심 엣지 TTF	1349360	b14a2688c66a7a5f64671efa89af3520	OFL-1.1
+MapoDPP.ttf	Mapo당인리발전소	1083248	2712d8d021d53ea79bb65e6fc9a36d01	OFL-1.1
+MapoHongdaeFreedom.ttf	Mapo홍대프리덤	1353908	1730484fbb70aa32a8186e7a176177c5	OFL-1.1
+PureunJeonnam.ttf	푸른전남	5366048	b35821232e8b93aac1e2f5ef289c48cf	OFL-1.1
+북엔드 바탕 Regular.ttf	북엔드 바탕 Regular	1445364	ac5e4e82ea41b4a1c53d11d8988834d2	OFL-1.1
+MICE명조.ttf	MICE명조	1908828	d15cd8a6235b545bf2584d758d386884	OFL-1.1
+가비아 눌.ttf	가비아 눌	2860972	80c1a886c26554b08febae59427bf60f	OFL-1.1
+독립기념관체.ttf	독립기념관체	2778188	b26132ab30347a559b175aae21fa048f	OFL-1.1
+망고보드 별별.ttf	망고보드 별별체	1075232	c8301febd48fe2b06fbb608bc071239c	OFL-1.1
+신야르체 R.ttf	신야르체 R	1574600	cab889b9522de7c227404d1518d1bfd1	OFL-1.1
+아임크리수진.ttf	아임크리수진 Regular	954452	d5eaa89402da7457d75acc9165e25e7c	OFL-1.1
+조선신명조.ttf	조선신명조	7983416	4532b37aae0409bcdd9c1b4861c4e22a	OFL-1.1
+SANGJUGyeongcheonIsland.ttf	상주경천섬체	2340480	af5345f3c50c2d7cb3bee5c30dad814f	OFL-1.1
+SANGJUHaerye.ttf	상주해례본체	1728356	a473aa49100d45110bedc6140efb1610	OFL-1.1
+BMKIRANGHAERANG.ttf	배달의민족 기랑해랑	3752856	7ae1e9681892b63635940abdc29b6e65	OFL-1.1
+뒤틀림 Bold.otf	뒤틀림 Bold	247040	dcb5abc3ff4b41972de3347bb20a416f	OFL-1.1
+KMU80SungkokSemiSerif.otf	KMU80 성곡 Semi-Serif	767312	85aebdc6e6041caf4e93df5cde7ab89a	OFL-1.1
+GyunGothic-Bold.otf	균고딕 굵게	2434924	19ae29254b4d2374df957308619e3d11	OFL-1.1
+속초바다 바탕.otf	속초바다 바탕	492376	40aafc8b889bc1c52849a6aad9e8de75	OFL-1.1
+KOHIBaeum.ttf	KOHI배움	623400	b88896719200eed705024144d8f3f5af	OFL-1.1
+SpoqaHanSansRegular.ttf	SpoqaHanSans-Regular	1164064	65f1261ac163f9ea841308800fabd5fd	OFL-1.1
+GalmuriMono7.ttf	GalmuriMono7 Regular	2500772	59d909d6e71433dad22ab51d2b12c840	OFL-1.1
+YUniverse-Bold.ttf	Y유니버스 B	1598844	6f278cccd22d3fa9de8f1be32ae08742	OFL-1.1
+KBODiaGothic-Medium.ttf	KBO 다이아고딕 Medium	1163272	d9998489572be4f6c0435d6605b6bfc2	OFL-1.1
+SUIT-Regular.ttf	SUIT Regular	593804	601250054e977c0d8637bf5fc2394107	OFL-1.1
+KOFIHDrLEEJW-Bold.ttf	KOFIH 이종욱체 TTF B	1422240	8a304849d02ac527661b5bf1fa1d4eff	OFL-1.1
+Environment.ttf	환경R	3317444	d30603a86fcadc66ed9e9547d5be9ffa	OFL-1.1
+YeongdeokHaeparang.ttf	영덕해파랑체	2681496	c15ab901b89aa322b38f41fd76cff9b6	OFL-1.1
+Giants-Regular.ttf	자이언츠 Regular	1232104	2721497f9df709b5241e2f2be5a85bbf	OFL-1.1
+Haenam.ttf	해남체	1429504	59d886e72e8cd2125d20045700d0ebfb	KOGL-1
+GimpoGothic-Regular.ttf	김포 고딕 Regular	1598096	973c2db0edc9c3c49c9ae055b997bcc4	KOGL-1
+NPSfont-Regular.ttf	국민연금체 Regular	1936036	9ce54462519fe8dd77418fe2d9b74f24	OFL-1.1
+SOYOMaple-Regular.ttf	소요단풍체 레귤러 TTF	1589604	9bb87d2bd2493c398b91f1b616981e02	OFL-1.1
+KNUTRUTH.ttf	경북대진리체 TTF	1158712	44e55f33e9e79c4c381dc545449b17e8	OFL-1.1
+SejongHospital-Bold.ttf	세종병원체 Bold	1229912	b46fe52440fe8ddfb01e99802d28c828	OFL-1.1
+HakgyoansimNamu-Regular.ttf	학교안심 나무 R	856756	9ed3996e5a42fd53c1f9eebc080e4ddb	OFL-1.1
+YeongamWolchulsan.ttf	영암월출산체 TTF	1714324	3b3afc2c62c29386a666bb56718ad293	KOGL-1
+HakgyoansimMulgyeolR.ttf	학교안심 물결 R	764832	00da8709e014e9be108e668b39140de1	OFL-1.1
+HakgyoansimYeohaeng.ttf	학교안심 여행 R	747260	85b815cd88cd2adef69cf7b19dfef91e	OFL-1.1
+HakgyoansimKossuyeom.ttf	학교안심 콧수염 R	1305308	fd051cc7340cf679e3d9de26cf526082	OFL-1.1
+SacheonHangGong-Regular.ttf	사천항공 Regular	1959260	844812a9b558c5afe8fd52364f924883	OFL-1.1
+BCcardB.ttf	BC 카드 B	996696	a4a042d4122551bdbd6cd23a10bf364e	OFL-1.1
+ChangwonDangamRound-Regular.ttf	창원단감둥근	2640192	8f747472d7d4e6c1b869afd0820bc662	OFL-1.1
+Griun_InaDoongdoong-Rg.ttf	그리운 연이나 둥둥체 Rg	1150872	785168d05fe7df0c553897db2b0f0c04	OFL-1.1
+KBLJump_BTTF.ttf	KBL 점프체 B TTF	709420	b41eec04a14b15a8485dcf53028facb4	OFL-1.1
+MaruBuri-Bold.ttf	마루 부리 굵은	3253596	ea603516c2020e08aff35aaa1e884b4b	OFL-1.1
+NeoHyundaiEBK.ttf	네오현대 EBK	1292176	93b4d68ef75ec96df5596b1dd6e4d22f	OFL-1.1
+PFStardustS.ttf	PF Stardust S	763572	5e98a87b82b831142fe8cb7785ca0e5e	OFL-1.1
+SeoulAlrimTTF-Bold.ttf	서울알림체 TTF Bold	2507848	1165758d80df23629a58f99b94a5b541	OFL-1.1
+TJJoyofsingingBTTF.ttf	TJ 노래하는즐거움체 B TTF	8841204	012b3588df9e335bf2d638616fcd0fb8	OFL-1.1
+YPairingFont-Bd.ttf	Y페어링체 Bd	8914860	37b2bb09f2fe268a63fc8dd13feb5fcc	OFL-1.1
+YPairingFont.ttf	Y페어링체	8743456	966cdaa4f2f0e71cde02a935bce17124	OFL-1.1
+FUNFLOWSURVIVORKR.ttf	펀플로 생존자	1039604	6f1493e86588adf7fab813d270ba4b44	OFL-1.1
+PuradakGentleGothicR.ttf	푸라닭 젠틀 고딕 Regular	1327772	72c78a52951200ef9cd2563e34a473a1	OFL-1.1
+TTWanjunuricheR.ttf	완주누리체 Regular	1339940	ffcb44004c24e797caaaef9f7d6ca864	OFL-1.1
+KartriderExtraBold.ttf	넥슨 카트 고딕 ExtraBold	5398216	9fbe0cb8b3f038cde76ee9c59a7791ae	OFL-1.1
+TTLaundryGothicB.ttf	런드리고딕 Bold	1128364	810f354e76323a13b7718edf53218b34	OFL-1.1
+PTNoeulB.ttf	평택노을체 Bold	1058748	89f7041cffbbf1f3ad1826959e0d2955	OFL-1.1
+SMUSnowflake-Bold.ttf	숙명눈꽃체 Bold	832736	b8c25fbc8c952bd6baa59f559dc314ee	OFL-1.1
+GumiRomanceTTF.ttf	낭만있구미체 TTF	2768144	ca38e7149c796ee37bad6719f622f282	OFL-1.1
+GothicA1-Black.ttf	Gothic A1 Black	2260752	225e988ec011bb03e660dc0afd995bce	OFL-1.1
+Hancom Gothic Regular.ttf	한컴 고딕 Regular	12639548	fb372be29d2d0530f027745890619c68	OFL-1.1
+리아체 ExtraBold.ttf	리아체 ExtraBold	847720	2793377e9259fc0d4b074a41f836173a	OFL-1.1
+서울사이버대학체 4 Medium.ttf	서울사이버대학체 4 Medium	1999588	364c37874a0a5f56be0108b079c98b91	OFL-1.1
+YOnepickTTF-Bold.ttf	Y 최애 TTF Bold	3421520	971db1031829a9d11fd8134d128bf9fe	OFL-1.1
+BnviitLasik.ttf	비앤빛 라식체	888568	0a03afcc4e331bcde2cc205c2751e433	OFL-1.1
+IyagiGGC.ttf	이야기 굵은체	2054400	03c494b43614f49d0cb49c631ddcc3d9	OFL-1.1
+HadaMono-Regular.ttf	하다 모노	4501652	6798db16e5e3aa183895f8e162c75f61	OFL-1.1
+Presevka-Medium.ttf	Presevka Medium	14692016	7e5fd6948226c896d9c25b6cf4d75b7d	OFL-1.1
+ChaiHwaljjak-Medium.ttf	차이 활짝체 TTF Medium	7585500	bcae08011ae17fda95d3e8751d21282e	OFL-1.1
+KOMACON.ttf	만화진흥원체	7019024	2e40c43363ec8737c1cf6861f9836c69	OFL-1.1
+NeoDunggeunmo.ttf	Neo둥근모	618432	420d1994fd73ff686c30ec33c15a17d6	OFL-1.1
+YESGothic-Regular.ttf	예스 고딕 레귤러	10936244	c4f90e5f323ce88eab84c5cfdc3843f6	OFL-1.1
+DWImpactamin.ttf	DW임팩타민체	747128	218b16118223018aa13b0e97fbeeae11	OFL-1.1
+ChosunLo.ttf	조선로고체	4298548	3e89b7d1e3e18e66f6ed308d1f2590f3	OFL-1.1
+Jal_Haru.ttf	잘풀리는하루 Medium	750336	cf78e1ead17ee8b332edc5628bfb0bd2	OFL-1.1
+ELAND_Nice_M.ttf	ELAND 나이스 Medium	673140	645e1ad312c7c96ea39e61d673f41b10	OFL-1.1
+SANJUGotgam.ttf	상주곶감체	1478028	deb32237b800e6949207f97aeddafa30	OFL-1.1
+Shilla_Gothic-Bold.ttf	신라고딕체	575248	35b2fc3e2b498f3e778bd11cc97a58ac	OFL-1.1
+1984대화나눔_본문체_Bold.ttf	1984대화나눔_본문체_Bold	958100	28578505ef834d3ca6faa006665fc99c	OFL-1.1
+62570체.ttf	62570체	836124	5af0f383b8f80f16727c7287afab3a30	OFL-1.1
+LH M.ttf	LH M	958072	afe076225e383ed9d8a94d66b78f04c1	OFL-1.1
+빛고을광주_Medium.ttf	빛고을광주_Medium	911552	b3d58a6114e7048c0b1cb960baffa397	OFL-1.1
+EASTARJET.ttf	EASTARJET Medium	8552524	a5381bcf5dac47c715f751f4b27ef5e1	OFL-1.1
+말싸미815.ttf	말싸미815	1142896	3472612161b81709c6f388ab60114e34	OFL-1.1
+세종학당.ttf	세종학당 본문체	5385904	203496cf7e071f8e2d4094b4f624f519	OFL-1.1
+코레일 Condensed.ttf	코레일 Condensed	693436	68495996d745b3c161cbafb1e1f2b830	OFL-1.1
+코트라 도약체.ttf	코트라 도약체	1421896	638d56d382b6d520a6676e7848173d29	OFL-1.1
+GoyangDeogyangB-Regular.ttf	고양덕양 B	1650540	47342767d4af64ef121f0607ad79b64d	OFL-1.1
+Happiness-Sans-Regular.ttf	해피니스 산스 레귤러	1179380	66b8161edb118d19e739568075b52450	OFL-1.1
+을유1945.otf	을유1945	2268756	e212d9c987cdc8916bbb42c0728cec66	OFL-1.1
+April16th-Life.otf	April16th Life	3012656	b10274683105bcd5b7339dc0f0e79617	OFL-1.1
+GyunMyeongjo-Bold.otf	균명조 굵게	7352076	bbffbe9a7186f127c495e21e39e968c1	OFL-1.1
+KHNPHDotfB.otf	한수원 한돋움OTF Bold	458108	c2c73027aab2d0f2d1ce7e0e97aecb69	OFL-1.1
+SCDream4.otf	에스코어 드림 4 Regular	729724	14cc8f9eca7eb20055bf6855b087fa1b	OFL-1.1
+Y 너만을 비춤체.otf	Y 너만을 비춤체OTF	303504	e0b85cefb46dac7cf6affa448acf2060	OFL-1.1
+ONE 모바일고딕 Title OTF.otf	ONE 모바일고딕 Title OTF	856984	cb8fd6b4a65d0b0a2c8d9f69b621b4f2	OFL-1.1
+Cafe24Ohsquare.ttf	카페24 아네모네	1753088	e73f200f85489ab73faabc8a3c2ce703	OFL-1.1
+OKDDUNG.ttf	읏맨-엉뚱체	1635676	202d9b20953ca059d645a3374fc1234c	OFL-1.1
+SLEIGothic.ttf	서평원 꺾깎체 TTF	951792	a5ff89e662eb2ae7a82b6bd5faa47038	OFL-1.1
+goorm-sans-regular.ttf	구름 산스 400	1054432	5355663d57a94ec83cdfc246c42d9592	OFL-1.1
+NanumHumanRegular.ttf	나눔휴먼TTF Regular	1063576	bef61d8563c4ea9cfea871d9890c163e	OFL-1.1
+STUNNING.ttf	스터닝  Bold	733500	7fd012f412b3d4fa9ff55293337d3ecc	OFL-1.1
+KBLCourt_EBTTF.ttf	KBL 코트체 EB TTF	866280	511b59db44bb1a9d205abd3f90fab2ab	OFL-1.1
+high1WonchuriBodyB.ttf	하이원 원추리체 B	774736	ddd692131f2e73da001ed6e1ffac9d84	OFL-1.1
+high1WonchuriTitleB.ttf	하이원 제목 원추리체 B	821832	d8840266c8046247e177e5fbfeec6f45	OFL-1.1
+Tenada.ttf	태나다체	944540	c529bf7d855e987c71cfceec0115733c	OFL-1.1
+GwangyangSunshineBold.ttf	광양햇살체 Bold	1314692	e1ca67adff0b3c2d1140d63fec4dd47a	OFL-1.1
+Interop.ttf	Interop Regular	4023284	c4855daa623db6a9f11dc6455b71d2ba	OFL-1.1
+KingSejongInstitute-Bold.ttf	세종학당 제목체	5615832	82e976e09a540483e21048bd62ee1d13	OFL-1.1
+YJ_Obang.ttf	연제오방맛길체	633740	ca1eeb0f8efe7678b7950dff0105fb15	OFL-1.1
+PTAnboR.ttf	평택안보체 Regular	751640	895d1c31f9081cb8e895a8b8a3417e8e	OFL-1.1
+PTBandocheB.ttf	평택반도체 Bold	721224	4ffa2cfe04b91886bc254886131e41e4	OFL-1.1
+BMYEONSUNG.ttf	배달의민족 연성	2060484	ee1ef4555482be6692e28a9585a5216a	OFL-1.1
+Binggrae.ttf	빙그레체	6936060	1a046f339e45791dead5be8943a97996	OFL-1.1
+Pyeojin Gothic Bold.ttf	Pyeojin Gothic Bold	2635856	59f8f024c26e5c6c2c8067dc2c3921ef	OFL-1.1
+SSRO_물방울 Regular.ttf	SSRO_물방울 Regular	1837984	e5782e3c9cc3b20d12fdc71464abe37b	OFL-1.1
+비트로 코어 TTF.ttf	비트로 코어 TTF	1688840	48e89ccad3210da37bb71d1b9b983242	OFL-1.1
+HadaRound-Medium.ttf	하다 라운드 Medium	4689704	9868cb429356cd9118a7a78103c2a84a	OFL-1.1
+LevelUp-SemiBold.ttf	레벨업 SemiBold	2780076	cbc772dbd7c9e487e350407eaaca4f6f	OFL-1.1
+NEXEN_TIRE_Bold.ttf	넥센_B	1093860	d7d3a885d65b42adb04377d1c9d1b6c0	OFL-1.1
+KOTRA_BOLD-Bold.ttf	코트라 볼드체	631060	bee58ffd316f0460930268cb44744ccc	OFL-1.1
+OSeongandHanEum.ttf	포천 오성과 한음 Regular	1779688	0ad33ee6c1468990ab01aec5e674b87b	OFL-1.1
+HallymGothic-Regular.ttf	한림고딕체 Regular	1506592	1583f9803ab82263411ec393d6e42344	OFL-1.1
+HangeulNuri-Bold.ttf	한글누리 굵은체	1584676	cdec5e3dcd6ef64c7e8ef720cf2c2810	OFL-1.1
+MapoGoldenPier.ttf	Mapo금빛나루	2484852	cb140f824abceb48533548941ea03255	OFL-1.1
+andante.ttf	안단테	807368	25270668c93d38291fe9ff490e48b1dc	OFL-1.1
+한국외대체B.ttf	한국외대체 B	997368	a95a7312e25844dd27c3e3533515f657	OFL-1.1
+GS 혜자로운 TTF.ttf	GS 혜자로운 TTF Bold	992224	6e6b5ad687f6b349676ff280cb8e2adb	OFL-1.1
+netmarble.ttf	netmarble Bold	967188	c770a1c9cdf2cdefe7fd73a31ef7fd3b	OFL-1.1
+대구가톨릭대학체.ttf	대구가톨릭대학체	1305776	2f105eeb4d84ea2243dfb483bbb3da42	OFL-1.1
+NanumSquareR.ttf	나눔스퀘어 Regular	723640	05c46ab6133e58f7b2ddd2b169ab6842	OFL-1.1
+Clipartkorea-Bold.otf	클립아트코리아 Bold	609676	a869a582daabf93dc0b4e6e264f3bc62	OFL-1.1
+ONE 모바일POP OTF.otf	ONE 모바일POP OTF	1247124	48713e92e452f8c4f1b4f2d3a40a9b02	OFL-1.1
+HangamePoker-Bold.otf	HangamePoker Bold	1479096	5cd26c454f7c43865137c389162e09bc	OFL-1.1
+HiKR-ExtraBold.otf	하이커 ExtraBold	391516	39c051c71ecd5d87f7ea7f88fa059128	OFL-1.1
+GFCRedSpirit-Bold.otf	경남FC 투혼경남체 Bold	566248	dd5137dad2b7d26f7222381576c55f62	OFL-1.1
+Happiness-Sans-Title.otf	해피니스 산스 타이틀	575352	debf4b3f1bc5a587def3d94b6aadb5f4	OFL-1.1
+Miwon.otf	미원체	710020	4669d6fdb5a0d9556cfd5c5735137d17	OFL-1.1
+YangJuByeolsan.otf	[양주]별산체	791328	104e330df6cbc4e649b5d8dcc54b0bd7	OFL-1.1
+바른바탕OTF.otf	바른바탕OTF2 M	1259516	838775f7b6b8cf87cf1fce1626856973	OFL-1.1
+OKCHAN.ttf	읏맨-힘찬체	1445456	ff1f883c37e0aed435865bd2edc32c42	OFL-1.1
+SeoulHangangCondensed-Medium.ttf	서울한강 장체 M	7630640	4bf80d661aa4a093a2199b7270ab8e58	OFL-1.1
+GIMJE-Medium.ttf	UntitU	581348	6d1df8ed71d2aecef413bfaf2f16f74b	OFL-1.1
+LotteMartHappy-Medium.ttf	12롯데마트행복Medium	2350944	e9c4b2ea9eff3aaac81e9b4f2d7914d5	OFL-1.1
+HakgyoansimJiugae.ttf	학교안심 지우개 R	928064	fc258e2a21e9d1f610dd5dc3fbbfcf03	OFL-1.1
+KorailB.ttf	코레일체 B	745428	b62fffafb6a4215cb7f9b75752ec4778	OFL-1.1
+MaruBuri-SemiBold.ttf	마루 부리O 조금굵은	3173816	121f2a2867d52c373179626f6f2878eb	OFL-1.1
+TTWanjudaedunsancheB.ttf	완주대둔산체 Bold	749688	e29ec4daaf404915ec47a2b0476e3ab1	OFL-1.1
+BobaesumJindoTTF.ttf	보배섬진도체 TTF	1219884	633553a11d70a75e2e71eece203b080e	OFL-1.1
+FlightSans-Bold.ttf	플라이트 산스 Bold	1054468	259fec759ed30aa384da3098227d0040	OFL-1.1
+Pretendard Regular.ttf	Pretendard Regular	2745556	2c024e03ffe7db069c0c3e9ec40223f8	OFL-1.1
+FlightSans-Title.ttf	플라이트 산스  Title	1143016	5de045bc21b381ce805f642fe7db943a	OFL-1.1
+font-2-700.ttf	유한킴벌리 푸른숲체 Bold	755124	877cfc2d1b8796939969eee39cec6e95	OFL-1.1
+font-108-700.ttf	고신고딕 Bold	5908988	5786551ca4b87820405c81eb1244ec38	OFL-1.1
+ChosunBg.ttf	조선견고딕	4085036	dd20d805187ab22879ce3b9b0819c83a	OFL-1.1
+RixYeoljeongdo_Regular.ttf	Rix열정도 Regular	607600	d357b80619d9b0a05da05987d3937d27	OFL-1.1
+GilbeotTG.ttf	Gilbeot TG	2665920	871fd57977172b3e9d1f9f3e25e4900f	OFL-1.1
+ResourceHanRoundedKR-Bold.ttf	Resource Han Rounded KR Bold	8178388	85ba573f3d72b1f106a5616bed8b6034	OFL-1.1
+KMU80 성곡 Serif.otf	KMU80 성곡 Serif	775236	753fdc16518fe3c7114a9fe2e50f6f02	OFL-1.1
+WavvePADO-Regular.otf	웨이브 파도	403028	d8dcf79abd2defa78e1d1fa8dd11fccb	OFL-1.1
+WantedSans-ExtraBlack.otf	Wanted Sans ExtraBlack	1322316	1ee916d05cfb6d74813a7820d1b7209a	OFL-1.1
+LXGWWenKaiMonoKR-Regular.ttf	LXGW WenKai Mono KR Regular	13929824	0ee1885f1fadaf80f79970442083736a	OFL-1.1
+MulmaruMono.ttf	물마루 Mono	1565816	434675ee54b8ed87b05318094fa95c81	OFL-1.1
+HSBombaram21-Regular.ttf	HS봄바람체 2.1	636108	27033a50841a7a64098795cce44d1715	OFL-1.1
+HSYeoleum20-Regular.ttf	HS여름물빛체 2.0	425424	995dbe94cc05366727c8b16f7c58e3b6	OFL-1.1
+네오현대.ttf	네오현대 R	1605568	c15af1b9d49c0ef715dc821f0bbfd856	OFL-1.1
+SeguSegu-Regular.ttf	SeguSegu Regular	6810696	a01a9a184c09d404b7bd18e63f70cee8	OFL-1.1
+HSBombaram2.0.ttf	HS봄바람체 2.0	1662028	5333aca08c9c9703b7f901f511e84518	OFL-1.1
+YNAMNEWSB-Bold.ttf	영남일보체(B)	2118188	46e7e99ad2a339fb17e66184f333a318	OFL-1.1
+high1WonchuriBodyR.ttf	하이원 원추리체 R	795616	e659b727f8a31d2e0a31d7265264717b	OFL-1.1
+GoodNeighbors-Good-Neighbors-Bold.ttf	굿네이버스 좋은이웃체 Bold	1088460	d6c02b1b4bc61ae6defba33576f308a1	OFL-1.1
+KimjungchulMyungjo-Bold.ttf	Kim jung chul Myungjo Bold	11899316	0eb78ac03c130ba0acfb960f4347f4d4	OFL-1.1
+Cafe24Supermagic-Bold-v1.0.ttf	카페24 슈퍼매직 Bold	5726432	872f09ec8d65c9c80e1a827ba863c2a6	OFL-1.1
+HakgyoansimButpenB.ttf	학교안심 붓펜 B	1834512	6516e9d1fd0c74c6a6f93f2dd35006eb	OFL-1.1
+HakgyoansimMalgeunnalB.ttf	학교안심 맑은날 B	711120	a390d7df640ec4850badeae6739f3e36	OFL-1.1
+HSGaeulSenggak20.ttf	HS가을생각체 2.0	1397736	ba30801f066f7447a3675b655298bd60	OFL-1.1
+NanumGothicBold.ttf	나눔고딕 Bold	4642244	0c2ca147bcb8d81b0c38f7a321dda093	OFL-1.1
+NanumGothicCoding-Bold.ttf	나눔고딕코딩-Bold	2246240	803da6686c90ea6f0b63647cef5c5369	OFL-1.1
+ChungbukNationalUniversity-Bold.ttf	충북대70주년체 Bold	1086116	78c72a949730924e7511073c5cab0389	OFL-1.1
+11StreetGothic-KorBold.ttf	11번가고딕-Kor Bold	1602052	f9cf9f1bb9c97330452997be9b3793d9	OFL-1.1
+AstaSans-ExtraBold.ttf	Asta Sans ExtraBold	2489772	aa2cb70bc764d5d559ee8f16025b0c23	OFL-1.1
+AstaSans-Medium.ttf	Asta Sans Medium	2465396	0cf236c54ebe66cd787cf9ca348e9b47	OFL-1.1
+CallifontSharpie-Medium.ttf	캘리폰트 날쌘돌이 Medium	1724408	945a5b101c07c6e0301b7930dbc639de	OFL-1.1
+CasquareCode1080-Regular.ttf	Casquare Code 1080 Regular	2945788	d1a5e9e7e30be2e6ba440bf21c80f525	OFL-1.1
+Clipartkorea-Regular.otf	클립아트코리아 Regular	610208	c6e75715e9212b9e6e11bd0814a06f24	OFL-1.1
+DaeguDongseongro-Regular.ttf	대구동성로 Regular	2719100	712571d1aebf032a54c073d3506e460e	OFL-1.1
+KERISKEDU_B.ttf	케리스 케듀체 B	1165580	06275e73faa1addca4c2c19ec163e69c	OFL-1.1
+Sumunjang_TitleB.ttf	경복궁수문장_제목B	2667068	7c0164713a8fe87b097f96b15f452c42	OFL-1.1
+TJJoyofsingingLTTF.ttf	TJ 노래하는즐거움체 L TTF	8742536	e5c6bfe238cb96e1163f999c1c76c699	OFL-1.1
+high1WonchuriTitleM.ttf	하이원 제목 원추리체 M	828712	42aa4ef3bc90b6ff6ae15dea6be9d74c	OFL-1.1
+에이투지체-6SemiBold.otf	A2Z 6 SemiBold	419092	34f29dc07933d7c3402818535baeab1d	OFL-1.1
+에이투지체-8ExtraBold.otf	A2Z 8 ExtraBold	425000	14b7c56b70a6644120857e697fafc80f	OFL-1.1
+TTTtangsbudaejjigaeB.ttf	땅스부대찌개 Bold	1245060	68bdeae8075d8aad206cdaebf76c407d	OFL-1.1
+TTHakgyoansimMoheomgaB.ttf	학교안심 모험가 B	857184	bba4110b92e5912e9983a5fb12442d03	OFL-1.1
+JNE-Bareun-TTF-Bold.ttf	전남교육바른체 TTF Bold	1747648	e1bc190e15fead600a9839eceb34f4a2	OFL-1.1
+HakgyoansimByeoljariTTF-B.ttf	학교안심 별자리 TTF B	1125376	1882b59331276ec791d0b419a301545b	OFL-1.1
+HakgyoansimChulseokbuTTF-B.ttf	학교안심 출석부 TTF B	864356	846f109d0f1d3e992e77cd6ef792c5a2	OFL-1.1
+3YangPyeongB.ttf	(3) 양평군체 B	2132212	90c02aa41bf7fa4955590c282acce09a	OFL-1.1
+Dongle-Bold.ttf	Dongle Bold	4476536	cc0d259a344bdac111ec8d9df18ef9d5	OFL-1.1
+GothicA1-Bold.ttf	고딕 A1 Bold	2287068	705203db69666e35af7b48fcda133c54	OFL-1.1
+학교안심 둥근미소 TTF B.ttf	학교안심 둥근미소 TTF B	1716408	8907b6947a9a4675280eca4cbb821574	OFL-1.1
+ElectricalSafetyBoldTTF.ttf	전기안전체 Bold TTF	1546500	af7e4085235a1e6cdfb8767f1e6127cd	OFL-1.1
+HSSanTokki20-Regular.ttf	HS산토끼체 2.0	1393984	05967e0b55986e337cb3307c5ed13cb6	OFL-1.1
+KakaoBigSans-ExtraBold.ttf	카카오 큰글씨 ExtraBold	4577560	9a29a75cbbabdeaddd8cf5f7659afb91	OFL-1.1
+Handon3gyeopsal600g.ttf	한돈 삼겹살 600g	1252376	ab624fddbef6a076ce8b1869e97f87a0	OFL-1.1
+GimhaeGayaB.ttf	김해가야체 Bold	6695436	71ed45a4e4b57e14fa1ccf3d8fc2322a	OFL-1.1
+EliceDigitalBaeum_Bold.ttf	엘리스 디지털배움체 Bold	4651644	a8fc01c2df0b5960fe2c9d882a1437d6	OFL-1.1
+DalseoHealingBold.ttf	달서힐링체Bold	1717064	c17accf07676009a0b014e679043cbe5	OFL-1.1
+HSBombaram3.0_세로쓰기전용_Vertical_Regular.ttf	HS봄바람체 3.0 Vertical Regular	1404556	076dc79d7561e5d6249704a1f6f8ad97	OFL-1.1
+YClover TTF-Bold.ttf	Y 클로버 TTF Bold	1880256	e119b14089e6aeac1ef4db2fec639de4	OFL-1.1
+tvN 즐거운이야기 Medium.ttf	tvN 즐거운이야기 Medium	3158968	d996f9425440605570e0963838b92a17	OFL-1.1
+북엔드 바탕 SemiBold.ttf	북엔드 바탕 SemiBold	1479720	d655bf7a51b2ca13d26504d436196d45	OFL-1.1
+무적해병체 Regular.ttf	무적해병체 Regular	2209232	7883791fe009657c97eb385801407101	OFL-1.1
+Goseogu-Regular.ttf	Goseogu Regular	7422868	228f06608186af2230645531a1001557	OFL-1.1
+GwangyangSunshineRegular.ttf	광양햇살체 Regular	1329748	3d15316776e6d97482f55cb20c66fa36	OFL-1.1
+KHNPHDRegular.ttf	한수원 한돋움	977808	24093382351eff3bd5b3ec2e15062391	OFL-1.1
+NanumSquareRoundR.ttf	나눔스퀘어라운드 Regular	1063276	4ba97a2a508f59611d45c41e7414ba66	OFL-1.1
+NEXONLv2Gothic-Regular.ttf	넥슨Lv2고딕	2449504	cd489671bc9867021268111589b65501	OFL-1.1
+AstaSans-Regular.ttf	Asta Sans Regular	2469692	77a33042d534a6a954637706b633d757	OFL-1.1
+HancomMalangMalang-Regular.ttf	한컴 말랑말랑 Regular	7377980	6d03f78156b3d22d7b8b79fcbfbb30aa	OFL-1.1
+KBLJump_EB_CondensedTTF.ttf	KBL 점프체 EB Condensed TTF	673224	bbd9b2e2fb02a8c30cf7d62bd9118c46	OFL-1.1
+KERISBAEUM_B.ttf	케리스 배움체 B	811452	9e8327150f0bfb8207a8bedf473494d3	OFL-1.1
+KERISBAEUM_EB.ttf	케리스 배움체 EB	812648	132141fa72b75d14df528bb06cf51961	OFL-1.1
+KorailM.ttf	코레일체 M	748540	f00dd57fab401e4e581fe6b111745c36	OFL-1.1
+NeoHyundaiEB.ttf	네오현대 EB	1290768	0bde89d7d18cd4ab125abc0796ee15d9	OFL-1.1
+Paperlogy-6SemiBold.ttf	Paperlogy 6 SemiBold	668392	e8d573384578e06f6151376d224f6aa8	OFL-1.1
+Paperlogy-8ExtraBold.ttf	Paperlogy 8 ExtraBold	664700	5f4985f05b6c0675fb893f0fe5b82adf	OFL-1.1
+SeoulAlrimTTF-ExtraBold.ttf	서울알림체 TTF ExtraBold	2492992	d739459055465bbfcb5027cf56563e27	OFL-1.1
+TJJoyofsingingEBTTF.ttf	TJ 노래하는즐거움체 EB TTF	8766268	da35fb4c2d661347471fde4a3b0550b5	OFL-1.1
+TJJoyofsingingMTTF.ttf	TJ 노래하는즐거움체 M TTF	8368904	9b6aa467a8c86a7f5e724f41cb1927e2	OFL-1.1
+TTPinkfongBabySharkR.ttf	핑크퐁 아기상어 Regular	2519272	878934d136ec6f174b195eb1a1f5e554	OFL-1.1
+printingboxMedium.ttf	프박뽑았체Medium	1387444	35c2fc824307122d3600e6ea29197c33	OFL-1.1
+KimjungchulGothic-Bold.ttf	Kim jung chul Gothic Bold	5041440	85db22bf26308373ac854b6bfa06bb82	OFL-1.1
+KimjungchulScript-Bold.ttf	Kim jung chul Script Bold	6985616	12e2b02b464eb5368edf1804d7dcb5ab	OFL-1.1
+NPSfontBold.ttf	국민연금체 Bold	1832240	893940c3f99e446bfde3bf7c555da690	OFL-1.1
+HakgyoansimByeolbichhaneulTTF-B.ttf	학교안심 별빛하늘 TTF B	2322276	d555556e0337180a429400d37ea8e695	OFL-1.1
+HakgyoansimNadeuriTTF-B.ttf	학교안심 나들이 TTF B	1325316	0a8179ae426ddb5a981c2e6ce5ec2f11	OFL-1.1
+Dolbomche_B.ttf	문화재돌봄체 Bold	788420	b72ea646466448b81879e5f845c61d67	OFL-1.1
+SB 어그로 B.ttf	SB 어그로 Bold	565236	db23c0c4136c806e2d2707c568a8c1b6	OFL-1.1
+Sunflower-Medium.ttf	Sunflower Medium	770536	0cb8b64bc896b125dc9c2d2ae0d6f8e6	OFL-1.1
+더잠실 5 Bold.ttf	더잠실 5 Bold	1074424	13f6748579dae3d4f872f8127512f6a9	OFL-1.1
+LINESeedKR-Bd.ttf	LINE Seed Sans KR Bold	3421548	e82946fcd369679ffdd0069b4675f009	OFL-1.1
+YClover-Regular.otf	Y 클로버 Regular	558972	2661893df18fe7d2e123b0f604686669	OFL-1.1
+Binggrae-Bold.ttf	빙그레체 Bold	6602700	8b4cc5362cdd75cfd6da60655a673f8f	OFL-1.1
+SUIT-Bold.ttf	SUIT Bold	426760	7656262a7ea9669e4394a36358dfa877	OFL-1.1
+SuncheonB.ttf	순천 B	4075184	95af327f544ffa78c6d96be9a8c5aeee	OFL-1.1
+PyeongChang-Bold.ttf	평창체 Bold	4442364	3c3fae41af3979c36bfdc5cc31ac53cb	OFL-1.1
+Interop-Bold.ttf	Interop-Bold	3128512	ed3ef3d74f19b8fb97493a2c2c97b4f8	OFL-1.1
+DelaGothicOne-Regular.ttf	Dela Gothic One Regular	2508848	1ad4e6e3b2bb812376cf1907c154d13e	OFL-1.1
+YujiSyuku-Regular.ttf	Yuji Syuku Regular	8430348	bf79398010271d878380d86b01e05526	OFL-1.1
+YujiBoku-Regular.ttf	Yuji Boku Regular	8525588	65d6bfa42318e8de3732c5e1ff70fedb	OFL-1.1
+YuseiMagic-Regular.ttf	Yusei Magic Regular	3134968	1cbd6680e5e24f494fe0d0f92a449da8	OFL-1.1
+HachiMaruPop-Regular.ttf	Hachi Maru Pop Regular	4385624	ceb55d291f9b933db454b3b0597ffe4b	OFL-1.1
+DotGothic16-Regular.ttf	DotGothic16 Regular	2069236	0aa15fd2a37ca562567b38bd39cfa524	OFL-1.1
+RocknRollOne-Regular.ttf	RocknRoll One Regular	2682824	78ac02ac57b247a5e58cb96b54822518	OFL-1.1
+PottaOne-Regular.ttf	Potta One Regular	4918516	8f3b3ed59d02afea3052d663d0b3588d	OFL-1.1
+MochiyPopOne-Regular.ttf	Mochiy Pop One Regular	5163948	ba7b62a534622f654e9c14960d1c9665	OFL-1.1
+KaiseiDecol-Regular.ttf	Kaisei Decol Regular	4503152	b240400380380ebed1b2c1ba6ae52da2	OFL-1.1
+ShipporiMincho-Regular.ttf	Shippori Mincho Regular	8677284	5565fb21af915c7eed04ebb88be027ae	OFL-1.1
+KiwiMaru-Regular.ttf	Kiwi Maru Regular	5065572	8883b55a62c7314a32a034fc46ad805c	OFL-1.1
+KleeOne-Regular.ttf	Klee One Regular	8724204	1326b661de957c860e21abdc9c3349cd	OFL-1.1
+ZenKurenaido-Regular.ttf	Zen Kurenaido Regular	4303112	eb36715e8b15dd11368e965e3cb3693c	OFL-1.1
+Stick-Regular.ttf	Stick Regular	2215036	8013008a134d3a7a867152f85f8de36e	OFL-1.1
+ZenOldMincho-Regular.ttf	Zen Old Mincho Regular	5442512	8b5c509fb2f3125fe2acb3ca270f0f51	OFL-1.1
+BIZUDPGothic-Regular.ttf	BIZ UDPGothic	4669688	28b48fc8dfb2ea62991cb23f382d95e0	OFL-1.1
+KosugiMaru-Regular.ttf	Kosugi Maru Regular	3565716	be680f008318ec5536548ecb76b17df5	Apache-2.0
+SawarabiMincho-Regular.ttf	Sawarabi Mincho Regular	3662996	8a5a45685ca3751f9084945e06d38a37	OFL-1.1
+MPLUS1p-Regular.ttf	M PLUS 1p Regular	1758688	81922cb3237d18c3fa25e50b1e0f8883	OFL-1.1
+Bangers-Regular.ttf	Bangers Regular	93148	d78984da4c0f959d08758230f329ecc4	OFL-1.1
+Anton-Regular.ttf	Anton Regular	170812	da0af4e9427ac8ddcac1a4eb0fb06f69	OFL-1.1
+BebasNeue-Regular.ttf	Bebas Neue Regular	61400	4290ea77f18e51028fc4eb0b77136e7e	OFL-1.1
+Bungee-Regular.ttf	Bungee Regular	118996	75201fe46d4b00845c33a3be1cd39d32	OFL-1.1
+ComicNeue-Regular.ttf	Comic Neue Regular	57248	fc1eac54b325542d4c133732658f823b	OFL-1.1
+PermanentMarker-Regular.ttf	Permanent Marker Regular	74632	3e9e8a239b6b397ac5d6cad602565cee	Apache-2.0
+Pacifico-Regular.ttf	Pacifico Regular	329380	63d7fc2ef0f495c53190ca6c457c2b96	OFL-1.1
+PlayfairDisplaySC-Regular.ttf	Playfair Display SC Regular	201772	0b245014684dc4a1c82f60e12bb73b94	OFL-1.1
+MontserratAlternates-Regular.ttf	Montserrat Alternates Regular	215068	de8566534b61240897eadbda9429cd1c	OFL-1.1
+CaveatBrush-Regular.ttf	Caveat Brush	295568	b423b3a1de5d74c1eb52dade58830337	OFL-1.1
+AbrilFatface-Regular.ttf	Abril Fatface	67364	8c6847c75ae35d0ca5fd3798d4567443	OFL-1.1
+CinzelDecorative-Regular.ttf	Cinzel Decorative Regular	60408	8d262e02b250660a0368c00bb1a0bff6	OFL-1.1
+LobsterTwo-Regular.ttf	Lobster Two	254332	3ba9370ba9b4e0d63cb765389d3c0e0b	OFL-1.1
+Righteous-Regular.ttf	Righteous	43104	490cb0e45f39580c7ba1b856f2f1f4a7	OFL-1.1
+SpaceMono-Regular.ttf	Space Mono Regular	99356	b0ea4c1a4ffde563a4d07fb343ed77bc	OFL-1.1
+AlfaSlabOne-Regular.ttf	Alfa Slab One Regular	97376	5e2c13b68b7ff1e459d304a4681d1617	OFL-1.1
+LuckiestGuy-Regular.ttf	Luckiest Guy Regular	73320	fd7340fce24c602b4c7014be27bfced5	Apache-2.0
+BlackOpsOne-Regular.ttf	Black Ops One Regular	166532	364b536ff25fb777fdb340bd2ab90409	OFL-1.1
+Staatliches-Regular.ttf	Staatliches Regular	63316	9800cbc517103c13346909ddfdc74122	OFL-1.1
+PatrickHand-Regular.ttf	Patrick Hand	214772	5771ceaf12961b3c26914a70e18dcca8	OFL-1.1
