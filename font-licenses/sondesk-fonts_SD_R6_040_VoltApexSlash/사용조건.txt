@@ -1,15 +1,14 @@
 라이선스: SIL OFL 1.1
 제작자: ZESSTYPE; Modified by SonDesk
 공식 저장소: https://github.com/skssks841227-svg/sondesk-fonts
-파일 목록 (11종):
+파일 목록 (10종):
   - SD_R6_040_VoltApexSlash.ttf (손데스크 번개에이펙스뾰족)
   - SD_R4_041_ComicBurstShout.ttf (손데스크 웹툰폭발외침코믹)
-  - SD_R9_055_R9EncyclopediaB.ttf (손데스크 선명백과고딕)
   - SD_R9_077_R9BattleAxePinch.ttf (손데스크 배틀액스쌍날)
-  - SD_R4_023_NitroSpeedRacing.ttf (손데스크 스피드레이싱질주)
-  - SD_R5_036_SpeedSlash16.ttf (손데스크 스피드레이싱각)
-  - SD_Q3_089_HeroKeystoneKaboom.ttf (손데스크 히어로역원근폭발)
-  - SD_R3_061_CoverHeadline.ttf (손데스크 출판표지헤드라인)
   - SD_R4_037_HeroReversePower.ttf (손데스크 히어로역원근파워)
+  - SD_R9_055_R9EncyclopediaB.ttf (손데스크 선명백과고딕)
+  - SD_R3_061_CoverHeadline.ttf (손데스크 출판표지헤드라인)
+  - SD_R4_023_NitroSpeedRacing.ttf (손데스크 스피드레이싱질주)
+  - SD_Q3_089_HeroKeystoneKaboom.ttf (손데스크 히어로역원근폭발)
+  - SD_R5_036_SpeedSlash16.ttf (손데스크 스피드레이싱각)
   - SD_R6_044_HeroBurstSpike.ttf (손데스크 히어로역원근뾰족)
-  - SD_Q1_028_CrownStarBold.ttf (손데스크 왕관별빛스파클정점 타이틀)
