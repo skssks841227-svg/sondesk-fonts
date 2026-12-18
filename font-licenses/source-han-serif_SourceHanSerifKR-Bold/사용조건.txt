@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Adobe
+제작자: Ryoko NISHIZUKA 西塚涼子 (kana & ideographs); Frank Grießhammer (Latin, Greek & Cyrillic); Wenlong ZHANG 张文龙 (bopomofo); San
 공식 저장소: https://github.com/adobe-fonts/source-han-serif
 파일 목록 (5종):
   - SourceHanSerifKR-Bold.otf (본명조 KR Bold)

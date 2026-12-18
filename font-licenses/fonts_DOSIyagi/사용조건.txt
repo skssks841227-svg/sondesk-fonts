@@ -1,5 +1,5 @@
 라이선스: MIT
-제작자: 
+제작자: Damheo Lee
 공식 저장소: https://github.com/hurss/fonts
 파일 목록 (2종):
   - DOSIyagi.ttf (도스이야기)

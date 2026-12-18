@@ -1,5 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: Sandoll Inc.
-공식 저장소: https://github.com/google/fonts/tree/main/ofl/ibmplexsanskr
-파일 목록 (1종):
-  - IBMPlexSansKR-ExtraLight.ttf (IBM Plex Sans KR ExtraLight)

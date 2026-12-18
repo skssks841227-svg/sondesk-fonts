@@ -1,6 +1,9 @@
 라이선스: SIL OFL 1.1
-제작자: 스포카
+제작자: [Spoqa Han Sans Neo] Dong-huui Kim  Younghwa Kang  Yujin Lee  [Noto Sans] Ryoko NISHIZUKA  (kana & ideographs); Paul D. 
 공식 저장소: https://github.com/spoqa/spoqa-han-sans
-파일 목록 (2종):
+파일 목록 (5종):
   - SpoqaHanSansNeo-Bold.ttf (스포카 한 산스 네오 Bold)
   - SpoqaHanSansNeo-Light.ttf (스포카 한 산스 네오 Light)
+  - SpoqaHanSansNeo-Medium.ttf (스포카 한 산스 네오 Medium)
+  - SpoqaHanSansNeo-Regular.ttf (Spoqa Han Sans Neo Regular)
+  - SpoqaHanSansNeo-Thin.ttf (Spoqa Han Sans Neo Thin)

@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Google / Adobe
+제작자: Ryoko NISHIZUKA 西塚涼子 (kana, bopomofo & ideographs); Paul D. Hunt (Latin, Greek & Cyrillic); Sandoll Communications 산돌커뮤니
 공식 저장소: https://github.com/notofonts/noto-cjk
 파일 목록 (2종):
   - NotoSansMonoCJKkr-Bold.otf (Noto Sans Mono CJK KR Bold)

@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: LY Corporation
+제작자: LY Corporation & Fontrix & Fontworks
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/lineseedjp
 파일 목록 (4종):
   - LINESeedJP-Thin.ttf (LINE Seed JP Thin)

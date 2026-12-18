@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Quiple (Minseo Lee)
+제작자: Lee Minseo (quiple)
 공식 저장소: https://github.com/quiple/galmuri
 파일 목록 (9종):
   - Galmuri11-Bold.ttf (갈무리11 Bold)

@@ -1,6 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: Michael Angeles
-공식 저장소: https://github.com/google/fonts/tree/main/ofl/balsamiqsans
-파일 목록 (2종):
-  - BalsamiqSans-Regular.ttf (Balsamiq Sans Regular)
-  - BalsamiqSans-Bold.ttf (Balsamiq Sans Bold)

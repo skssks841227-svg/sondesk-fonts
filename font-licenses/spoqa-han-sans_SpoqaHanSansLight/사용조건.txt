@@ -1,9 +1,7 @@
 라이선스: SIL OFL 1.1
-제작자: Spoqa (http://www.spoqa-han-sans.com)
+제작자: [Spoqa Han Sans] Dong-huui Kim \uAE40 \uB3D9 \uD718  Younghwa Kang \uAC15 \uC601 \uD654  [Noto Sans] Ryoko NISHIZUKA \u8
 공식 저장소: https://github.com/spoqa/spoqa-han-sans
-파일 목록 (5종):
+파일 목록 (3종):
   - SpoqaHanSansLight.ttf (SpoqaHanSans-Light)
-  - SpoqaHanSansNeo-Regular.ttf (Spoqa Han Sans Neo Regular)
-  - SpoqaHanSansNeo-Thin.ttf (Spoqa Han Sans Neo Thin)
   - SpoqaHanSansRegular.ttf (SpoqaHanSans-Regular)
   - SpoqaHanSansThin.ttf (SpoqaHanSans-Thin)

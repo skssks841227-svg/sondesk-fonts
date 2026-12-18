@@ -1,5 +1,6 @@
 라이선스: SIL OFL 1.1
-제작자: Morisawa Inc.
+제작자: TypeBank Co., Ltd.
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/bizudpgothic
-파일 목록 (1종):
+파일 목록 (2종):
   - BIZUDPGothic-Regular.ttf (BIZ UDPGothic)
+  - BIZUDPGothic-Bold.ttf (BIZ UDPGothic Bold)

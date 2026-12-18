@@ -1,5 +1,9 @@
 라이선스: SIL OFL 1.1
-제작자: IBM
+제작자: Mike Abbink; Paul van der Laan; Pieter van Rosmalen; Wujin Sim; Chorong Kim; Dohee Lee;
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/ibmplexsanskr
-파일 목록 (1종):
+파일 목록 (5종):
+  - IBMPlexSansKR-ExtraLight.ttf (IBM Plex Sans KR ExtraLight)
+  - IBMPlexSansKR-Light.ttf (IBM Plex Sans KR Light)
   - IBMPlexSansKR-Regular.ttf (IBM Plex Sans KR Regular)
+  - IBMPlexSansKR-SemiBold.ttf (IBM Plex Sans KR SemiBold)
+  - IBMPlexSansKR-Thin.ttf (IBM Plex Sans KR Thin)

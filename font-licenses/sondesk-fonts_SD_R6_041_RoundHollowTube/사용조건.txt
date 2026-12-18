@@ -1,5 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: Jiashuo Zhang; Modified by SonDesk
-공식 저장소: https://github.com/skssks841227-svg/sondesk-fonts
-파일 목록 (1종):
-  - SD_R6_041_RoundHollowTube.ttf (손데스크 라운드네온할로우)

@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Tart Workshop
+제작자: Crystal Kluge
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/frederickathegreat
 파일 목록 (1종):
   - FrederickatheGreat-Regular.ttf (Fredericka the Great)

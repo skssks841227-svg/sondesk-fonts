@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Indian Type Foundry
+제작자: Lipi Raval (Devanagari and Latin), Jonny Pinhorn (Latin)
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/kalam
 파일 목록 (1종):
   - Kalam-Regular.ttf (Kalam Regular)

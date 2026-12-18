@@ -1,5 +1,5 @@
 라이선스: Apache-2.0
-제작자: Astigmatic
+제작자: Astigmatic (AOETI)
 공식 저장소: https://github.com/google/fonts/tree/main/apache/specialelite
 파일 목록 (1종):
   - SpecialElite-Regular.ttf (Special Elite)

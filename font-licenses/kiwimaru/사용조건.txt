@@ -1,5 +1,6 @@
 라이선스: SIL OFL 1.1
-제작자: 
+제작자: Hiroki-Chan
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/kiwimaru
-파일 목록 (1종):
+파일 목록 (2종):
   - KiwiMaru-Regular.ttf (Kiwi Maru Regular)
+  - KiwiMaru-Medium.ttf (Kiwi Maru Medium)

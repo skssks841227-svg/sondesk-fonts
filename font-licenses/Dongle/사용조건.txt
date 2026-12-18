@@ -1,5 +1,7 @@
 라이선스: SIL OFL 1.1
-제작자: Dongle Project Authors
+제작자: Yanghee Ryu
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/dongle
-파일 목록 (1종):
+파일 목록 (3종):
+  - Dongle-Bold.ttf (Dongle Bold)
   - Dongle-Light.ttf (동글 Light)
+  - Dongle-Regular.ttf (Dongle Regular)

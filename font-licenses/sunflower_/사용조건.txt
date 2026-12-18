@@ -1,5 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: JIKJISOFT
-공식 저장소: https://github.com/google/fonts/tree/main/ofl/sunflower
-파일 목록 (1종):
-  - Sunflower-Light.ttf (Sunflower Light)

@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: 
+제작자: Hada Type Foundry. Copyright 2023 Kil Hyung-jin. Copyright 2014-2021 Adobe. Copyright 2024 Wanted Lab, Inc. Copyright 20
 공식 저장소: https://github.com/hada0127/hada-type
 파일 목록 (1종):
   - HadaCondensed-Regular.ttf (하다 콘덴스드)

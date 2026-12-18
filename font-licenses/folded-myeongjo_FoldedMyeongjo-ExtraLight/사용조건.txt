@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: foldedpress
+제작자: Han Haram Design Studio
 공식 저장소: https://github.com/foldedpress/folded-myeongjo
 파일 목록 (5종):
   - FoldedMyeongjo-ExtraLight.otf (접힌명조 ExtraLight)

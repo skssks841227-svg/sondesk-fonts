@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: JAMO
+제작자: Kyung-won Kim
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/bagelfatone
 파일 목록 (1종):
   - BagelFatOne-Regular.ttf (베이글팻)

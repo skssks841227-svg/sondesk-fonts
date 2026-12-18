@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Fontworks Inc.
+제작자: Font-Kai, 金井和夫
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/kaiseiopti
 파일 목록 (1종):
   - KaiseiOpti-Regular.ttf (Kaisei Opti Regular)

@@ -1,6 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: 카카오
-공식 저장소: https://github.com/kakao/kakao-font
-파일 목록 (2종):
-  - KakaoBigSans-Regular.ttf (카카오 큰글씨 Regular)
-  - KakaoSmallSans-Regular.ttf (카카오 작은글씨 Regular)

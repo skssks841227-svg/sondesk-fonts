@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Black Foundry
+제작자: Gregori Vincens, Jeremie Hornus, Riccardo Olocco, Yoann Minet.
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/atma
 파일 목록 (2종):
   - Atma-Regular.ttf (Atma Regular)

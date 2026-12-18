@@ -1,5 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: Type Bank Co.
-공식 저장소: https://github.com/google/fonts/tree/main/ofl/bizudpgothic
-파일 목록 (1종):
-  - BIZUDPGothic-Bold.ttf (BIZ UDPGothic Bold)

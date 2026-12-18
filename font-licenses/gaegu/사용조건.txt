@@ -1,5 +1,7 @@
 라이선스: SIL OFL 1.1
 제작자: JIKJI
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/gaegu
-파일 목록 (1종):
+파일 목록 (3종):
+  - Gaegu-Bold.ttf (Gaegu Bold)
+  - Gaegu-Light.ttf (개구 Light)
   - Gaegu-Regular.ttf (Gaegu Regular)

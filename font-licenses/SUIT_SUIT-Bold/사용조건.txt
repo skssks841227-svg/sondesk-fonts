@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: SUNN
+제작자: Sun; Korean Glyphs from Source Han Sans (Sandoll Communications; Soo-young Jang, Joo-yeon Kang)
 공식 저장소: https://github.com/sun-typeface/SUIT
 파일 목록 (8종):
   - SUIT-Bold.ttf (SUIT Bold)

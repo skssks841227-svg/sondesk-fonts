@@ -1,7 +1,9 @@
 라이선스: SIL OFL 1.1
-제작자: Kakao Corp.
+제작자: Park Young-rak; Lee Sang-min; Kim Jung-jin; Min Bon; Park Min-gyu;
 공식 저장소: https://github.com/kakao/kakao-font
-파일 목록 (3종):
+파일 목록 (5종):
   - KakaoBigSans-Bold.ttf (카카오 큰글씨 Bold)
+  - KakaoBigSans-Regular.ttf (카카오 큰글씨 Regular)
   - KakaoSmallSans-Bold.ttf (카카오 작은글씨 Bold)
   - KakaoSmallSans-Light.ttf (카카오 작은글씨 Light)
+  - KakaoSmallSans-Regular.ttf (카카오 작은글씨 Regular)

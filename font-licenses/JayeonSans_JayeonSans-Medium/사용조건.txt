@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: 서지환 (엔파피)
+제작자: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan
 공식 저장소: https://github.com/Jihwan-Suh/JayeonSans
 파일 목록 (1종):
   - JayeonSans-Medium.ttf (자연산스)

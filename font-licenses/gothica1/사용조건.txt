@@ -1,5 +1,13 @@
 라이선스: SIL OFL 1.1
-제작자: (주)한양정보통신
+제작자: HanYang I&C Co.,Ltd.
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/gothica1
-파일 목록 (1종):
+파일 목록 (9종):
   - GothicA1-Black.ttf (Gothic A1 Black)
+  - GothicA1-Bold.ttf (고딕 A1 Bold)
+  - GothicA1-ExtraBold.ttf (Gothic A1 ExtraBold)
+  - GothicA1-ExtraLight.ttf (Gothic A1 ExtraLight)
+  - GothicA1-Light.ttf (고딕 A1 Light)
+  - GothicA1-Medium.ttf (고딕 A1 Medium)
+  - GothicA1-Regular.ttf (고딕 A1 Regular)
+  - GothicA1-SemiBold.ttf (고딕 A1 SemiBold)
+  - GothicA1-Thin.ttf (고딕 A1 Thin)

@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Sideshow
+제작자: Font Diner, Inc
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/creepster
 파일 목록 (1종):
   - Creepster-Regular.ttf (Creepster)

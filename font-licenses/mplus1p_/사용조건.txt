@@ -1,5 +1,7 @@
 라이선스: SIL OFL 1.1
-제작자: Coji Morishita
+제작자: M+ FONTS PROJECT
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/mplus1p
-파일 목록 (1종):
-  - MPLUS1p-Bold.ttf (M PLUS 1p Bold)
+파일 목록 (3종):
+  - MPLUS1p-Light.ttf (M PLUS 1p Light)
+  - MPLUS1p-Medium.ttf (M PLUS 1p Medium)
+  - MPLUS1p-Black.ttf (M PLUS 1p Black)

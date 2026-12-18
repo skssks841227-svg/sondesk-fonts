@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Freesentation
+제작자: glyphs from Roboto by Christian Robertson / Hangul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kang
 공식 저장소: https://github.com/Freesentation/Freesentation
 파일 목록 (7종):
   - Freesentation-1Thin.ttf (프리젠테이션 Thin)

@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: foldedpress
+제작자: Han Haram
 공식 저장소: https://github.com/foldedpress/folded-dot
 파일 목록 (7종):
   - FoldedDot-Bold.ttf (접힌점체 Bold)

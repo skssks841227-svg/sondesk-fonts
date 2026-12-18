@@ -1,5 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: Mike Abbink
-공식 저장소: https://github.com/google/fonts/tree/main/ofl/ibmplexsansjp
-파일 목록 (1종):
-  - IBMPlexSansJP-Bold.ttf (IBM Plex Sans JP Bold)

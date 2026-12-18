@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: Gaslight
+제작자: Roman Shchyukin (Gaslight Type Foundry), Cyreal (Charset Expansion)
 공식 저장소: https://github.com/google/fonts/tree/main/ofl/badscript
 파일 목록 (1종):
   - BadScript-Regular.ttf (Bad Script)

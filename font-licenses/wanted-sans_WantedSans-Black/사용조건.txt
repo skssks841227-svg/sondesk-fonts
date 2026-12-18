@@ -1,5 +1,5 @@
 라이선스: SIL OFL 1.1
-제작자: 원티드랩
+제작자: Original Design by Kil Hyung-jin and Kang Hanbin, Wanted Lab, Inc; Hangeul from Source Han Sans by Jang Soo-young and Ka
 공식 저장소: https://github.com/wanteddev/wanted-sans
 파일 목록 (2종):
   - WantedSans-Black.ttf (Wanted Sans Black)

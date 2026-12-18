@@ -1,5 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: 스포카 (Spoqa)
-공식 저장소: https://github.com/spoqa/spoqa-han-sans
-파일 목록 (1종):
-  - SpoqaHanSansNeo-Medium.ttf (스포카 한 산스 네오 Medium)
