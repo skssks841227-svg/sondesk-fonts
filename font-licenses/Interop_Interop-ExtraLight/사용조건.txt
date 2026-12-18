@@ -4,8 +4,8 @@
 파일 목록 (7종):
   - Interop-ExtraLight.ttf (Interop ExtraLight)
   - Interop-Light.ttf (Interop Light)
-  - Interop-Medium.ttf (Interop Medium)
   - Interop-Regular.ttf (Interop Regular)
-  - Interop-Thin.ttf (Interop Thin)
   - Interop-SemiBold.ttf (Interop SemiBold)
+  - Interop-Thin.ttf (Interop Thin)
+  - Interop-Medium.ttf (Interop Medium)
   - Interop-Bold.ttf (Interop-Bold)

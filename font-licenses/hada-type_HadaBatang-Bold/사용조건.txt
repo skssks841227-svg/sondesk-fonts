@@ -1,12 +1,13 @@
 라이선스: SIL OFL 1.1
 제작자: Hada Type
 공식 저장소: https://github.com/hada0127/hada-type
-파일 목록 (20종):
+파일 목록 (19종):
   - HadaBatang-Bold.ttf (하다 바탕 Bold)
   - HadaBatang-Regular.ttf (하다 바탕)
   - HadaCondensed-Light.ttf (하다 콘덴스드 Light)
   - HadaMono-Regular.ttf (하다 모노)
   - HadaRound-Light.ttf (하다 라운드 Light)
+  - HadaRound-Medium.ttf (하다 라운드 Medium)
   - HadaSans-ExtraLight.ttf (Hada Sans ExtraLight)
   - HadaSans-Thin.ttf (Hada Sans Thin)
   - LevelUp-BoldItalic.ttf (레벨업 Bold Italic)
@@ -18,7 +19,5 @@
   - HadaMono-Bold.ttf (하다 모노 Bold)
   - HadaRound-Black.ttf (하다 라운드 Black)
   - HadaSans-SemiBold.ttf (Hada Sans SemiBold)
-  - HadaSans-Light.ttf (Hada Sans Light)
   - HadaSans-Regular.ttf (Hada Sans)
-  - HadaCondensed-ExtraBold.ttf (하다 콘덴스드 ExtraBold)
-  - HadaRound-Medium.ttf (하다 라운드 Medium)
+  - HadaSans-Light.ttf (Hada Sans Light)

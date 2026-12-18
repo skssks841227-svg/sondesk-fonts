@@ -5,6 +5,6 @@
   - MinSans-Light.otf (민산스 Light)
   - MinSans-Thin.otf (민산스 Thin)
   - MinSans-Regular.otf (민산스 Regular)
-  - MinSans-Medium.otf (민산스 Medium)
   - MinSans-Bold.otf (민산스 Bold)
+  - MinSans-Medium.otf (민산스 Medium)
   - MinSans-Black.otf (민산스 Black)

@@ -1,8 +1,9 @@
 라이선스: SIL OFL 1.1
 제작자: Jiashuo Zhang; Modified by SonDesk
 공식 저장소: https://github.com/skssks841227-svg/sondesk-fonts
-파일 목록 (4종):
+파일 목록 (5종):
   - SD_R12_026_R12NorthwestCrown.ttf (손데스크 좌상귀왕관체)
+  - SD_R14_010_R14WarpSpearJet.ttf (손데스크 창끝돌진제트)
   - SD_R12_007_R12MegaphoneHorn.ttf (손데스크 메가폰확성체)
   - SD_R11_031_AnvilCrunchHeavy.ttf (손데스크 대장간모루눌림)
   - SD_R11_010_BalloonTopFloat.ttf (손데스크 열기구부푼머리)

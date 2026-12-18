@@ -1,0 +1,7 @@
+라이선스: SIL OFL 1.1
+제작자: Basement.studio, Andrés Briganti, Mateo Zaragoza
+공식 저장소: https://github.com/taevel02/yeomil-mono
+파일 목록 (3종):
+  - YeomilMono-Regular.ttf (Yeomil Mono Regular)
+  - YeomilMono-Light.ttf (Yeomil Mono Light)
+  - YeomilMono-Bold.ttf (Yeomil Mono Bold)

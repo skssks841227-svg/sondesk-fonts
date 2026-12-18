@@ -4,9 +4,9 @@
 파일 목록 (8종):
   - SUIT-Thin.ttf (SUIT Thin)
   - SUIT-Bold.ttf (SUIT Bold)
-  - SUIT-SemiBold.ttf (SUIT SemiBold)
-  - SUIT-Regular.ttf (SUIT Regular)
   - SUIT-ExtraLight.ttf (SUIT ExtraLight)
+  - SUIT-Regular.ttf (SUIT Regular)
+  - SUIT-SemiBold.ttf (SUIT SemiBold)
   - SUIT-Light.ttf (SUIT Light)
   - SUIT-ExtraBold.ttf (수트 ExtraBold)
   - SUIT-Heavy.ttf (SUIT Heavy)
