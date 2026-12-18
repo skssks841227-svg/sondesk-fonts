@@ -1,9 +1,0 @@
-라이선스: SIL OFL 1.1
-제작자: Belleve Invis
-공식 저장소: https://github.com/kxxholee/Presevka
-파일 목록 (5종):
-  - Presevka-Bold.ttf (Presevka Bold)
-  - Presevka-ExtraLight.ttf (Presevka ExtraLight)
-  - Presevka-Light.ttf (Presevka Light)
-  - Presevka-Medium.ttf (Presevka Medium)
-  - Presevka-Regular.ttf (Presevka)

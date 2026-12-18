@@ -8,5 +8,5 @@
   - Paperlogy-4Regular.ttf (Paperlogy 4 Regular)
   - Paperlogy-5Medium.ttf (Paperlogy 5 Medium)
   - Paperlogy-7Bold.ttf (Paperlogy 7 Bold)
-  - Paperlogy-8ExtraBold.ttf (Paperlogy 8 ExtraBold)
   - Paperlogy-9Black.ttf (Paperlogy 9 Black)
+  - Paperlogy-8ExtraBold.ttf (Paperlogy 8 ExtraBold)

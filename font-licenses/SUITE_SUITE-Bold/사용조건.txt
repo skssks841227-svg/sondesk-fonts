@@ -4,7 +4,7 @@
 파일 목록 (6종):
   - SUITE-Bold.ttf (스위트 Bold)
   - SUITE-ExtraBold.ttf (스위트 ExtraBold)
-  - SUITE-Heavy.ttf (스위트 Heavy)
   - SUITE-Light.ttf (SUITE Light)
   - SUITE-Medium.ttf (SUITE Medium)
   - SUITE-Regular.ttf (SUITE Regular)
+  - SUITE-Heavy.ttf (스위트 Heavy)

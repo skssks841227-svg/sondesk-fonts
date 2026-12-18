@@ -1,0 +1,10 @@
+라이선스: SIL OFL 1.1
+제작자: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan
+공식 저장소: https://github.com/orioncactus/pretendard
+파일 목록 (6종):
+  - Pretendard-ExtraLight.ttf (Pretendard ExtraLight)
+  - Pretendard-Thin.ttf (Pretendard Thin)
+  - Pretendard-Light.ttf (Pretendard Light)
+  - Pretendard-SemiBold.ttf (Pretendard SemiBold)
+  - Pretendard-Regular.ttf (Pretendard Regular)
+  - Pretendard-Bold.ttf (Pretendard Bold)

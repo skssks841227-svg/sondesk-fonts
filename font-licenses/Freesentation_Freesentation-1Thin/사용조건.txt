@@ -6,6 +6,6 @@
   - Freesentation-2ExtraLight.ttf (Freesentation 2 ExtraLight)
   - Freesentation-3Light.ttf (Freesentation 3 Light)
   - Freesentation-5Medium.ttf (Freesentation 5 Medium)
-  - Freesentation-6SemiBold.ttf (Freesentation 6 SemiBold)
   - Freesentation-8ExtraBold.ttf (Freesentation 8 ExtraBold)
+  - Freesentation-6SemiBold.ttf (Freesentation 6 SemiBold)
   - Freesentation-9Black.ttf (Freesentation 9 Black)

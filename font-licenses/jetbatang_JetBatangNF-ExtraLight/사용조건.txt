@@ -1,0 +1,9 @@
+라이선스: SIL OFL 1.1
+제작자: kyh0703
+공식 저장소: https://github.com/kyh0703/jetbatang
+파일 목록 (5종):
+  - JetBatangNF-ExtraLight.ttf (JetBatang NF ExtraLight)
+  - JetBatangNF-Light.ttf (JetBatang NF Light)
+  - JetBatangNF-Thin.ttf (JetBatang NF Thin)
+  - JetBatangNF-Medium.ttf (JetBatang NF Medium)
+  - JetBatangNF-Bold.ttf (JetBatang NF Bold)

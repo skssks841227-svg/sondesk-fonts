@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: Belleve Invis, Yuri Turov
+공식 저장소: https://github.com/wudys/LythD2
+파일 목록 (2종):
+  - LythD2-Light.ttf (LythD2 Light)
+  - LythD2-Bold.ttf (LythD2 Bold)

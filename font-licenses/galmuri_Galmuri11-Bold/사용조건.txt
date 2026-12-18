@@ -1,13 +1,10 @@
 라이선스: SIL OFL 1.1
 제작자: Lee Minseo (quiple)
 공식 저장소: https://github.com/quiple/galmuri
-파일 목록 (9종):
+파일 목록 (6종):
   - Galmuri11-Bold.ttf (갈무리11 Bold)
   - Galmuri11-Condensed.ttf (Galmuri11 Condensed)
   - Galmuri11.ttf (Galmuri11 Regular)
   - Galmuri14.ttf (갈무리14)
   - Galmuri7.ttf (갈무리7)
   - Galmuri9.ttf (갈무리9)
-  - GalmuriMono11.ttf (GalmuriMono11 Regular)
-  - GalmuriMono7.ttf (GalmuriMono7 Regular)
-  - GalmuriMono9.ttf (GalmuriMono9 Regular)

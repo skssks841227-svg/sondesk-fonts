@@ -1,0 +1,9 @@
+라이선스: SIL OFL 1.1
+제작자: Ryoko NISHIZUKA 西塚涼子 (kana, bopomofo & ideographs); Paul D. Hunt (Latin, Greek & Cyrillic); Sandoll Communications 산돌커뮤니
+공식 저장소: https://github.com/adobe-fonts/source-han-sans
+파일 목록 (5종):
+  - SourceHanSansKR-ExtraLight.otf (본고딕 KR ExtraLight)
+  - SourceHanSansKR-Light.otf (본고딕 KR Light)
+  - SourceHanSansKR-Normal.otf (본고딕 KR Normal)
+  - SourceHanSansKR-Medium.otf (본고딕 KR Medium)
+  - SourceHanSansKR-Bold.otf (본고딕 KR Bold)

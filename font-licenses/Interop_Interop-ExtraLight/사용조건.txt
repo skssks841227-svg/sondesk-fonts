@@ -1,0 +1,11 @@
+라이선스: SIL OFL 1.1
+제작자: Rasmus Andersson, Google, Jang Haemin
+공식 저장소: https://github.com/payw-org/Interop
+파일 목록 (7종):
+  - Interop-ExtraLight.ttf (Interop ExtraLight)
+  - Interop-Light.ttf (Interop Light)
+  - Interop-Medium.ttf (Interop Medium)
+  - Interop-Regular.ttf (Interop Regular)
+  - Interop-Thin.ttf (Interop Thin)
+  - Interop-SemiBold.ttf (Interop SemiBold)
+  - Interop-Bold.ttf (Interop-Bold)
