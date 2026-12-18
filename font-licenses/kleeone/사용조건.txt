@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: Fontworks Inc.
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/kleeone
+파일 목록 (2종):
+  - KleeOne-Regular.ttf (Klee One Regular)
+  - KleeOne-SemiBold.ttf (Klee One SemiBold)

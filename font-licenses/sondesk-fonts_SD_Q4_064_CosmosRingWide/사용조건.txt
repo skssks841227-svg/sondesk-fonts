@@ -1,0 +1,26 @@
+라이선스: SIL OFL 1.1
+제작자: ZESSTYPE; Modified by SonDesk
+공식 저장소: https://github.com/skssks841227-svg/sondesk-fonts
+파일 목록 (22종):
+  - SD_Q4_064_CosmosRingWide.ttf (손데스크 코스모스링초광폭)
+  - SD_R5_010_BalloonHollow.ttf (손데스크 동글속빈풍선)
+  - SD_R7_015_SoapBubbleRing.ttf (손데스크 비눗방울윤곽)
+  - SD_Q4_081_GiantMechaArmor3D.ttf (손데스크 거대로봇장갑입체)
+  - SD_R9_028_R9HollowPopRing.ttf (손데스크 속빈버블팝)
+  - SD_R5_045_SharpHardShadow.ttf (손데스크 뾰족입체하드섀도)
+  - SD_Q4_130_MonumentBlock3D.ttf (손데스크 모뉴먼트기둥입체)
+  - SD_Q1_028_CrownStarBold.ttf (손데스크 왕관별빛스파클정점 타이틀)
+  - SD_R4_023_NitroSpeedRacing.ttf (손데스크 스피드레이싱질주)
+  - SD_R5_036_SpeedSlash16.ttf (손데스크 스피드레이싱각)
+  - SD_R6_040_VoltApexSlash.ttf (손데스크 번개에이펙스뾰족)
+  - SD_R4_041_ComicBurstShout.ttf (손데스크 웹툰폭발외침코믹)
+  - SD_R9_055_R9EncyclopediaB.ttf (손데스크 선명백과고딕)
+  - SD_R4_037_HeroReversePower.ttf (손데스크 히어로역원근파워)
+  - SD_R3_061_CoverHeadline.ttf (손데스크 출판표지헤드라인)
+  - SD_R6_044_HeroBurstSpike.ttf (손데스크 히어로역원근뾰족)
+  - SD_R6_022_PlumpJellyGloss.ttf (손데스크 탱글젤리광택체)
+  - SD_Q1_133_VaultBlastHeavy.ttf (손데스크 강철금고방폭문 헤비)
+  - SD_R2_015_DancingPopShow.ttf (손데스크 춤추는예능팝)
+  - SD_Q3_089_HeroKeystoneKaboom.ttf (손데스크 히어로역원근폭발)
+  - SD_Q2_090_BungeeCenterInline.ttf (손데스크 번지센터인라인)
+  - SD_R9_077_R9BattleAxePinch.ttf (손데스크 배틀액스쌍날)

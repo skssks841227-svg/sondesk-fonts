@@ -1,0 +1,5 @@
+라이선스: Apache-2.0
+제작자: Font Diner, Inc
+공식 저장소: https://github.com/google/fonts/tree/main/apache/permanentmarker
+파일 목록 (1종):
+  - PermanentMarker-Regular.ttf (Permanent Marker Regular)

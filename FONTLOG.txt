@@ -1,0 +1,51 @@
+FONTLOG for SonDesk 9-World Creative Typography Series (660 Non-Duplicate Fonts)
+================================================================================
+License: SIL Open Font License, Version 1.1 (https://openfontlicense.org)
+Repository: https://github.com/skssks841227-svg/sondesk-fonts
+Modified Copyright: Copyright (c) 2026 SonDesk
+
+2026-12-18 (v2.000) SonDesk
+  - Designed 380+ distinct creative vector typography algorithms across 9 Worlds (W1 Romance-Fantasy/Royal, W2 Carved Stone/Rock/Metal, W3 Retro Script/Signage, W4 Hatched 3D/Inline/Etching, W5 Pro Brush-Pen/Calligraphy, W6 Manga SFX/Action, W7 Marquee Bulb/Synthwave/Sci-Fi, W8 Korean Seal Stamp/Keycap/Pop Poster, W9 Clean SVG Vector Logos).
+  - Capped each design to at most 2 opposite skeletons, applied cleanliness & greedy pairwise pixel-IoU deduplication to select 660 non-overlapping fonts, and interleaved round-robin across Worlds 1..9.
+  - Synthesized missing U+2026 / U+22EF ellipsis glyphs and removed legacy hinting/vertical tables.
+
+Base Fonts (19 Compact Pure-Korean+ASCII SIL OFL 1.1 Original Works)
+--------------------------------------------------------------------
+ 1. BlackHanSans-Regular.ttf | SHA256=31960809284026681774a8e52dc19ebcad26cf69b0ad9d560f288296fbb52739 | Source=https://github.com/google/fonts/tree/main/ofl/blackhansans
+    Copyright: Copyright 2015 The Black Han Sans Project Authors (https://github.com/zesstype/Black-Han-Sans) | RFN=[]
+ 2. GasoekOne-Regular.ttf | SHA256=73a6b8e0d12a56f0a070f19b44a93ae050f98eb926da5d2a7c8d6db92bd8d9c3 | Source=https://github.com/google/fonts/tree/main/ofl/gasoekone
+    Copyright: Copyright 2022 The Gasoek Project Authors (https://github.com/JAMO-TYPEFACE/Gasoek) | RFN=[]
+ 3. DoHyeon-Regular.ttf | SHA256=35644be7f28e0a68a447b1f7af351dcde5674b870f24f7b5f43e26d00b4ab653 | Source=https://github.com/google/fonts/tree/main/ofl/dohyeon
+    Copyright: Copyright 2018 The Do Hyeon Project Authors | RFN=[]
+ 4. Orbit-Regular.ttf | SHA256=5d0206fb0a9e3eeac51aff8d4a6dbb7613d63fc435f1a51f96dc35cefb5f9f87 | Source=https://github.com/google/fonts/tree/main/ofl/orbit
+    Copyright: Copyright 2022 The Orbit Project Authors (https://github.com/JAMO-TYPEFACE/Orbit) | RFN=[]
+ 5. Gugi-Regular.ttf | SHA256=c0b1f979979cfc309fb2438fa9464f96173353e0c4842cc7a5919658184ed9d3 | Source=https://github.com/google/fonts/tree/main/ofl/gugi
+    Copyright: Copyright (c) 2017 by TAE System & Typefaces Co.. All rights reserved. | RFN=[]
+ 6. Sunflower-Bold.ttf | SHA256=6b033627817f6619433afe82028013dc45a78ff82406b1dbe5b16e1bbc370e0a | Source=https://github.com/google/fonts/tree/main/ofl/sunflower
+    Copyright: Copyright 2008 The Sunflower Project Authors | RFN=[]
+ 7. Sunflower-Light.ttf | SHA256=dd9fb97aa9ec1fdb65e0328513d9c54c114fba41decca1d32a1e1ed992e255c5 | Source=https://github.com/google/fonts/tree/main/ofl/sunflower
+    Copyright: Copyright 2008 The Sunflower Project Authors | RFN=[]
+ 8. SongMyung-Regular.ttf | SHA256=7f90ab20250911560212cc5819c7b205f9c6644bb96b65095d89fcae096bbf58 | Source=https://github.com/google/fonts/tree/main/ofl/songmyung
+    Copyright: Copyright 2018 The Song Myung Project Authors | RFN=[]
+ 9. Diphylleia-Regular.ttf | SHA256=a0f505e19758bbe69da3e1cdd89fac74e69e851aa82195a61c861bcee7a53293 | Source=https://github.com/google/fonts/tree/main/ofl/diphylleia
+    Copyright: Copyright 2022 The Diphylleia Project Authors (https://github.com/JAMO-TYPEFACE/Diphylleia) | RFN=[]
+10. GrandifloraOne-Regular.ttf | SHA256=592da2454a6626ee68558e220df28808b95f7dd140cd1ceb8a0d72b777f157ad | Source=https://github.com/google/fonts/tree/main/ofl/grandifloraone
+    Copyright: Copyright 2022 The Grandiflora Project Authors (https://github.com/JAMO-TYPEFACE/Grandiflora) | RFN=[]
+11. Jua-Regular.ttf | SHA256=769677aef240bfc3b9965f2b50748075bff885e6c6992fc591a3fb268279f898 | Source=https://github.com/google/fonts/tree/main/ofl/jua
+    Copyright: Copyright 2018 The BM JUA Project Authors | RFN=[]
+12. BagelFatOne-Regular.ttf | SHA256=9286944032c5a9b20ad70940105417beae14013e0b4f5fc292425afdc4330245 | Source=https://github.com/google/fonts/tree/main/ofl/bagelfatone
+    Copyright: Copyright 2022 The Bagel Fat Project Authors (https://github.com/JAMO-TYPEFACE/BagelFat) | RFN=[]
+13. Dokdo-Regular.ttf | SHA256=5b3a3d8d28af31fa9adec3fc5da81a88b52e1ff39ed3930c1db787aa4e79c36d | Source=https://github.com/google/fonts/tree/main/ofl/dokdo
+    Copyright: Copyright (c) 2005-2017 FONTRIX. All Rights Reserved. | RFN=[]
+14. EastSeaDokdo-Regular.ttf | SHA256=8cebb39d375134fdbcedef9bf4ec4f6c3f02c39ed0aacd6e83f7a0f435e593b2 | Source=https://github.com/google/fonts/tree/main/ofl/eastseadokdo
+    Copyright: Copyright (c) YoonDesign Inc. All Rights Reserved. | RFN=[]
+15. YeonSung-Regular.ttf | SHA256=49ac2a11009f5f58307d377911eb45d210cf4c1d379d9eca38fb4cdad5491ef6 | Source=https://github.com/google/fonts/tree/main/ofl/yeonsung
+    Copyright: Copyright 2018 The Yeon Sung Project Authors | RFN=[]
+16. KirangHaerang-Regular.ttf | SHA256=d677d28d466989017c520f00a2a7794ea581ea3d9fa9a830fbb44f1015eac72d | Source=https://github.com/google/fonts/tree/main/ofl/kiranghaerang
+    Copyright: Copyright 2018 The Kirang Haerang Project Authors | RFN=[]
+17. Gaegu-Bold.ttf | SHA256=cc38a4af9506a45254d1ce07c589ec473d9e5f0be319e5a77b17c214903f8c1c | Source=https://github.com/google/fonts/tree/main/ofl/gaegu
+    Copyright: Copyright 2018 The Gaegu Project Authors | RFN=[]
+18. Gaegu-Light.ttf | SHA256=da44ad6e5823819599ec42e1a516f23002cc0e72f968f93bd49e793360cd77ca | Source=https://github.com/google/fonts/tree/main/ofl/gaegu
+    Copyright: Copyright 2018 The Gaegu Project Authors | RFN=[]
+19. CuteFont-Regular.ttf | SHA256=c403227fe6288a8c1423ca48e93fd7efc81e3b81053f7d17adcf659bd95fa4c3 | Source=https://github.com/google/fonts/tree/main/ofl/cutefont
+    Copyright: COPYRIGHT  2004-2017 by TypoDesign Lab. Inc. All rights reserved. Font designed by TypoDesign Lab. Inc. | COPYRIGHT ⓒ 2004-2017 by TypoDesign Lab. Inc. All rights reserved. Font designed by TypoDesign Lab. Inc. | RFN=[]

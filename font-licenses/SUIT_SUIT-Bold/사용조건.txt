@@ -1,0 +1,12 @@
+라이선스: SIL OFL 1.1
+제작자: SUNN
+공식 저장소: https://github.com/sun-typeface/SUIT
+파일 목록 (8종):
+  - SUIT-Bold.ttf (SUIT Bold)
+  - SUIT-ExtraBold.ttf (수트 ExtraBold)
+  - SUIT-ExtraLight.ttf (SUIT ExtraLight)
+  - SUIT-Heavy.ttf (SUIT Heavy)
+  - SUIT-Light.ttf (SUIT Light)
+  - SUIT-Regular.ttf (SUIT Regular)
+  - SUIT-SemiBold.ttf (SUIT SemiBold)
+  - SUIT-Thin.ttf (SUIT Thin)

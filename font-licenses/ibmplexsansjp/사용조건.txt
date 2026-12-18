@@ -1,0 +1,7 @@
+라이선스: SIL OFL 1.1
+제작자: IBM Corp.
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/ibmplexsansjp
+파일 목록 (3종):
+  - IBMPlexSansJP-Light.ttf (IBM Plex Sans JP Light)
+  - IBMPlexSansJP-Regular.ttf (IBM Plex Sans JP Regular)
+  - IBMPlexSansJP-Medium.ttf (IBM Plex Sans JP Medium)

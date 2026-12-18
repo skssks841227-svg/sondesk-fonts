@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: 
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/mplus1p
+파일 목록 (1종):
+  - MPLUS1p-Regular.ttf (M PLUS 1p Regular)

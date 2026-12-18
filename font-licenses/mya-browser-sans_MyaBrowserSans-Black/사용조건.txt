@@ -1,0 +1,7 @@
+라이선스: SIL OFL 1.1
+제작자: lumpen-mya
+공식 저장소: https://github.com/lumpen-mya/mya-browser-sans
+파일 목록 (3종):
+  - MyaBrowserSans-Black.otf (먀 브라우저체 Black)
+  - MyaBrowserSans-Light.otf (먀 브라우저체 Light)
+  - MyaBrowserSans-Medium.otf (먀 브라우저체 Medium)

@@ -1,8 +1,0 @@
-글꼴: 한굴림체
-라이선스: SIL OFL 1.1 (AI올컷)
-공식 주소: https://blog.naver.com/PostView.naver?blogId=aiollcut&logNo=224434349338
-원문: SIL Open Font License 1.1에 따라 개인 및 상업적 용도로 무료로 사용할 수 있어요. · "폰트 파일 자체를 단독으로 유료 판매하는 것은 금지됩니다. 수정 및 재배포 시에는 OFL 조건을 준수하고, 저작권 고지와 라이선스를 함께 포함해야 합니다."
-넣는 법: woff2 OK
-출처 표기: 한굴림체 © NAVER Corporation — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

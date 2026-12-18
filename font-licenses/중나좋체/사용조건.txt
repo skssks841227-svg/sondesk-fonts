@@ -1,6 +1,0 @@
-글꼴: 중나좋체
-라이선스: SIL OFL 1.1
-공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288269&menuNo=200195
-원문: 저작물명 "중나좋체 M" · 이용조건 "OFL(OPEN FONT LICENSE)"
-넣는 법: woff2 OK
-출처 표기: 중나좋체 © 공유마당 등록 저작권자 (zip 안 OFL.txt 의 저작권 줄 그대로) — SIL Open Font License 1.1 (OFL 전문 동봉)

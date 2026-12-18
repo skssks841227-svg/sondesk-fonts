@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: NAVER
+공식 저장소: https://github.com/naver/d2codingfont
+파일 목록 (2종):
+  - D2Coding-Ver1.4.0-20261003.ttf (D2Coding)
+  - D2CodingBold-Ver1.4.0-20261003.ttf (D2Coding Bold)

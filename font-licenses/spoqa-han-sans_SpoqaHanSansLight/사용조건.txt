@@ -1,0 +1,9 @@
+라이선스: SIL OFL 1.1
+제작자: Spoqa (http://www.spoqa-han-sans.com)
+공식 저장소: https://github.com/spoqa/spoqa-han-sans
+파일 목록 (5종):
+  - SpoqaHanSansLight.ttf (SpoqaHanSans-Light)
+  - SpoqaHanSansNeo-Regular.ttf (Spoqa Han Sans Neo Regular)
+  - SpoqaHanSansNeo-Thin.ttf (Spoqa Han Sans Neo Thin)
+  - SpoqaHanSansRegular.ttf (SpoqaHanSans-Regular)
+  - SpoqaHanSansThin.ttf (SpoqaHanSans-Thin)

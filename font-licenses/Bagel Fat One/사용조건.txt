@@ -1,8 +1,0 @@
-글꼴: Bagel Fat One
-라이선스: SIL OFL 1.1
-공식 주소: https://raw.githubusercontent.com/google/fonts/main/ofl/bagelfatone/OFL.txt
-원문: Copyright 2022 The Bagel Fat Project Authors ... This Font Software is licensed under the SIL Open Font License, Version 1.1
-넣는 법: woff2 OK
-출처 표기: Bagel Fat One © 2022 The Bagel Fat Project Authors — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

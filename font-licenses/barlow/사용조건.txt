@@ -1,0 +1,7 @@
+라이선스: SIL OFL 1.1
+제작자: Jeremy Tribby
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/barlow
+파일 목록 (3종):
+  - Barlow-Regular.ttf (Barlow Regular)
+  - Barlow-Bold.ttf (Barlow Bold)
+  - Barlow-Black.ttf (Barlow Black)

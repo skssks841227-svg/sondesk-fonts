@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: foldedpress
+공식 저장소: https://github.com/foldedpress/jusaseon
+파일 목록 (1종):
+  - Jusaseon-Regular.ttf (주사선체 Regular)

@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: Dalgona
+공식 저장소: https://github.com/neodgm/neodgm-pro
+파일 목록 (1종):
+  - NeoDunggeunmoPro-Regular.ttf (Neo둥근모 Pro)

@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: AsiaSoft Inc.
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/blackandwhitepicture
+파일 목록 (1종):
+  - BlackAndWhitePicture-Regular.ttf (Black And White Picture Regular)

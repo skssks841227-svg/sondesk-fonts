@@ -1,8 +1,0 @@
-글꼴: 아스타 산스
-라이선스: SIL OFL 1.1
-공식 주소: https://github.com/google/fonts/blob/main/ofl/astasans/OFL.txt
-원문: This Font Software is licensed under the SIL Open Font License, Version 1.1. (Copyright 2024 The Asta Sans Project Authors (42dot))
-넣는 법: woff2 OK
-출처 표기: 아스타 산스 © 2024 The Asta Sans Project Authors (42dot) — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

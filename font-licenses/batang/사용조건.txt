@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: Google Fonts
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/batang
+파일 목록 (1종):
+  - Batang-Regular.ttf (Batang Regular)

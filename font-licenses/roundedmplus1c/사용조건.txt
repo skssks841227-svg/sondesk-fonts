@@ -1,0 +1,7 @@
+라이선스: SIL OFL 1.1
+제작자: The Rounded M+ Project Authors
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/roundedmplus1c
+파일 목록 (3종):
+  - RoundedMplus1c-Medium.ttf (Rounded Mplus 1c Medium)
+  - RoundedMplus1c-Bold.ttf (Rounded Mplus 1c Bold)
+  - RoundedMplus1c-ExtraBold.ttf (Rounded Mplus 1c ExtraBold)

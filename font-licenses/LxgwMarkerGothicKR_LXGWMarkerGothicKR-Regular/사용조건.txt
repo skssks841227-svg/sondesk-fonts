@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: LXGW
+공식 저장소: https://github.com/lxgw/LxgwMarkerGothicKR
+파일 목록 (1종):
+  - LXGWMarkerGothicKR-Regular.ttf (LXGW 마커고딕 KR)

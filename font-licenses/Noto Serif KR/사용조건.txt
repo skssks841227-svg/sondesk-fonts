@@ -1,8 +1,0 @@
-글꼴: Noto Serif KR
-라이선스: SIL OFL 1.1
-공식 주소: https://github.com/google/fonts/blob/main/ofl/notoserifkr/OFL.txt
-원문: This Font Software is licensed under the SIL Open Font License, Version 1.1. (Copyright 2012 Google Inc.)
-넣는 법: woff2 OK
-출처 표기: Noto Serif KR © 2012 Google Inc. — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

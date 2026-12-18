@@ -1,0 +1,9 @@
+라이선스: SIL OFL 1.1
+제작자: Adobe
+공식 저장소: https://github.com/adobe-fonts/source-han-serif
+파일 목록 (5종):
+  - SourceHanSerifKR-Bold.otf (본명조 KR Bold)
+  - SourceHanSerifKR-ExtraLight.otf (본명조 KR ExtraLight)
+  - SourceHanSerifKR-Heavy.otf (본명조 KR Heavy)
+  - SourceHanSerifKR-Regular.otf (본명조 KR)
+  - SourceHanSerifKR-SemiBold.otf (본명조 KR SemiBold)

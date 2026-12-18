@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: ZESSTYPE
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/blackhansans
+파일 목록 (1종):
+  - BlackHanSans-Regular.ttf (검은고딕 Regular)

@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: Karolina Lach
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/courgette
+파일 목록 (1종):
+  - Courgette-Regular.ttf (Courgette)

@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: YoonDesign Inc.
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/himelody
+파일 목록 (1종):
+  - HiMelody-Regular.ttf (Yoon 하이멜로디)

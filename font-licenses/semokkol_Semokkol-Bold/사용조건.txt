@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: foldedpress
+공식 저장소: https://github.com/foldedpress/semokkol
+파일 목록 (2종):
+  - Semokkol-Bold.otf (세모꼴 Bold)
+  - Semokkol-Light.otf (세모꼴 Light)

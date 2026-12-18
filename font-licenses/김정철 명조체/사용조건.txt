@@ -1,6 +1,0 @@
-글꼴: 김정철 명조체
-라이선스: SIL OFL 1.1
-공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304542&menuNo=200195
-원문: 이용조건 "OFL(OPEN FONT LICENSE)" · 저작(권)자 (주)정림건축종합건축사무소 / 동봉 OFL.txt: "The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software"
-넣는 법: woff2 OK
-출처 표기: 김정철 명조체 © (주)정림건축종합건축사무소 — SIL Open Font License 1.1 (OFL 전문 동봉)

@@ -1,0 +1,12 @@
+라이선스: SIL OFL 1.1
+제작자: Freesentation
+공식 저장소: https://github.com/Freesentation/Paperlogy
+파일 목록 (8종):
+  - Paperlogy-1Thin.ttf (페이퍼로지 Thin)
+  - Paperlogy-2ExtraLight.ttf (Paperlogy 2 ExtraLight)
+  - Paperlogy-3Light.ttf (Paperlogy 3 Light)
+  - Paperlogy-4Regular.ttf (Paperlogy 4 Regular)
+  - Paperlogy-5Medium.ttf (Paperlogy 5 Medium)
+  - Paperlogy-7Bold.ttf (Paperlogy 7 Bold)
+  - Paperlogy-8ExtraBold.ttf (Paperlogy 8 ExtraBold)
+  - Paperlogy-9Black.ttf (Paperlogy 9 Black)

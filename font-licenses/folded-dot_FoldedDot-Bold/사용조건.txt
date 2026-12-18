@@ -1,0 +1,11 @@
+라이선스: SIL OFL 1.1
+제작자: foldedpress
+공식 저장소: https://github.com/foldedpress/folded-dot
+파일 목록 (7종):
+  - FoldedDot-Bold.ttf (접힌점체 Bold)
+  - FoldedDot-ExtraBold.ttf (접힌점체 ExtraBold)
+  - FoldedDot-ExtraLight.ttf (접힌점체 ExtraLight)
+  - FoldedDot-Light.ttf (접힌점체 Light)
+  - FoldedDot-Medium.ttf (접힌점체 Medium)
+  - FoldedDot-Regular.ttf (접힌점체 Regular)
+  - FoldedDot-SemiBold.ttf (접힌점체 SemiBold)

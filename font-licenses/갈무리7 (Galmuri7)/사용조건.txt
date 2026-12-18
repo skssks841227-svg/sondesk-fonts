@@ -1,8 +1,0 @@
-글꼴: 갈무리7 (Galmuri7)
-라이선스: SIL OFL 1.1
-공식 주소: https://raw.githubusercontent.com/quiple/galmuri/main/ofl.md
-원문: [Galmuri11 Regular 와 같은 원문] "Copyright © 2019–2025 Lee Minseo (quiple@quiple.dev) This font software is licensed under the SIL Open Font License, Version 1.1."
-넣는 법: woff2 OK
-출처 표기: 갈무리7 (Galmuri7) © 2019–2025 Lee Minseo (quiple@quiple.dev) — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

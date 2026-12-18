@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: 스포카
+공식 저장소: https://github.com/spoqa/spoqa-han-sans
+파일 목록 (2종):
+  - SpoqaHanSansNeo-Bold.ttf (스포카 한 산스 네오 Bold)
+  - SpoqaHanSansNeo-Light.ttf (스포카 한 산스 네오 Light)

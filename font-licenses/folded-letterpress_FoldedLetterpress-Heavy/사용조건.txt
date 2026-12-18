@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: foldedpress
+공식 저장소: https://github.com/foldedpress/folded-letterpress
+파일 목록 (1종):
+  - FoldedLetterpress-Heavy.otf (접힌활자 Heavy)

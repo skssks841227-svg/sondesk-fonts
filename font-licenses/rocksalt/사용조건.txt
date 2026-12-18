@@ -1,0 +1,5 @@
+라이선스: Apache-2.0
+제작자: Sideshow
+공식 저장소: https://github.com/google/fonts/tree/main/apache/rocksalt
+파일 목록 (1종):
+  - RockSalt-Regular.ttf (Rock Salt)

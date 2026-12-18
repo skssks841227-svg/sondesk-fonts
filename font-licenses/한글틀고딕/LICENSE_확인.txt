@@ -1,7 +1,0 @@
-가족: 한글틀고딕
-회사: 한글마을
-공식 근거 주소: https://www.koreafont.com/intro/%ED%95%9C%EA%B8%80%ED%8B%80%EA%B3%A0%EB%94%95/
-원문(공식 쪽에서 옮김): 공식 쪽 원문: OFL-1.1 (https://opensource.org/licenses/OFL-1.1)
-받은 주소: https://www.koreafont.com/%ED%95%9C%EA%B8%80%ED%8B%80%EA%B3%A0%EB%94%95.ttf
-묶음 안 라이선스 파일: 없음
-확인 시각: 2026-11-18 04:52

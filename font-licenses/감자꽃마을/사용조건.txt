@@ -1,8 +1,0 @@
-글꼴: 감자꽃마을
-라이선스: SIL OFL 1.1
-공식 주소: https://github.com/google/fonts/blob/main/ofl/gamjaflower/OFL.txt
-원문: This Font Software is licensed under the SIL Open Font License, Version 1.1. (Copyright (c) YoonDesign Inc.)
-넣는 법: woff2 OK
-출처 표기: 감자꽃마을 © YoonDesign Inc. — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

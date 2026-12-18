@@ -1,8 +1,0 @@
-글꼴: 한글틀고딕
-라이선스: SIL OFL 1.1 (한양정보통신)
-공식 주소: https://www.koreafont.com/intro/%ED%95%9C%EA%B8%80%ED%8B%80%EA%B3%A0%EB%94%95/
-원문: License 원본 https://opensource.org/licenses/OFL-1.1
-넣는 법: woff2 OK
-출처 표기: 한글틀고딕 © 한양정보통신 — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

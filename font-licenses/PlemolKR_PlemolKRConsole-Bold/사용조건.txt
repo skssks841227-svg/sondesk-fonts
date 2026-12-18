@@ -1,0 +1,10 @@
+라이선스: SIL OFL 1.1
+제작자: soomtong
+공식 저장소: https://github.com/soomtong/PlemolKR
+파일 목록 (6종):
+  - PlemolKRConsole-Bold.ttf (PlemolKRConsole Nerd Font Mono Bold)
+  - PlemolKRConsole-ExtraLight.ttf (PlemolKRConsole Nerd Font Mono ExtraLight)
+  - PlemolKRConsole-Light.ttf (PlemolKRConsole Nerd Font Mono Light)
+  - PlemolKRConsole-Medium.ttf (PlemolKRConsole Nerd Font Mono Medium)
+  - PlemolKRConsole-Regular.ttf (PlemolKRConsole Nerd Font Mono)
+  - PlemolKRConsole-Thin.ttf (PlemolKRConsole Nerd Font Mono Thin)

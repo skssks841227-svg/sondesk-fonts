@@ -1,0 +1,8 @@
+라이선스: SIL OFL 1.1
+제작자: 42dot
+공식 저장소: https://github.com/42dot/Asta-Sans
+파일 목록 (4종):
+  - AstaSans-Bold.ttf (아스타산스 Bold)
+  - AstaSans-Light.ttf (Asta Sans Light)
+  - AstaSans-Medium.ttf (Asta Sans Medium)
+  - AstaSans-Regular.ttf (Asta Sans Regular)

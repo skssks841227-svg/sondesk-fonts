@@ -1,0 +1,8 @@
+라이선스: SIL OFL 1.1
+제작자: Yoshimichi Ohira
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/zenkakugothicnew
+파일 목록 (4종):
+  - ZenKakuGothicNew-Light.ttf (Zen Kaku Gothic New Light)
+  - ZenKakuGothicNew-Regular.ttf (Zen Kaku Gothic New Regular)
+  - ZenKakuGothicNew-Medium.ttf (Zen Kaku Gothic New Medium)
+  - ZenKakuGothicNew-Bold.ttf (Zen Kaku Gothic New Bold)

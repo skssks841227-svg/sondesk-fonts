@@ -1,8 +1,0 @@
-글꼴: 나눔손글씨 펜
-라이선스: SIL OFL 1.1
-공식 주소: https://raw.githubusercontent.com/google/fonts/main/ofl/nanumpenscript/OFL.txt
-원문: Copyright (c) 2010, NHN Corporation ... with Reserved Font Name Nanum, Naver Nanum ... This Font Software is licensed under the SIL Open Font License, Version 1.1.
-넣는 법: original ttf only (예약 글꼴 이름 + OFL "by changing formats" = 수정본)
-출처 표기: 나눔손글씨 펜 © 2010, NHN Corporation — SIL Open Font License 1.1 (OFL 전문 동봉 · 예약 글꼴 이름 있음)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

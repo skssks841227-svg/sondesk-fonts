@@ -1,6 +1,0 @@
-글꼴: 야놀자 야체
-라이선스: SIL OFL 1.1
-공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13288257&menuNo=200195
-원문: 이용조건 "OFL(OPEN FONT LICENSE)" · 받는 파일 "61.야놀자 야체(OFL).zip"
-넣는 법: woff2 OK
-출처 표기: 야놀자 야체 © (주)야놀자 — SIL Open Font License 1.1 (OFL 전문 동봉)

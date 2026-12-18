@@ -1,0 +1,7 @@
+라이선스: SIL OFL 1.1
+제작자: Monad ABXY
+공식 저장소: https://github.com/monadabxy/mona-font
+파일 목록 (3종):
+  - Mona12TextKR-Bold.ttf (모나12 텍스트 KR Bold)
+  - Mona12TextKR.ttf (모나12 텍스트 KR Regular)
+  - Mona8x12.ttf (모나8x12 Regular)

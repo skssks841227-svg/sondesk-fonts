@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: YoonDesign Inc.
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/gamjaflower
+파일 목록 (1종):
+  - GamjaFlower-Regular.ttf (Yoon 감자꽃)

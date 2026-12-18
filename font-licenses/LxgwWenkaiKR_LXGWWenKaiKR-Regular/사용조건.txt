@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: LXGW
+공식 저장소: https://github.com/lxgw/LxgwWenkaiKR
+파일 목록 (2종):
+  - LXGWWenKaiKR-Regular.ttf (LXGW 문해 KR)
+  - LXGWWenKaiMonoKR-Light.ttf (LXGW 문해 Mono KR)

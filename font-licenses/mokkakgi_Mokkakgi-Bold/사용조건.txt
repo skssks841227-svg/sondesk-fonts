@@ -1,0 +1,7 @@
+라이선스: SIL OFL 1.1
+제작자: foldedpress
+공식 저장소: https://github.com/foldedpress/mokkakgi
+파일 목록 (3종):
+  - Mokkakgi-Bold.otf (모깎기체 Bold)
+  - Mokkakgi-Light.otf (모깎기체 Light)
+  - Mokkakgi-Stripe.otf (모깎기체 Stripe)

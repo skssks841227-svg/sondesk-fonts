@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: Type Bank Co.
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/bizudpmincho
+파일 목록 (2종):
+  - BIZUDPMincho-Regular.ttf (BIZ UDPMincho Regular)
+  - BIZUDPMincho-Bold.ttf (BIZ UDPMincho Bold)

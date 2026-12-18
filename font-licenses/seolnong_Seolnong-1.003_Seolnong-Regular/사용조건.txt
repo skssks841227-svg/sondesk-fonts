@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: dolsup
+공식 저장소: https://github.com/dolsup/seolnong
+파일 목록 (1종):
+  - Seolnong-1.003_Seolnong-Regular.ttf (설농체 Regular)

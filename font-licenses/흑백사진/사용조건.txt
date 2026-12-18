@@ -1,8 +1,0 @@
-글꼴: 흑백사진
-라이선스: SIL OFL 1.1
-공식 주소: https://raw.githubusercontent.com/google/fonts/main/ofl/blackandwhitepicture/OFL.txt
-원문: Copyright (c) 1992-2018 AsiaSoft Inc. Seoul Korea All Rights Reserved. This Font Software is licensed under the SIL Open Font License, Version 1.1.
-넣는 법: woff2 OK
-출처 표기: 흑백사진 © 1992-2018 AsiaSoft Inc. Seoul Korea — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

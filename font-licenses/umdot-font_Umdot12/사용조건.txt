@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: Monad ABXY
+공식 저장소: https://github.com/monadabxy/umdot-font
+파일 목록 (2종):
+  - Umdot12.ttf (움돋)
+  - Umdot24-Bold.ttf (움돋24 Bold)

@@ -1,0 +1,8 @@
+라이선스: SIL OFL 1.1
+제작자: Yoshimichi Ohira
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/zenmarugothic
+파일 목록 (4종):
+  - ZenMaruGothic-Light.ttf (Zen Maru Gothic Light)
+  - ZenMaruGothic-Regular.ttf (Zen Maru Gothic Regular)
+  - ZenMaruGothic-Medium.ttf (Zen Maru Gothic Medium)
+  - ZenMaruGothic-Bold.ttf (Zen Maru Gothic Bold)

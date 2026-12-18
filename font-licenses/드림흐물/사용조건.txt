@@ -1,8 +1,0 @@
-글꼴: 드림흐물
-라이선스: SIL OFL 1.1
-공식 주소: https://eocnd1116.github.io/qhtjrFont/index.html
-원문: [델타돋움 와 같은 원문] "윤디자인웹돋움의 스타일을 차용하면서도 ..." (만든 이 설명) · 라이선스 표는 델타글라스와 같음
-넣는 법: woff2 OK
-출처 표기: 드림흐물 © qhtjr1116 — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

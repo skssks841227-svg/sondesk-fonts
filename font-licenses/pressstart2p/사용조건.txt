@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: CodeMan38
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/pressstart2p
+파일 목록 (1종):
+  - PressStart2P-Regular.ttf (Press Start 2P)

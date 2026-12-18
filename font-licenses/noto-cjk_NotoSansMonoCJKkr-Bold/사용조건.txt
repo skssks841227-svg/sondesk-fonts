@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: Google / Adobe
+공식 저장소: https://github.com/notofonts/noto-cjk
+파일 목록 (2종):
+  - NotoSansMonoCJKkr-Bold.otf (Noto Sans Mono CJK KR Bold)
+  - NotoSansMonoCJKkr-Regular.otf (Noto Sans Mono CJK KR Regular)

@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: NHN Corporation
+공식 저장소: https://github.com/google/fonts/tree/main/ofl/nanumgothiccoding
+파일 목록 (2종):
+  - NanumGothicCoding-Bold.ttf (나눔고딕코딩-Bold)
+  - NanumGothicCoding-Regular.ttf (나눔고딕코딩)

@@ -1,0 +1,6 @@
+라이선스: SIL OFL 1.1
+제작자: 원티드랩
+공식 저장소: https://github.com/wanteddev/wanted-sans
+파일 목록 (2종):
+  - WantedSans-Black.ttf (Wanted Sans Black)
+  - WantedSans-ExtraBlack.otf (Wanted Sans ExtraBlack)

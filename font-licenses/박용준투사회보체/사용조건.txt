@@ -1,6 +1,0 @@
-글꼴: 박용준투사회보체
-라이선스: SIL OFL 1.1
-공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13304318&menuNo=200195
-원문: 공유마당 작품 페이지 라이선스 표시 = 'OFL(OPEN FONT LICENSE)' (openfontlicense.org 연결) · 받은 zip 안 OFL.txt = SIL OPEN FONT LICENSE Version 1.1
-넣는 법: woff2 OK
-출처 표기: 박용준투사회보체 © 공유마당 등록 저작권자 (zip 안 OFL.txt 의 저작권 줄 그대로) — SIL Open Font License 1.1 (OFL 전문 동봉)

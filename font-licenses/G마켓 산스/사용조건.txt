@@ -1,8 +1,0 @@
-글꼴: G마켓 산스
-라이선스: SIL OFL 1.1
-공식 주소: https://corp.gmarket.com/fonts/
-원문: Gmarket Sans는 'SIL Open Font License'에 따라 개인 또는 기업이 영리적, 비영리적 목적으로 자유롭게 사용할 수 있습니다. (주석 처리된 문장: "누구나 제약 없이 자유롭게 수정하고 재배포 하실 수 있습니다.")
-넣는 법: woff2 OK
-출처 표기: G마켓 산스 © (주)지마켓 — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

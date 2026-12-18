@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: foldedpress
+공식 저장소: https://github.com/foldedpress/jilju
+파일 목록 (1종):
+  - Jilju-Stripe.otf (질주체 Stripe)

@@ -1,0 +1,5 @@
+라이선스: SIL OFL 1.1
+제작자: Naemkung Company
+공식 저장소: https://github.com/naemkung-company/naemkung-typewriter
+파일 목록 (1종):
+  - NaemkungTypewriter_Regular.ttf (냄쿵타자기 Regular)

@@ -1,8 +1,0 @@
-글꼴: 에이투지체
-라이선스: SIL OFL 1.1
-공식 주소: https://github.com/Freesentation/A2Z (공식 저장소 ttf/에이투지체-4Regular.ttf 이름표 13번)
-원문: This Font Software is licensed under the SIL Open Font License, Version 1.1. (공식 저장소 글꼴 파일 라이선스 칸 · 저장소에 따로 된 라이선스 파일·설명 글 없음)
-넣는 법: woff2 OK
-출처 표기: 에이투지체 © 만든 곳 (동봉 OFL.txt 의 저작권 줄 그대로) — SIL Open Font License 1.1 (OFL 전문 동봉)
-
-※ SIL OFL 1.1 전문을 THIRD-PARTY-LICENSES 에 꼭 같이 넣을 것

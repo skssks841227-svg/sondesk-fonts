@@ -1,6 +1,0 @@
-글꼴: 은평사가독서체 제목
-라이선스: 공공누리 1유형
-공식 주소: https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382162
-원문: 출처표시 / *상업적 이용 및 변경 등 2차적 저작물 작성 가능 / 무료글꼴, 저작권자, 글꼴명(상세내용)
-넣는 법: woff2 OK
-출처 표기: 본 저작물은 '서울특별시 은평구'에서 공공누리 제1유형으로 개방한 '은평사가독서체 제목'을(를) 이용하였으며, 해당 저작물은 'https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382162'에서 무료로 내려받을 수 있습니다.

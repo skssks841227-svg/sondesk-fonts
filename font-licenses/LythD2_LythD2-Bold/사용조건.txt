@@ -1,0 +1,8 @@
+라이선스: SIL OFL 1.1
+제작자: wudys
+공식 저장소: https://github.com/wudys/LythD2
+파일 목록 (4종):
+  - LythD2-Bold.ttf (LythD2 Bold)
+  - LythD2-Light.ttf (LythD2 Light)
+  - LythD2Mono-Bold.ttf (LythD2 Mono Bold)
+  - LythD2Mono-Light.ttf (LythD2 Mono Light)
