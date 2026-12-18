@@ -1,4 +1,4 @@
-FONTLOG for SonDesk 9-World Creative Typography Series (660 Non-Duplicate Fonts)
+FONTLOG for SonDesk 9-World Creative Typography Series (675 Non-Duplicate Fonts)
 ================================================================================
 License: SIL Open Font License, Version 1.1 (https://openfontlicense.org)
 Repository: https://github.com/skssks841227-svg/sondesk-fonts
@@ -6,7 +6,7 @@ Modified Copyright: Copyright (c) 2026 SonDesk
 
 2026-12-18 (v2.000) SonDesk
   - Designed 380+ distinct creative vector typography algorithms across 9 Worlds (W1 Romance-Fantasy/Royal, W2 Carved Stone/Rock/Metal, W3 Retro Script/Signage, W4 Hatched 3D/Inline/Etching, W5 Pro Brush-Pen/Calligraphy, W6 Manga SFX/Action, W7 Marquee Bulb/Synthwave/Sci-Fi, W8 Korean Seal Stamp/Keycap/Pop Poster, W9 Clean SVG Vector Logos).
-  - Capped each design to at most 2 opposite skeletons, applied cleanliness & greedy pairwise pixel-IoU deduplication to select 660 non-overlapping fonts, and interleaved round-robin across Worlds 1..9.
+  - Capped each design to at most 2 opposite skeletons, applied cleanliness & greedy pairwise pixel-IoU deduplication to select 675 non-overlapping fonts, and interleaved round-robin across Worlds 1..9.
   - Synthesized missing U+2026 / U+22EF ellipsis glyphs and removed legacy hinting/vertical tables.
 
 Base Fonts (19 Compact Pure-Korean+ASCII SIL OFL 1.1 Original Works)

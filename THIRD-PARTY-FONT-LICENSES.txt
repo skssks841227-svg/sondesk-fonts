@@ -1019,7 +1019,7 @@ SECTION 4. FULL CATALOG (1000 FONTS)
  698. [ko] Asta Sans Regular (AstaSans-Regular.ttf) | SIL OFL 1.1 | Creator: 42dot | Source: https://github.com/42dot/Asta-Sans
  699. [ko] 방랑 기록체 Regular (BangrangChronicle_Regular.ttf) | SIL OFL 1.1 | Creator: The Bangrang Font Project Authors | Source: https://github.com/monodass-create/bangrang-fonts
  700. [ko] 방랑 UI체 Regular (BangrangUI_Regular.ttf) | SIL OFL 1.1 | Creator: The Bangrang Font Project Authors | Source: https://github.com/monodass-create/bangrang-fonts
- 701. [ko] Batang Regular (Batang-Regular.ttf) | SIL OFL 1.1 | Creator: Google Fonts | Source: https://github.com/google/fonts/tree/main/ofl/batang
+ 701. [ko] Batang Regular (Batang-Regular.ttf) | SIL OFL 1.1 | Creator: HanYang I&C Co. | Source: https://github.com/google/fonts/tree/main/ofl/batang
  702. [ko] Black And White Picture Regular (BlackAndWhitePicture-Regular.ttf) | SIL OFL 1.1 | Creator: AsiaSoft Inc. | Source: https://github.com/google/fonts/tree/main/ofl/blackandwhitepicture
  703. [ko] D2Coding (D2Coding-Ver1.4.0-20261003.ttf) | SIL OFL 1.1 | Creator: Yong-Rak Park; Jeong-Hwan Yoon; Sang-Min Lee; | Source: https://github.com/naver/d2codingfont
  704. [ko] D2Coding Bold (D2CodingBold-Ver1.4.0-20261003.ttf) | SIL OFL 1.1 | Creator: Yong-Rak Park; Jeong-Hwan Yoon; Sang-Min Lee; | Source: https://github.com/naver/d2codingfont
@@ -1134,8 +1134,8 @@ SECTION 4. FULL CATALOG (1000 FONTS)
  813. [ko] PlemolKRConsole Nerd Font Mono (PlemolKRConsole-Regular.ttf) | SIL OFL 1.1 | Creator: soomtong | Source: https://github.com/soomtong/PlemolKR
  814. [ko] PlemolKRConsole Nerd Font Mono Thin (PlemolKRConsole-Thin.ttf) | SIL OFL 1.1 | Creator: soomtong | Source: https://github.com/soomtong/PlemolKR
  815. [ko] Poor Story Regular (PoorStory-Regular.ttf) | SIL OFL 1.1 | Creator: YoonDesign Inc. | Source: https://github.com/google/fonts/tree/main/ofl/poorstory
- 816. [ko] Presevka ExtraLight (Presevka-ExtraLight.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/kxxholee/Presevka
- 817. [ko] Presevka Light (Presevka-Light.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/kxxholee/Presevka
+ 816. [ko] Presevka ExtraLight (Presevka-ExtraLight.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/oqoz/presevka
+ 817. [ko] Presevka Light (Presevka-Light.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/oqoz/presevka
  818. [ko] Presevka Thin (Presevka-Thin.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/oqoz/presevka
  819. [ko] Pretendard ExtraLight (Pretendard-ExtraLight.ttf) | SIL OFL 1.1 | Creator: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan | Source: https://github.com/orioncactus/pretendard
  820. [ko] Pretendard Thin (Pretendard-Thin.ttf) | SIL OFL 1.1 | Creator: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan | Source: https://github.com/orioncactus/pretendard
@@ -1180,7 +1180,7 @@ SECTION 4. FULL CATALOG (1000 FONTS)
  859. [ko] 본명조 KR Heavy (SourceHanSerifKR-Heavy.otf) | SIL OFL 1.1 | Creator: Ryoko NISHIZUKA 西塚涼子 (kana & ideographs); Frank Grießhammer (Latin, Greek & Cyrillic); Wenlong ZHANG 张文龙 (bopomofo); San | Source: https://github.com/adobe-fonts/source-han-serif
  860. [ko] 민산스 Medium (MinSans-Medium.otf) | SIL OFL 1.1 | Creator: Jinseong-Kim, NotoSansCJK, Nunito | Source: https://github.com/poposnail61/min-sans
  861. [ko] 하다 모노 Bold (HadaMono-Bold.ttf) | SIL OFL 1.1 | Creator: Hada Type | Source: https://github.com/hada0127/hada-type
- 862. [ko] Presevka (Presevka-Regular.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/kxxholee/Presevka
+ 862. [ko] Presevka (Presevka-Regular.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/oqoz/presevka
  863. [ko] 자연산스 (JayeonSans-Medium.ttf) | SIL OFL 1.1 | Creator: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan | Source: https://github.com/Jihwan-Suh/JayeonSans
  864. [ko] Interop Medium (Interop-Medium.ttf) | SIL OFL 1.1 | Creator: Rasmus Andersson, Google, Jang Haemin | Source: https://github.com/payw-org/Interop
  865. [ko] Pretendard Light (Pretendard-Light.ttf) | SIL OFL 1.1 | Creator: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan | Source: https://github.com/orioncactus/pretendard
@@ -1191,7 +1191,7 @@ SECTION 4. FULL CATALOG (1000 FONTS)
  870. [ko] Freesentation 6 SemiBold (Freesentation-6SemiBold.ttf) | SIL OFL 1.1 | Creator: glyphs from Roboto by Christian Robertson / Hangul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kang | Source: https://github.com/Freesentation/Freesentation
  871. [ko] 스포카 한 산스 네오 Medium (SpoqaHanSansNeo-Medium.ttf) | SIL OFL 1.1 | Creator: [Spoqa Han Sans Neo] Dong-huui Kim  Younghwa Kang  Yujin Lee  [Noto Sans] Ryoko NISHIZUKA  (kana & ideographs); Paul D.  | Source: https://github.com/spoqa/spoqa-han-sans
  872. [ko] 스위트 Heavy (SUITE-Heavy.ttf) | SIL OFL 1.1 | Creator: Sun | Source: https://github.com/sunn-us/SUITE
- 873. [ko] Presevka Medium (Presevka-Medium.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/kxxholee/Presevka
+ 873. [ko] Presevka Medium (Presevka-Medium.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/oqoz/presevka
  874. [ko] Paperlogy 8 ExtraBold (Paperlogy-8ExtraBold.ttf) | SIL OFL 1.1 | Creator: redesigned by Lee Juim, glyphs from Gmarket Sans & Montserrat | Source: https://github.com/Freesentation/Paperlogy
  875. [ko] 스포카 한 산스 네오 Bold (SpoqaHanSansNeo-Bold.ttf) | SIL OFL 1.1 | Creator: [Spoqa Han Sans Neo] Dong-huui Kim  Younghwa Kang  Yujin Lee  [Noto Sans] Ryoko NISHIZUKA  (kana & ideographs); Paul D.  | Source: https://github.com/spoqa/spoqa-han-sans
  876. [ko] Hada Sans SemiBold (HadaSans-SemiBold.ttf) | SIL OFL 1.1 | Creator: Hada Type | Source: https://github.com/hada0127/hada-type
@@ -1204,7 +1204,7 @@ SECTION 4. FULL CATALOG (1000 FONTS)
  883. [ko] Spoqa Han Sans Neo Thin (SpoqaHanSansNeo-Thin.ttf) | SIL OFL 1.1 | Creator: [Spoqa Han Sans Neo] Dong-huui Kim  Younghwa Kang  Yujin Lee  [Noto Sans] Ryoko NISHIZUKA  (kana & ideographs); Paul D.  | Source: https://github.com/spoqa/spoqa-han-sans
  884. [ko] Presevka Black (Presevka-Black.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/oqoz/presevka
  885. [ko] Pretendard SemiBold (Pretendard-SemiBold.ttf) | SIL OFL 1.1 | Creator: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan | Source: https://github.com/orioncactus/pretendard
- 886. [ko] Presevka Bold (Presevka-Bold.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/kxxholee/Presevka
+ 886. [ko] Presevka Bold (Presevka-Bold.ttf) | SIL OFL 1.1 | Creator: Belleve Invis | Source: https://github.com/oqoz/presevka
  887. [ko] Interop-Bold (Interop-Bold.ttf) | SIL OFL 1.1 | Creator: Rasmus Andersson, Google, Jang Haemin | Source: https://github.com/payw-org/Interop
  888. [ko] Pretendard Regular (Pretendard-Regular.ttf) | SIL OFL 1.1 | Creator: Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kan | Source: https://github.com/orioncactus/pretendard
  889. [ko] 민산스 Black (MinSans-Black.otf) | SIL OFL 1.1 | Creator: Jinseong-Kim, NotoSansCJK, Nunito | Source: https://github.com/poposnail61/min-sans
